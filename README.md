@@ -1,0 +1,23 @@
+# Market Pulse
+
+> 🚧 Em construção. Dashboard público que agrega dados abertos de vagas e
+> salário em tecnologia (vagas remotas, tags de stack e salário por
+> cargo/região/linguagem) e exibe em gráficos interativos.
+>
+> Este README será substituído por um completo (com prints reais, dados de
+> exemplo e explicação de arquitetura) ao final do build.
+
+## Stack planejada
+
+- **Frontend:** Next.js (App Router) + TypeScript
+- **Dados:** pipeline de coleta/normalização em Node, rodando como job agendado
+- **Deploy:** Vercel
+
+## Status
+
+- [x] Repositório inicializado
+- [ ] Esqueleto Next.js
+- [ ] Pipeline de dados
+- [ ] Dashboard com gráficos
+- [ ] Testes + CI
+- [ ] Deploy público
