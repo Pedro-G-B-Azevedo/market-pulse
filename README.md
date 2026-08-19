@@ -9,14 +9,21 @@
 
 ## Stack planejada
 
-- **Frontend:** Next.js (App Router) + TypeScript
+- **Frontend:** Next.js 16 (App Router) + TypeScript + Tailwind CSS
 - **Dados:** pipeline de coleta/normalização em Node, rodando como job agendado
 - **Deploy:** Vercel
+
+## Rodando localmente
+
+```bash
+npm install
+npm run dev
+```
 
 ## Status
 
 - [x] Repositório inicializado
-- [ ] Esqueleto Next.js
+- [x] Esqueleto Next.js
 - [ ] Pipeline de dados
 - [ ] Dashboard com gráficos
 - [ ] Testes + CI
