@@ -1,0 +1,3740 @@
+[
+  {
+    "id": "remoteok:1136860",
+    "source": "remoteok",
+    "title": "Principal Data Engineer",
+    "company": "Vomela",
+    "location": null,
+    "remote": true,
+    "techTags": [
+      "azure",
+      "postgres",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-data-engineer-vomela-1136860",
+    "postedAt": "2026-08-17T16:00:06+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136843",
+    "source": "remoteok",
+    "title": "Influencer Marketing Lead",
+    "company": "Aftershoot",
+    "location": null,
+    "remote": true,
+    "techTags": [
+      "go",
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-influencer-marketing-lead-aftershoot-1136843",
+    "postedAt": "2026-08-17T08:00:15+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136831",
+    "source": "remoteok",
+    "title": "Custom Role",
+    "company": "TAR",
+    "location": "San Francisco,",
+    "remote": true,
+    "techTags": [
+      "go",
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-custom-role-tar-1136831",
+    "postedAt": "2026-08-16T01:56:57+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136796",
+    "source": "remoteok",
+    "title": "Staff Software Development Engineer SDM",
+    "company": "Delinea",
+    "location": "Redwood City",
+    "remote": true,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "go",
+      "golang",
+      "kubernetes"
+    ],
+    "salary": {
+      "min": 150000,
+      "max": 185000,
+      "currency": "USD",
+      "period": "yearly",
+      "isEstimated": false
+    },
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-development-engineer-sdm-delinea-1136796",
+    "postedAt": "2026-08-16T00:00:10+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136795",
+    "source": "remoteok",
+    "title": "Senior Software Engineer Case Execution",
+    "company": "Pivotal Health",
+    "location": "New York City",
+    "remote": true,
+    "techTags": [
+      "python"
+    ],
+    "salary": {
+      "min": 190000,
+      "max": 220000,
+      "currency": "USD",
+      "period": "yearly",
+      "isEstimated": false
+    },
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-case-execution-pivotal-health-1136795",
+    "postedAt": "2026-08-16T00:00:03+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136891",
+    "source": "remoteok",
+    "title": "English Editor",
+    "company": "MDPI",
+    "location": "Singapore,",
+    "remote": true,
+    "techTags": [
+      ".net"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-english-editor-mdpi-1136891",
+    "postedAt": "2026-08-15T16:23:45+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136793",
+    "source": "remoteok",
+    "title": "Current openings",
+    "company": "Mobiux Labs UK Limited ( Formerly Vida Technologies Ltd)",
+    "location": "Wideopen,",
+    "remote": true,
+    "techTags": [
+      "javascript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-current-openings-mobiux-labs-uk-limited-formerly-vida-technologies-ltd-1136793",
+    "postedAt": "2026-08-15T00:12:49+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136719",
+    "source": "remoteok",
+    "title": "Shop Assistant Cammeray",
+    "company": "Harris Farm Markets",
+    "location": "Cammeray,",
+    "remote": true,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-shop-assistant-cammeray-harris-farm-markets-1136719",
+    "postedAt": "2026-08-14T17:36:11+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136852",
+    "source": "remoteok",
+    "title": "Lead Zendesk",
+    "company": "HuntingCube",
+    "location": "Itanagar,",
+    "remote": true,
+    "techTags": [
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-lead-zendesk-huntingcube-1136852",
+    "postedAt": "2026-08-14T12:06:14+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136678",
+    "source": "remoteok",
+    "title": "Engineer Officer",
+    "company": "Canadian Armed Forces | Forces armÃ©es canadiennes",
+    "location": "Moncton,",
+    "remote": true,
+    "techTags": [
+      "go",
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-engineer-officer-canadian-armed-forces-forces-armees-canadiennes-1136678",
+    "postedAt": "2026-08-14T10:44:01+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136903",
+    "source": "remoteok",
+    "title": "Flight Attendant",
+    "company": "HK Express",
+    "location": "Hong Kong,",
+    "remote": true,
+    "techTags": [
+      "express"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-flight-attendant-hk-express-1136903",
+    "postedAt": "2026-08-14T10:30:38+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136776",
+    "source": "remoteok",
+    "title": "Quality Checker",
+    "company": "InTechNative",
+    "location": "Nellore,",
+    "remote": true,
+    "techTags": [
+      "javascript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-quality-checker-intechnative-1136776",
+    "postedAt": "2026-08-14T07:58:11+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136922",
+    "source": "remoteok",
+    "title": "Aviation Maintenance Technician",
+    "company": "FedEx",
+    "location": "ìì¸ ì¸ì² ì§ì­,",
+    "remote": true,
+    "techTags": [
+      "docker",
+      "express",
+      "golang",
+      "postgres",
+      "python",
+      "react",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-aviation-maintenance-technician-fedex-1136922",
+    "postedAt": "2026-08-14T06:16:08+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136892",
+    "source": "remoteok",
+    "title": "Flight Attendant",
+    "company": "Hongkong Express",
+    "location": "Hong Kong,",
+    "remote": true,
+    "techTags": [
+      "express"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-flight-attendant-hongkong-express-1136892",
+    "postedAt": "2026-08-14T00:00:00+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136621",
+    "source": "remoteok",
+    "title": "Express Your Interest",
+    "company": "Alexander &amp; Bebout, Inc.",
+    "location": "Van Wert,",
+    "remote": true,
+    "techTags": [
+      "express"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-express-your-interest-alexander-amp-bebout-inc-1136621",
+    "postedAt": "2026-08-13T19:49:30+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136695",
+    "source": "remoteok",
+    "title": "Room Attendant",
+    "company": "The Abaco Club",
+    "location": "Marsh Harbour,",
+    "remote": true,
+    "techTags": [
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-room-attendant-the-abaco-club-1136695",
+    "postedAt": "2026-08-13T18:24:15+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136594",
+    "source": "remoteok",
+    "title": "Senior Data Engineer",
+    "company": "Lemon.io",
+    "location": null,
+    "remote": true,
+    "techTags": [
+      ".net",
+      "angular",
+      "aws",
+      "azure",
+      "c#",
+      "c++",
+      "gcp",
+      "golang",
+      "java",
+      "javascript",
+      "laravel",
+      "next.js",
+      "node",
+      "node.js",
+      "nuxt",
+      "php",
+      "python",
+      "react",
+      "react native",
+      "ruby",
+      "rust",
+      "spring",
+      "sql",
+      "svelte",
+      "swift",
+      "typescript",
+      "vue"
+    ],
+    "salary": {
+      "min": 40000,
+      "max": 180000,
+      "currency": "USD",
+      "period": "yearly",
+      "isEstimated": false
+    },
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1136594",
+    "postedAt": "2026-08-13T16:06:05+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136724",
+    "source": "remoteok",
+    "title": "Porter",
+    "company": "W Hotels",
+    "location": "Sydney,",
+    "remote": true,
+    "techTags": [
+      "golang",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-porter-w-hotels-1136724",
+    "postedAt": "2026-08-13T14:45:57+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136712",
+    "source": "remoteok",
+    "title": "Store Manager Dan Murphy's Canberra Region",
+    "company": "Dan Murphy's",
+    "location": "Majura,",
+    "remote": true,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-store-manager-dan-murphys-canberra-region-dan-murphys-1136712",
+    "postedAt": "2026-08-13T12:41:50+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136789",
+    "source": "remoteok",
+    "title": "Facilities Planner",
+    "company": "Booz Allen Hamilton",
+    "location": "é£è¦é½å¸é¨,",
+    "remote": true,
+    "techTags": [
+      "javascript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-facilities-planner-booz-allen-hamilton-1136789",
+    "postedAt": "2026-08-13T02:09:24+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136857",
+    "source": "remoteok",
+    "title": "Real Time Drilling Ops Centre Analyst",
+    "company": "SLB",
+    "location": "Dehradun,",
+    "remote": true,
+    "techTags": [
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-real-time-drilling-ops-centre-analyst-slb-1136857",
+    "postedAt": "2026-08-12T22:34:19+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136569",
+    "source": "remoteok",
+    "title": "Software Engineer II Golang",
+    "company": "Stone",
+    "location": "Remoto",
+    "remote": true,
+    "techTags": [
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-ii-golang-stone-1136569",
+    "postedAt": "2026-08-12T16:01:04+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136920",
+    "source": "remoteok",
+    "title": "Valet Driver",
+    "company": "Marina Bay Sands",
+    "location": "Singapore,",
+    "remote": true,
+    "techTags": [
+      "docker",
+      "golang",
+      "postgres",
+      "python",
+      "react",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-valet-driver-marina-bay-sands-1136920",
+    "postedAt": "2026-08-12T14:27:06+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136783",
+    "source": "remoteok",
+    "title": "Test Req",
+    "company": "ç¾äº",
+    "location": "æé½å¸,",
+    "remote": true,
+    "techTags": [
+      "javascript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-test-req-1136783",
+    "postedAt": "2026-08-12T13:09:33+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136779",
+    "source": "remoteok",
+    "title": "Support Operations",
+    "company": "Aditya Birla Group",
+    "location": "Dadra &amp; Nagar Haveli,",
+    "remote": true,
+    "techTags": [
+      "javascript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-support-operations-aditya-birla-group-1136779",
+    "postedAt": "2026-08-12T09:33:42+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136713",
+    "source": "remoteok",
+    "title": "Store Manager Liquorland Wollongong",
+    "company": "Coles Liquor",
+    "location": "Wollongong,",
+    "remote": true,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-store-manager-liquorland-wollongong-coles-liquor-1136713",
+    "postedAt": "2026-08-12T06:37:47+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136791",
+    "source": "remoteok",
+    "title": "Affiliate",
+    "company": "Knowledge Wave  India",
+    "location": "Sikar,",
+    "remote": true,
+    "techTags": [
+      "javascript"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-affiliate-knowledge-wave-india-1136791",
+    "postedAt": "2026-08-12T06:33:41+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "remoteok:1136571",
+    "source": "remoteok",
+    "title": "Coffee Roaster Campos Coffee",
+    "company": "JDE Peet's",
+    "location": "Banksmeadow,",
+    "remote": true,
+    "techTags": [
+      "go",
+      "golang"
+    ],
+    "salary": null,
+    "url": "https://remoteOK.com/remote-jobs/remote-coffee-roaster-campos-coffee-jde-peets-1136571",
+    "postedAt": "2026-08-12T05:32:34+00:00",
+    "fetchedAt": "2026-08-19T01:23:02.228Z"
+  },
+  {
+    "id": "arbeitnow:principal-data-strategist-cologne-hamburg-munich-stuttgart-374355",
+    "source": "arbeitnow",
+    "title": "Principal Data Strategist (m/f/d)",
+    "company": "thoughtworks",
+    "location": "Cologne; Hamburg; Munich; Stuttgart",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/thoughtworks/principal-data-strategist-cologne-hamburg-munich-stuttgart-374355",
+    "postedAt": "2026-08-18T23:55:22.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-software-engineer-backend-118699",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer, Backend",
+    "company": "Camunda",
+    "location": "Remote",
+    "remote": true,
+    "techTags": [
+      "docker",
+      "java",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-software-engineer-backend-118699",
+    "postedAt": "2026-08-18T23:40:19.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:werkstudent-all-genders-robuste-feed-forward-3d-rekonstruktion-fur-dynamische-szenen-augsburg-206453",
+    "source": "arbeitnow",
+    "title": "Werkstudent (all genders) – Robuste Feed-Forward-3D-Rekonstruktion für dynamische Szenen",
+    "company": "Xitaso",
+    "location": "Augsburg",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/xitaso/werkstudent-all-genders-robuste-feed-forward-3d-rekonstruktion-fur-dynamische-szenen-augsburg-206453",
+    "postedAt": "2026-08-18T23:29:54.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:firewall-network-security-engineer-all-genders-leipzig-121470",
+    "source": "arbeitnow",
+    "title": "Firewall & Network Security Engineer (all genders)",
+    "company": "Init Ag",
+    "location": "Leipzig",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/init-ag/firewall-network-security-engineer-all-genders-leipzig-121470",
+    "postedAt": "2026-08-18T23:09:40.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-ai-native-fullstack-engineer-de-munchen-465431",
+    "source": "arbeitnow",
+    "title": "Senior AI-Native Fullstack Engineer (m/w/d)",
+    "company": "Zvoove",
+    "location": "DE | München",
+    "remote": false,
+    "techTags": [
+      ".net",
+      "aws",
+      "c#",
+      "java",
+      "sql",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/zvoove/senior-ai-native-fullstack-engineer-de-munchen-465431",
+    "postedAt": "2026-08-18T23:09:15.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:golang-entwickler-remote-deutschland-berlin-442801",
+    "source": "arbeitnow",
+    "title": "Golang Entwickler (m/w/d) - Remote (Deutschland)",
+    "company": "Muxon",
+    "location": "Berlin",
+    "remote": true,
+    "techTags": [
+      "docker",
+      "go",
+      "golang",
+      "kubernetes",
+      "postgresql",
+      "redis"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/muxon/golang-entwickler-remote-deutschland-berlin-442801",
+    "postedAt": "2026-08-18T21:30:25.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-dsp-engineer-kassel-hesse-186174",
+    "source": "arbeitnow",
+    "title": "Senior DSP Engineer",
+    "company": "Axon",
+    "location": "Kassel, Hesse",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "css",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-dsp-engineer-kassel-hesse-186174",
+    "postedAt": "2026-08-18T20:55:09.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-devops-engineer-berlin-170917",
+    "source": "arbeitnow",
+    "title": "Senior DevOps Engineer",
+    "company": "SumUp",
+    "location": "Berlin, Germany",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "go",
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/sumup/senior-devops-engineer-berlin-170917",
+    "postedAt": "2026-08-18T20:45:24.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-quality-assurance-engineer-germany-390882",
+    "source": "arbeitnow",
+    "title": "Quality Assurance Engineer (m/f/d)",
+    "company": "Hero Software",
+    "location": "Germany",
+    "remote": true,
+    "techTags": [
+      "html"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/hero-software/remote-quality-assurance-engineer-germany-390882",
+    "postedAt": "2026-08-18T20:40:26.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-quality-assurance-engineer-berlin-278465",
+    "source": "arbeitnow",
+    "title": "Quality Assurance Engineer (m/f/d)",
+    "company": "Hero Software",
+    "location": "Berlin, Germany",
+    "remote": true,
+    "techTags": [
+      "html"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/hero-software/remote-quality-assurance-engineer-berlin-278465",
+    "postedAt": "2026-08-18T20:40:26.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-quality-assurance-engineer-hanover-79244",
+    "source": "arbeitnow",
+    "title": "Quality Assurance Engineer (m/f/d)",
+    "company": "Hero Software",
+    "location": "Hanover, Germany",
+    "remote": true,
+    "techTags": [
+      "html"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/hero-software/remote-quality-assurance-engineer-hanover-79244",
+    "postedAt": "2026-08-18T20:40:26.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:it-engineer-freiburg-388403",
+    "source": "arbeitnow",
+    "title": "IT Engineer",
+    "company": "Black Forest Labs",
+    "location": "Freiburg",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/it-engineer-freiburg-388403",
+    "postedAt": "2026-08-18T20:40:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:enterprise-account-executive-germany-302637",
+    "source": "arbeitnow",
+    "title": "Enterprise Account Executive",
+    "company": "Redis",
+    "location": "Germany",
+    "remote": false,
+    "techTags": [
+      "go",
+      "redis"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/redis/enterprise-account-executive-germany-302637",
+    "postedAt": "2026-08-18T20:40:15.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-product-manager-agents-berlin-182470",
+    "source": "arbeitnow",
+    "title": "Senior Product Manager - Agents",
+    "company": "Superhuman",
+    "location": "Hub - Berlin",
+    "remote": false,
+    "techTags": [
+      "express",
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/superhuman/senior-product-manager-agents-berlin-182470",
+    "postedAt": "2026-08-18T20:40:13.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-berlin-89243",
+    "source": "arbeitnow",
+    "title": "Data Engineer",
+    "company": "Superhuman",
+    "location": "Hub - Berlin",
+    "remote": false,
+    "techTags": [
+      "go",
+      "java",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/superhuman/data-engineer-berlin-89243",
+    "postedAt": "2026-08-18T20:40:12.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:future-projects-thermal-engineer-munich-16463",
+    "source": "arbeitnow",
+    "title": "Future Projects Thermal Engineer",
+    "company": "The Exploration Company",
+    "location": "Munich, Germany",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/future-projects-thermal-engineer-munich-16463",
+    "postedAt": "2026-08-18T20:40:05.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-sales-strategy-operations-managerin-munchen-70410",
+    "source": "arbeitnow",
+    "title": "Senior Sales Strategy & Operations Manager*in (w/m/d)",
+    "company": "FTAPI GmbH",
+    "location": "München",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/ftapi-gmbh/senior-sales-strategy-operations-managerin-munchen-70410",
+    "postedAt": "2026-08-18T20:10:02.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-field-operations-managerin-munchen-168096",
+    "source": "arbeitnow",
+    "title": "Senior Field Operations Manager*in (w/m/d)",
+    "company": "FTAPI GmbH",
+    "location": "München",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/ftapi-gmbh/senior-field-operations-managerin-munchen-168096",
+    "postedAt": "2026-08-18T20:10:02.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:junior-ai-go-to-market-engineer-munchen-336609",
+    "source": "arbeitnow",
+    "title": "(Junior) AI Go-to-Market Engineer (w/m/d)",
+    "company": "FTAPI GmbH",
+    "location": "München",
+    "remote": false,
+    "techTags": [
+      "go",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/ftapi-gmbh/junior-ai-go-to-market-engineer-munchen-336609",
+    "postedAt": "2026-08-18T20:10:02.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:platform-and-integration-engineer-security-telemetry-32h-berlin-447900",
+    "source": "arbeitnow",
+    "title": "Platform and Integration Engineer, Security Telemetry (32h)",
+    "company": "RedMimicry GmbH",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "docker",
+      "go",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/redmimicry-gmbh/platform-and-integration-engineer-security-telemetry-32h-berlin-447900",
+    "postedAt": "2026-08-18T18:30:28.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-ai-ml-engineer-security-log-intelligence-berlin-431641",
+    "source": "arbeitnow",
+    "title": "Senior AI/ML Engineer, Security Log Intelligence",
+    "company": "RedMimicry GmbH",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/redmimicry-gmbh/senior-ai-ml-engineer-security-log-intelligence-berlin-431641",
+    "postedAt": "2026-08-18T18:30:28.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:junior-ai-ml-engineer-data-and-evaluation-berlin-438979",
+    "source": "arbeitnow",
+    "title": "Junior AI/ML Engineer, Data and Evaluation",
+    "company": "RedMimicry GmbH",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/redmimicry-gmbh/junior-ai-ml-engineer-data-and-evaluation-berlin-438979",
+    "postedAt": "2026-08-18T18:30:28.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:full-stack-engineer-security-analytics-berlin-400966",
+    "source": "arbeitnow",
+    "title": "Full Stack Engineer, Security Analytics",
+    "company": "RedMimicry GmbH",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "go",
+      "javascript",
+      "sql",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/redmimicry-gmbh/full-stack-engineer-security-analytics-berlin-400966",
+    "postedAt": "2026-08-18T18:00:38.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-scientist-workforce-management-analytics-berlin-311902",
+    "source": "arbeitnow",
+    "title": "Senior Data Scientist, Workforce Management Analytics",
+    "company": "wolt",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/wolt/senior-data-scientist-workforce-management-analytics-berlin-311902",
+    "postedAt": "2026-08-18T17:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:sr-solutions-engineer-munich-186893",
+    "source": "arbeitnow",
+    "title": "Sr. Solutions Engineer",
+    "company": "databricks",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-solutions-engineer-munich-186893",
+    "postedAt": "2026-08-18T17:55:19.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-solutions-architect-edw-enterprise-data-warehouse-migrations-berlin-munich-271828",
+    "source": "arbeitnow",
+    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+    "company": "databricks",
+    "location": "Berlin; Munich",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-berlin-munich-271828",
+    "postedAt": "2026-08-18T17:55:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:account-executive-ii-munich-51757",
+    "source": "arbeitnow",
+    "title": "Account Executive II",
+    "company": "beyondtrust",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/beyondtrust/account-executive-ii-munich-51757",
+    "postedAt": "2026-08-18T17:55:12.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:principal-software-engineer-typescript-backendheavy-berlin-413158",
+    "source": "arbeitnow",
+    "title": "Principal Software Engineer (TypeScript, Backend‑Heavy)",
+    "company": "Rematiq Gmbh",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "azure",
+      "css",
+      "docker",
+      "express",
+      "kubernetes",
+      "node",
+      "node.js",
+      "postgresql",
+      "react",
+      "tailwind",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/principal-software-engineer-typescript-backendheavy-berlin-413158",
+    "postedAt": "2026-08-18T17:40:25.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:enterprise-account-executive-germany-335063",
+    "source": "arbeitnow",
+    "title": "Enterprise Account Executive",
+    "company": "Redis",
+    "location": "Germany",
+    "remote": false,
+    "techTags": [
+      "go",
+      "redis"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/redis/enterprise-account-executive-germany-335063",
+    "postedAt": "2026-08-18T17:40:19.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:fachinformatiker-fur-systemintegration-frankfurt-am-main-344638",
+    "source": "arbeitnow",
+    "title": "Fachinformatiker für Systemintegration (m/w/d)",
+    "company": "ANGEHEUERT GmbH",
+    "location": "Frankfurt am Main, Hessen, Deutschland",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/fachinformatiker-fur-systemintegration-frankfurt-am-main-344638",
+    "postedAt": "2026-08-18T17:30:22.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-it-product-owner-data-platform-43391",
+    "source": "arbeitnow",
+    "title": "(Senior) IT Product Owner Data Platform (m/w/d)",
+    "company": "OXG Glasfaser GmbH",
+    "location": "Düsseldorf und Remote",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/oxg-glasfaser-gmbh/remote-senior-it-product-owner-data-platform-43391",
+    "postedAt": "2026-08-18T17:30:16.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-manager-data-science-ai-engineering-264219",
+    "source": "arbeitnow",
+    "title": "Senior Manager Data Science & AI Engineering (w/m/d)",
+    "company": "Eraneos",
+    "location": "Hamburg, München, Düsseldorf, remote",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/eraneos/remote-senior-manager-data-science-ai-engineering-264219",
+    "postedAt": "2026-08-18T17:29:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-manager-data-analytics-134976",
+    "source": "arbeitnow",
+    "title": "Senior Manager Data Analytics (w/m/d)",
+    "company": "Eraneos",
+    "location": "Hamburg, München, Düsseldorf, remote",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/eraneos/remote-senior-manager-data-analytics-134976",
+    "postedAt": "2026-08-18T17:29:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-analytics-engineer-all-genders-281631",
+    "source": "arbeitnow",
+    "title": "Senior Analytics Engineer (all genders)",
+    "company": "Eraneos",
+    "location": "Hamburg, München, Düsseldorf, remote",
+    "remote": false,
+    "techTags": [
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/eraneos/remote-senior-analytics-engineer-all-genders-281631",
+    "postedAt": "2026-08-18T17:29:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-ai-engineer-300978",
+    "source": "arbeitnow",
+    "title": "Senior AI Engineer (w/m/d)",
+    "company": "Eraneos",
+    "location": "Hamburg, München, Düsseldorf, remote",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "docker",
+      "gcp",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/eraneos/remote-senior-ai-engineer-300978",
+    "postedAt": "2026-08-18T17:29:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:site-reliability-engineering-lead-bochum-73858",
+    "source": "arbeitnow",
+    "title": "Site Reliability Engineering Lead  (f/m/d)",
+    "company": "Sonar",
+    "location": "Bochum",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/sonar/site-reliability-engineering-lead-bochum-73858",
+    "postedAt": "2026-08-18T17:05:02.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:werkstudentin-marketing-munich-243404",
+    "source": "arbeitnow",
+    "title": "Werkstudent:in Marketing (m/w/d)",
+    "company": "Soley GmbH",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/soley-gmbh/werkstudentin-marketing-munich-243404",
+    "postedAt": "2026-08-18T17:00:34.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-developer-linux-python-integrations-remote-dusseldorf-486714",
+    "source": "arbeitnow",
+    "title": "Software Developer Linux Python Integrations (m/w/d) REMOTE",
+    "company": "Pont Connects e.K.",
+    "location": "Düsseldorf",
+    "remote": true,
+    "techTags": [
+      "css",
+      "docker",
+      "javascript",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/pont-connects-ek/software-developer-linux-python-integrations-remote-dusseldorf-486714",
+    "postedAt": "2026-08-18T17:00:34.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:automation-ai-specialist-munchen-229852",
+    "source": "arbeitnow",
+    "title": "Automation & AI Specialist (m/w/d)",
+    "company": "WorkflowX",
+    "location": "München",
+    "remote": true,
+    "techTags": [
+      "css",
+      "html",
+      "javascript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/workflowx/automation-ai-specialist-munchen-229852",
+    "postedAt": "2026-08-18T15:30:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-ux-ui-designer-freelance-berlin-206505",
+    "source": "arbeitnow",
+    "title": "Senior UX/UI Designer - Freelance (m/f/d)",
+    "company": "New Monday GmbH",
+    "location": "Berlin",
+    "remote": true,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/new-monday-gmbh/senior-ux-ui-designer-freelance-berlin-206505",
+    "postedAt": "2026-08-18T15:30:38.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-developer-development-coordinator-net-ai-gestutzte-produktentwicklung-frankfurt-459907",
+    "source": "arbeitnow",
+    "title": "Senior Software Developer & Development Coordinator (m/w/d) – .NET & AI-gestützte Produktentwicklung",
+    "company": "QualityHosting GmbH",
+    "location": "Frankfurt",
+    "remote": false,
+    "techTags": [
+      ".net",
+      "azure",
+      "c#"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/qualityhosting-gmbh/senior-software-developer-development-coordinator-net-ai-gestutzte-produktentwicklung-frankfurt-459907",
+    "postedAt": "2026-08-18T15:20:27.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:engineering-manager-scheduling-team-berlin-berlin-111613",
+    "source": "arbeitnow",
+    "title": "Engineering Manager Scheduling Team  (x/f/m)",
+    "company": "Doctolib",
+    "location": "Berlin, Berlin",
+    "remote": false,
+    "techTags": [
+      "kotlin",
+      "postgres",
+      "rails",
+      "react",
+      "redis",
+      "ruby",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/doctolib/engineering-manager-scheduling-team-berlin-berlin-111613",
+    "postedAt": "2026-08-18T15:15:45.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:enterprise-account-executive-dach-496962",
+    "source": "arbeitnow",
+    "title": "Enterprise Account Executive - DACH",
+    "company": "chainguard",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "docker",
+      "go",
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/chainguard/enterprise-account-executive-dach-496962",
+    "postedAt": "2026-08-18T15:15:45.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-future-opportunities-london-292728",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer - Future Opportunities",
+    "company": "Baringa",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      ".net",
+      "angular",
+      "aws",
+      "azure",
+      "c#",
+      "django",
+      "java",
+      "python",
+      "react",
+      "spring",
+      "sql",
+      "vue"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/senior-software-engineer-future-opportunities-london-292728",
+    "postedAt": "2026-08-18T21:55:31.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-manager-director-operating-model-organisation-design-london-498575",
+    "source": "arbeitnow",
+    "title": "Senior Manager / Director, Operating Model & Organisation Design",
+    "company": "Baringa",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/senior-manager-director-operating-model-organisation-design-london-498575",
+    "postedAt": "2026-08-18T21:55:31.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-cyber-security-engineer-190385",
+    "source": "arbeitnow",
+    "title": "Senior Cyber Security Engineer",
+    "company": "Baringa",
+    "location": "London; Remote",
+    "remote": false,
+    "techTags": [
+      "azure"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-senior-cyber-security-engineer-190385",
+    "postedAt": "2026-08-18T21:55:31.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:aws-platform-engineer-developer-london-210429",
+    "source": "arbeitnow",
+    "title": "AWS Platform Engineer: Developer",
+    "company": "Baringa",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "javascript",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/aws-platform-engineer-developer-london-210429",
+    "postedAt": "2026-08-18T21:55:30.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-customer-strategy-operations-manager-london-472403",
+    "source": "arbeitnow",
+    "title": "Senior Customer Strategy & Operations Manager",
+    "company": "Mixpanel",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mixpanel/senior-customer-strategy-operations-manager-london-472403",
+    "postedAt": "2026-08-18T21:55:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:machine-learning-researcher-london-326827",
+    "source": "arbeitnow",
+    "title": "Machine Learning Researcher",
+    "company": "Janestreet",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-researcher-london-326827",
+    "postedAt": "2026-08-18T21:55:09.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-product-data-analyst-consumer-growth-london-424940",
+    "source": "arbeitnow",
+    "title": "Senior Product Data Analyst- Consumer Growth",
+    "company": "SumUp",
+    "location": "London, London, United Kingdom",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-data-analyst-consumer-growth-london-424940",
+    "postedAt": "2026-08-18T21:45:53.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:staff-software-engineer-full-stack-london-257074",
+    "source": "arbeitnow",
+    "title": "Staff Software Engineer - Full-Stack",
+    "company": "Deliveroo",
+    "location": "London - The River Building HQ",
+    "remote": false,
+    "techTags": [
+      "go",
+      "mysql",
+      "postgresql",
+      "python",
+      "redis",
+      "ruby"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/staff-software-engineer-full-stack-london-257074",
+    "postedAt": "2026-08-18T21:40:17.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:head-of-network-management-london-230554",
+    "source": "arbeitnow",
+    "title": "Head of Network Management",
+    "company": "Deliveroo",
+    "location": "London - The River Building HQ",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/head-of-network-management-london-230554",
+    "postedAt": "2026-08-18T21:40:17.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-corporate-security-engineer-london-397408",
+    "source": "arbeitnow",
+    "title": "Senior Corporate Security Engineer",
+    "company": "Deliveroo",
+    "location": "London - The River Building HQ",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "docker",
+      "gcp"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-corporate-security-engineer-london-397408",
+    "postedAt": "2026-08-18T21:40:16.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:finance-and-strategy-senior-associate-london-93976",
+    "source": "arbeitnow",
+    "title": "Finance and Strategy Senior Associate",
+    "company": "Deliveroo",
+    "location": "London - The River Building HQ",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/finance-and-strategy-senior-associate-london-93976",
+    "postedAt": "2026-08-18T21:40:16.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:operations-associate-london-304996",
+    "source": "arbeitnow",
+    "title": "Operations Associate",
+    "company": "Unity Advisory",
+    "location": "London, Mayfair",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/unity-advisory/operations-associate-london-304996",
+    "postedAt": "2026-08-18T21:40:14.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-integration-test-engineer-maritime-autonomy-all-genders-plymouth-14565",
+    "source": "arbeitnow",
+    "title": "Software Integration & Test Engineer (Maritime Autonomy) (all genders)",
+    "company": "Stark",
+    "location": "Plymouth",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/stark/software-integration-test-engineer-maritime-autonomy-all-genders-plymouth-14565",
+    "postedAt": "2026-08-18T21:10:00.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-219495",
+    "source": "arbeitnow",
+    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+    "company": "databricks",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-219495",
+    "postedAt": "2026-08-18T18:55:14.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:microsoft-partner-sales-manger-london-437484",
+    "source": "arbeitnow",
+    "title": "Microsoft Partner Sales Manger",
+    "company": "Fireworks",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fireworks/microsoft-partner-sales-manger-london-437484",
+    "postedAt": "2026-08-18T18:40:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:applied-machine-learning-engineer-emea-london-353394",
+    "source": "arbeitnow",
+    "title": "Applied Machine Learning Engineer, EMEA",
+    "company": "Fireworks",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fireworks/applied-machine-learning-engineer-emea-london-353394",
+    "postedAt": "2026-08-18T18:40:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:ai-field-engineer-emea-london-136196",
+    "source": "arbeitnow",
+    "title": "AI Field Engineer, EMEA",
+    "company": "Fireworks",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "kubernetes",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fireworks/ai-field-engineer-emea-london-136196",
+    "postedAt": "2026-08-18T18:40:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-sales-compensation-lead-292505",
+    "source": "arbeitnow",
+    "title": "Sales Compensation Lead",
+    "company": "Fireworks",
+    "location": "Remote",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fireworks/remote-sales-compensation-lead-292505",
+    "postedAt": "2026-08-18T18:40:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-solutions-engineer-london-hybrid-london-238299",
+    "source": "arbeitnow",
+    "title": "Senior Solutions Engineer - London",
+    "company": "Drata",
+    "location": "Hybrid - London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "gcp",
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/drata/senior-solutions-engineer-london-hybrid-london-238299",
+    "postedAt": "2026-08-18T18:40:13.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:solutions-engineer-london-hybrid-london-126766",
+    "source": "arbeitnow",
+    "title": "Solutions Engineer - London",
+    "company": "Drata",
+    "location": "Hybrid - London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/drata/solutions-engineer-london-hybrid-london-126766",
+    "postedAt": "2026-08-18T18:40:13.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-enterprise-account-executive-emea-196261",
+    "source": "arbeitnow",
+    "title": "Enterprise Account Executive - EMEA",
+    "company": "Drata",
+    "location": "Remote - EMEA",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/drata/remote-enterprise-account-executive-emea-196261",
+    "postedAt": "2026-08-18T18:40:13.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:sales-development-representative-emea-hybrid-london-168839",
+    "source": "arbeitnow",
+    "title": "Sales Development Representative - EMEA",
+    "company": "Drata",
+    "location": "Hybrid - London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/drata/sales-development-representative-emea-hybrid-london-168839",
+    "postedAt": "2026-08-18T18:40:13.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-bracknell-477221",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer",
+    "company": "Menlosecurity",
+    "location": "EMEA - UK",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "docker",
+      "gcp",
+      "go",
+      "kubernetes",
+      "nodejs",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-software-engineer-bracknell-477221",
+    "postedAt": "2026-08-18T18:40:10.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-chromium-bracknell-375420",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer (Chromium)",
+    "company": "Menlosecurity",
+    "location": "EMEA - UK",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "c++",
+      "gcp",
+      "kubernetes",
+      "python",
+      "rust"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-software-engineer-chromium-bracknell-375420",
+    "postedAt": "2026-08-18T18:40:10.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-iuk-region-bracknell-476862",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer I(UK region)",
+    "company": "Menlosecurity",
+    "location": "EMEA - UK",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "gcp",
+      "kubernetes",
+      "nodejs",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-software-engineer-iuk-region-bracknell-476862",
+    "postedAt": "2026-08-18T18:40:10.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:solutions-architect-london-32997",
+    "source": "arbeitnow",
+    "title": "Solutions Architect",
+    "company": "veeamsoftware",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "go",
+      "html",
+      "node"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/solutions-architect-london-32997",
+    "postedAt": "2026-08-18T15:55:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:lead-enterprise-account-executive-uki-london-25022",
+    "source": "arbeitnow",
+    "title": "Lead Enterprise Account Executive, UK&I",
+    "company": "veeamsoftware",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go",
+      "html",
+      "node"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/lead-enterprise-account-executive-uki-london-25022",
+    "postedAt": "2026-08-18T15:55:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:lead-enterprise-account-executive-defense-and-public-uki-london-115065",
+    "source": "arbeitnow",
+    "title": "Lead Enterprise Account Executive, Defense and Public UK&I",
+    "company": "veeamsoftware",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go",
+      "html",
+      "node"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/lead-enterprise-account-executive-defense-and-public-uki-london-115065",
+    "postedAt": "2026-08-18T15:55:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-manager-sales-development-london-greater-london-247474",
+    "source": "arbeitnow",
+    "title": "Senior Manager, Sales Development",
+    "company": "Alphasense",
+    "location": "London, Greater London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/senior-manager-sales-development-london-greater-london-247474",
+    "postedAt": "2026-08-18T15:55:09.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-scientist-london-414675",
+    "source": "arbeitnow",
+    "title": "Senior Data Scientist",
+    "company": "Geniussports",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "c++",
+      "docker",
+      "python",
+      "rust"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/geniussports/senior-data-scientist-london-414675",
+    "postedAt": "2026-08-18T15:55:05.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-science-manager-london-98946",
+    "source": "arbeitnow",
+    "title": "Senior Data Science Manager",
+    "company": "Geniussports",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "c++",
+      "docker",
+      "python",
+      "rust"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/geniussports/senior-data-science-manager-london-98946",
+    "postedAt": "2026-08-18T15:55:05.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-full-stack-engineer-hawkai-budapest-311397",
+    "source": "arbeitnow",
+    "title": "Senior Full Stack Engineer - (HawkAI)",
+    "company": "Hawkeyeinnovations",
+    "location": "Budapest, Hungary",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "docker",
+      "java",
+      "node",
+      "node.js",
+      "python",
+      "react",
+      "react native",
+      "redis",
+      "sql",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hawkeyeinnovations/senior-full-stack-engineer-hawkai-budapest-311397",
+    "postedAt": "2026-08-18T15:40:19.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:sr-product-manager-hybridisation-london-335113",
+    "source": "arbeitnow",
+    "title": "Sr Product Manager - Hybridisation",
+    "company": "Kraken",
+    "location": "United Kingdom",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/sr-product-manager-hybridisation-london-335113",
+    "postedAt": "2026-08-18T15:40:15.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:backend-engineer-london-324322",
+    "source": "arbeitnow",
+    "title": "Backend Engineer",
+    "company": "kwiff",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "mysql",
+      "node",
+      "node.js",
+      "nodejs",
+      "postgres",
+      "redis",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kwiff/backend-engineer-london-324322",
+    "postedAt": "2026-08-18T14:00:26.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-go-478037",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer (Go)",
+    "company": "Form3",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "go",
+      "golang",
+      "java",
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/form3/senior-software-engineer-go-478037",
+    "postedAt": "2026-08-18T12:55:15.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:data-analytics-engineer-i-london-438463",
+    "source": "arbeitnow",
+    "title": "Data Analytics Engineer I",
+    "company": "Checkout.com",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "java",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/data-analytics-engineer-i-london-438463",
+    "postedAt": "2026-08-18T12:40:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:learning-and-development-lead-clinic-london-181433",
+    "source": "arbeitnow",
+    "title": "Learning and Development Lead - Clinic",
+    "company": "Montu Uk",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/montu-uk/learning-and-development-lead-clinic-london-181433",
+    "postedAt": "2026-08-18T12:40:19.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:credit-control-and-billing-assistant-6-month-ftc-brighton-hove-111668",
+    "source": "arbeitnow",
+    "title": "Credit Control and Billing Assistant (6-month FTC)",
+    "company": "Tillo",
+    "location": "Hove Office",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/credit-control-and-billing-assistant-6-month-ftc-brighton-hove-111668",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:finance-business-partner-brighton-hove-360660",
+    "source": "arbeitnow",
+    "title": "Finance Business Partner",
+    "company": "Tillo",
+    "location": "Hove Office",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/finance-business-partner-brighton-hove-360660",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:banking-test-architect-406509",
+    "source": "arbeitnow",
+    "title": "Banking Test Architect (m/w/d)",
+    "company": "capco",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go",
+      "node"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/capco/banking-test-architect-406509",
+    "postedAt": "2026-08-18T14:55:43.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-mobility-specialist-immigration-lawyer-172593",
+    "source": "arbeitnow",
+    "title": "Senior Mobility Specialist - Immigration Lawyer",
+    "company": "remotecom",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/remotecom/senior-mobility-specialist-immigration-lawyer-172593",
+    "postedAt": "2026-08-18T14:55:35.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-hr-lifecycle-specialist-employee-relations-and-transitions-emea-hrbp-136983",
+    "source": "arbeitnow",
+    "title": "Senior HR Lifecycle Specialist, Employee Relations and Transitions - EMEA (HRBP)",
+    "company": "remotecom",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/remotecom/senior-hr-lifecycle-specialist-employee-relations-and-transitions-emea-hrbp-136983",
+    "postedAt": "2026-08-18T14:55:35.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:product-manager-billing-platform-109727",
+    "source": "arbeitnow",
+    "title": "Product Manager, Billing Platform",
+    "company": "remotecom",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/remotecom/product-manager-billing-platform-109727",
+    "postedAt": "2026-08-18T14:55:34.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-infrastructure-engineer-germany-242035",
+    "source": "arbeitnow",
+    "title": "Senior Infrastructure Engineer",
+    "company": "Jimdo",
+    "location": "Germany",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "go",
+      "kubernetes",
+      "swift"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/jimdo/senior-infrastructure-engineer-germany-242035",
+    "postedAt": "2026-08-18T14:40:20.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-berlin-279973",
+    "source": "arbeitnow",
+    "title": "Data Engineer",
+    "company": "Superhuman%20Platform%20Inc",
+    "location": "Hub - Berlin",
+    "remote": false,
+    "techTags": [
+      "go",
+      "java",
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/superhuman20platform20inc/data-engineer-berlin-279973",
+    "postedAt": "2026-08-18T14:40:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-consultant-dms-prozessautomatisierung-alle-geschlechter-fulda-232230",
+    "source": "arbeitnow",
+    "title": "Senior Consultant DMS/Prozessautomatisierung (alle Geschlechter)",
+    "company": "it-novum",
+    "location": "Fulda",
+    "remote": true,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/it-novum/senior-consultant-dms-prozessautomatisierung-alle-geschlechter-fulda-232230",
+    "postedAt": "2026-08-18T14:30:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:it-systemadministrator-detmold-489064",
+    "source": "arbeitnow",
+    "title": "IT-Systemadministrator (m/w/d)",
+    "company": "KDV Kanne Datenverarbeitung GmbH",
+    "location": "Detmold",
+    "remote": false,
+    "techTags": [
+      "azure",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/kdv-kanne-datenverarbeitung-gmbh/it-systemadministrator-detmold-489064",
+    "postedAt": "2026-08-18T14:30:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-softwareentwickler-moodle-php-e-learning-380926",
+    "source": "arbeitnow",
+    "title": "Softwareentwickler (m/w/d) Moodle / PHP / E-Learning",
+    "company": "Velptec",
+    "location": "Remote (Deutschland)",
+    "remote": false,
+    "techTags": [
+      "javascript",
+      "mysql",
+      "php",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/velptec/remote-softwareentwickler-moodle-php-e-learning-380926",
+    "postedAt": "2026-08-18T14:10:25.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-customer-solution-architect-ai-automation-deutschland-150736",
+    "source": "arbeitnow",
+    "title": "Senior Customer Solution Architect – AI & Automation (m/f/d)",
+    "company": "Cdq Ag",
+    "location": "Deutschland",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/cdq-ag/senior-customer-solution-architect-ai-automation-deutschland-150736",
+    "postedAt": "2026-08-18T14:10:10.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:werkstudent-product-marketing-munich-364701",
+    "source": "arbeitnow",
+    "title": "Werkstudent (m/w/d) Product Marketing",
+    "company": "Checkmk GmbH",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/checkmk-gmbh/werkstudent-product-marketing-munich-364701",
+    "postedAt": "2026-08-18T14:09:45.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-developer-in-ci-munich-52426",
+    "source": "arbeitnow",
+    "title": "Senior Software Developer (m/f/d) in CI",
+    "company": "Checkmk GmbH",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "docker",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/checkmk-gmbh/senior-software-developer-in-ci-munich-52426",
+    "postedAt": "2026-08-18T14:09:45.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:frontend-entwickler-design-technologist-berlin-2718",
+    "source": "arbeitnow",
+    "title": "Frontend-Entwickler & Design-Technologist*",
+    "company": "AMS Gruppe",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "css",
+      "docker",
+      "laravel",
+      "typescript",
+      "vue"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/ams-gruppe/frontend-entwickler-design-technologist-berlin-2718",
+    "postedAt": "2026-08-18T14:00:24.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-scientist-workforce-management-analytics-berlin-224838",
+    "source": "arbeitnow",
+    "title": "Senior Data Scientist, Workforce Management Analytics",
+    "company": "Wolt - English",
+    "location": "Berlin, Germany",
+    "remote": false,
+    "techTags": [
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/wolt-english/senior-data-scientist-workforce-management-analytics-berlin-224838",
+    "postedAt": "2026-08-18T13:45:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:werkstudent-webentwicklung-leinfelden-echterdingen-445402",
+    "source": "arbeitnow",
+    "title": "Werkstudent Webentwicklung (m/w/d)",
+    "company": "Die Gruppe Werbeagentur GmbH",
+    "location": "Leinfelden-Echterdingen",
+    "remote": false,
+    "techTags": [
+      "css",
+      "html",
+      "javascript",
+      "php"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/die-gruppe-werbeagentur-gmbh/werkstudent-webentwicklung-leinfelden-echterdingen-445402",
+    "postedAt": "2026-08-18T13:30:52.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:embedded-field-application-engineer-gn-fulda-224677",
+    "source": "arbeitnow",
+    "title": "Embedded Field Application Engineer (gn)",
+    "company": "Proemion",
+    "location": "Fulda",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/proemion/embedded-field-application-engineer-gn-fulda-224677",
+    "postedAt": "2026-08-18T13:00:32.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-quality-engineer-pulsnitz-385961",
+    "source": "arbeitnow",
+    "title": "Software Quality Engineer (W/M/D)",
+    "company": "secupay AG",
+    "location": "Pulsnitz",
+    "remote": true,
+    "techTags": [
+      "node",
+      "node.js",
+      "php"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/secupay-ag/software-quality-engineer-pulsnitz-385961",
+    "postedAt": "2026-08-18T12:30:47.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:monitoring-specialist-it-operations-engineer-pulsnitz-240722",
+    "source": "arbeitnow",
+    "title": "Monitoring Specialist/IT Operations Engineer (W/M/D)",
+    "company": "secupay AG",
+    "location": "Pulsnitz",
+    "remote": true,
+    "techTags": [
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/secupay-ag/monitoring-specialist-it-operations-engineer-pulsnitz-240722",
+    "postedAt": "2026-08-18T12:30:46.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:embedded-field-application-engineer-gn-fulda-436301",
+    "source": "arbeitnow",
+    "title": "Embedded Field Application Engineer (gn)",
+    "company": "Proemion",
+    "location": "Fulda",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/proemion/embedded-field-application-engineer-gn-fulda-436301",
+    "postedAt": "2026-08-18T12:30:44.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:oem-applications-engineer-emea-hamburg-82708",
+    "source": "arbeitnow",
+    "title": "OEM Applications Engineer - EMEA",
+    "company": "EVIDENT Europe GmbH",
+    "location": "Hamburg",
+    "remote": true,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/evident-europe-gmbh/oem-applications-engineer-emea-hamburg-82708",
+    "postedAt": "2026-08-18T12:00:36.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:account-executive-enterprise-frankfurt-am-main-27610",
+    "source": "arbeitnow",
+    "title": "Account Executive (m/w/d) - Enterprise",
+    "company": "Omnora GmbH",
+    "location": "Frankfurt am Main",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/omnora-gmbh/account-executive-enterprise-frankfurt-am-main-27610",
+    "postedAt": "2026-08-18T12:00:33.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:lead-account-executive-specialisation-corporate-dach-germany-based-473053",
+    "source": "arbeitnow",
+    "title": "Lead Account Executive, Specialisation - Corporate - DACH (Germany Based)",
+    "company": "hubspotjobs",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/hubspotjobs/lead-account-executive-specialisation-corporate-dach-germany-based-473053",
+    "postedAt": "2026-08-18T11:55:41.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:head-of-data-gsa-europe-berlin-58521",
+    "source": "arbeitnow",
+    "title": "Head of Data - GSA (m/w/d)",
+    "company": "sonymusicentertainment",
+    "location": "Remote",
+    "remote": true,
+    "techTags": [
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/sonymusicentertainment/head-of-data-gsa-europe-berlin-58521",
+    "postedAt": "2026-08-18T11:55:33.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-account-manager-partner-success-berlin-berlin-187283",
+    "source": "arbeitnow",
+    "title": "Senior Account Manager, Partner Success",
+    "company": "bitpanda",
+    "location": "Berlin, Berlin",
+    "remote": false,
+    "techTags": [
+      "go",
+      "node",
+      "swift"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/bitpanda/senior-account-manager-partner-success-berlin-berlin-187283",
+    "postedAt": "2026-08-18T11:55:29.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:sales-intern-indian-market-munich-259643",
+    "source": "arbeitnow",
+    "title": "Sales Intern (Indian Market)",
+    "company": "Emidat GmbH",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/emidat-gmbh/sales-intern-indian-market-munich-259643",
+    "postedAt": "2026-08-18T11:40:24.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:account-director-startups-munich-208834",
+    "source": "arbeitnow",
+    "title": "Account Director, Startups",
+    "company": "OpenAI",
+    "location": "Munich, Germany",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/openai/account-director-startups-munich-208834",
+    "postedAt": "2026-08-18T11:40:10.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:staff-ml-research-scientist-berlin-374729",
+    "source": "arbeitnow",
+    "title": "Staff ML Research Scientist (m/f/d)",
+    "company": "adjoe",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/adjoe/staff-ml-research-scientist-berlin-374729",
+    "postedAt": "2026-08-18T11:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-ml-research-scientist-ai-generative-recommendation-berlin-398984",
+    "source": "arbeitnow",
+    "title": "Senior ML Research Scientist – AI & Generative Recommendation (m/f/d)",
+    "company": "adjoe",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/adjoe/senior-ml-research-scientist-ai-generative-recommendation-berlin-398984",
+    "postedAt": "2026-08-18T11:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:it-support-engineer-frankfurt-am-main-366874",
+    "source": "arbeitnow",
+    "title": "IT Support Engineer (m/w/d)",
+    "company": "ANGEHEUERT GmbH Personalberatung",
+    "location": "Frankfurt am Main",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/it-support-engineer-frankfurt-am-main-366874",
+    "postedAt": "2026-08-18T11:30:30.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:embedded-sw-communication-framework-developer-munich-345884",
+    "source": "arbeitnow",
+    "title": "Embedded SW Communication Framework Developer (m/w/x)",
+    "company": "K-tronik GmbH",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "python",
+      "rust"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/embedded-sw-communication-framework-developer-munich-345884",
+    "postedAt": "2026-08-18T11:30:25.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-crm-managerin-hubspot-hamburg-241485",
+    "source": "arbeitnow",
+    "title": "SENIOR CRM MANAGER*IN (m/w/d) HUBSPOT",
+    "company": "OMR",
+    "location": "Hamburg",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/omr/senior-crm-managerin-hubspot-hamburg-241485",
+    "postedAt": "2026-08-18T11:29:52.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-angular-berlin-344639",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer - Angular (m/f/x)",
+    "company": "neoshare",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "angular",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/neoshare/senior-software-engineer-angular-berlin-344639",
+    "postedAt": "2026-08-18T11:29:41.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:legal-ai-system-architect-berlin-401300",
+    "source": "arbeitnow",
+    "title": "Legal AI System Architect (m/w/d)",
+    "company": "Ypog Law",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "javascript",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/ypog-law/legal-ai-system-architect-berlin-401300",
+    "postedAt": "2026-08-18T11:09:47.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:ai-ml-engineer-generative-ai-legal-ai-berlin-485095",
+    "source": "arbeitnow",
+    "title": "AI/ML Engineer (m/w/d) –  Generative AI + Legal AI",
+    "company": "Ypog Law",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/ypog-law/ai-ml-engineer-generative-ai-legal-ai-berlin-485095",
+    "postedAt": "2026-08-18T11:09:47.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:chief-product-and-technology-officer-remote-healthtech-berlin-396652",
+    "source": "arbeitnow",
+    "title": "Chief Product and Technology Officer - Remote - Healthtech (m/w/d)",
+    "company": "Roger",
+    "location": "Berlin",
+    "remote": true,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/roger/chief-product-and-technology-officer-remote-healthtech-berlin-396652",
+    "postedAt": "2026-08-18T10:00:29.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:teamlead-product-remote-healthtech-berlin-87341",
+    "source": "arbeitnow",
+    "title": "Teamlead Product - Remote - Healthtech (m/w/d)",
+    "company": "Roger",
+    "location": "Berlin",
+    "remote": true,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/roger/teamlead-product-remote-healthtech-berlin-87341",
+    "postedAt": "2026-08-18T10:00:28.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:head-of-product-remote-healthtech-berlin-70330",
+    "source": "arbeitnow",
+    "title": "Head of Product - Remote - Healthtech (m/w/d)",
+    "company": "Roger",
+    "location": "Berlin",
+    "remote": true,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/roger/head-of-product-remote-healthtech-berlin-70330",
+    "postedAt": "2026-08-18T10:00:27.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-people-partner-brighton-hove-322150",
+    "source": "arbeitnow",
+    "title": "Senior People Partner",
+    "company": "Tillo",
+    "location": "Hove Office",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/senior-people-partner-brighton-hove-322150",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:treasury-manager-brighton-hove-419368",
+    "source": "arbeitnow",
+    "title": "Treasury Manager",
+    "company": "Tillo",
+    "location": "Hove Office",
+    "remote": false,
+    "techTags": [
+      "go",
+      "rails",
+      "swift"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/treasury-manager-brighton-hove-419368",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:head-of-revops-brighton-hove-264434",
+    "source": "arbeitnow",
+    "title": "Head of RevOps",
+    "company": "Tillo",
+    "location": "Hove Office",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/head-of-revops-brighton-hove-264434",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-account-manager-brighton-hove-255921",
+    "source": "arbeitnow",
+    "title": "Senior Account Manager",
+    "company": "Tillo",
+    "location": "Hove Office",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/senior-account-manager-brighton-hove-255921",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:commercial-partnerships-lead-london-264376",
+    "source": "arbeitnow",
+    "title": "Commercial Partnerships Lead",
+    "company": "Tillo",
+    "location": "London Office",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/commercial-partnerships-lead-london-264376",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-finops-assistant-6-month-ftc-brighton-hove-60382",
+    "source": "arbeitnow",
+    "title": "Senior FinOps Assistant (6-month FTC)",
+    "company": "Tillo",
+    "location": "Hove Office",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tillo/senior-finops-assistant-6-month-ftc-brighton-hove-60382",
+    "postedAt": "2026-08-18T12:40:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:aws-security-cloud-platform-consultant-london-227558",
+    "source": "arbeitnow",
+    "title": "AWS Security & Cloud Platform Consultant",
+    "company": "Kryptos Technologies limited",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kryptos-technologies-limited/aws-security-cloud-platform-consultant-london-227558",
+    "postedAt": "2026-08-18T10:30:32.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:head-of-growth-london-250987",
+    "source": "arbeitnow",
+    "title": "Head of Growth",
+    "company": "Lua",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/lua/head-of-growth-london-250987",
+    "postedAt": "2026-08-18T09:40:20.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:product-manager-senior-staff-level-london-417643",
+    "source": "arbeitnow",
+    "title": "Product Manager (Senior/Staff-level)",
+    "company": "Synthesia",
+    "location": "Europe",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/synthesia/product-manager-senior-staff-level-london-417643",
+    "postedAt": "2026-08-18T09:40:13.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:customer-retention-specialist-manchester-41683",
+    "source": "arbeitnow",
+    "title": "Customer Retention Specialist",
+    "company": "Street Group",
+    "location": "Manchester",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/customer-retention-specialist-manchester-41683",
+    "postedAt": "2026-08-18T09:40:11.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:customer-success-manager-l2-manchester-213468",
+    "source": "arbeitnow",
+    "title": "Customer Success Manager - L2",
+    "company": "Street Group",
+    "location": "Manchester",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/customer-success-manager-l2-manchester-213468",
+    "postedAt": "2026-08-18T09:40:11.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:business-automation-specialist-customer-care-birmingham-368118",
+    "source": "arbeitnow",
+    "title": "Business Automation Specialist - Customer Care",
+    "company": "Perk",
+    "location": "Birmingham",
+    "remote": false,
+    "techTags": [
+      "go",
+      "spring"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/perk/business-automation-specialist-customer-care-birmingham-368118",
+    "postedAt": "2026-08-18T09:40:09.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:sales-account-executive-enterprise-london-209014",
+    "source": "arbeitnow",
+    "title": "Sales Account Executive, Enterprise",
+    "company": "Behavox",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/behavox/sales-account-executive-enterprise-london-209014",
+    "postedAt": "2026-08-18T06:55:05.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:research-analyst-strategic-communications-london-497316",
+    "source": "arbeitnow",
+    "title": "Research Analyst - Strategic Communications",
+    "company": "iwoca",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "python",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/research-analyst-strategic-communications-london-497316",
+    "postedAt": "2026-08-18T06:40:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-shopify-project-manager-project-lead-396533",
+    "source": "arbeitnow",
+    "title": "Senior Shopify Project Manager / Project Lead (m/w/d)",
+    "company": "Eshop Guide",
+    "location": "Remote",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/eshop-guide/remote-senior-shopify-project-manager-project-lead-396533",
+    "postedAt": "2026-08-18T06:29:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-solutions-engineer-nordilux-472417",
+    "source": "arbeitnow",
+    "title": "Senior Solutions Engineer - Nordilux",
+    "company": "hubspotjobs",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hubspotjobs/senior-solutions-engineer-nordilux-472417",
+    "postedAt": "2026-08-18T03:55:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:lead-presales-solutions-engineer-london-268908",
+    "source": "arbeitnow",
+    "title": "Lead PreSales Solutions Engineer",
+    "company": "hubspotjobs",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hubspotjobs/lead-presales-solutions-engineer-london-268908",
+    "postedAt": "2026-08-18T03:55:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:account-executive-small-business-middle-east-and-africa-flex-london-233957",
+    "source": "arbeitnow",
+    "title": "Account Executive, Small Business - Middle East and Africa",
+    "company": "hubspotjobs",
+    "location": "Flex - London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hubspotjobs/account-executive-small-business-middle-east-and-africa-flex-london-233957",
+    "postedAt": "2026-08-18T03:55:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:account-executive-small-business-middle-east-and-africa-london-298660",
+    "source": "arbeitnow",
+    "title": "Account Executive, Small Business - Middle East and Africa",
+    "company": "hubspotjobs",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hubspotjobs/account-executive-small-business-middle-east-and-africa-london-298660",
+    "postedAt": "2026-08-18T03:55:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-application-security-engineer-london-452412",
+    "source": "arbeitnow",
+    "title": "Senior Application Security Engineer",
+    "company": "Tripadvisor",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/senior-application-security-engineer-london-452412",
+    "postedAt": "2026-08-18T03:55:10.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-finance-operations-manager-12-month-ftc-london-85751",
+    "source": "arbeitnow",
+    "title": "Senior Finance Operations Manager (12 month FTC)",
+    "company": "Kaluza",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/senior-finance-operations-manager-12-month-ftc-london-85751",
+    "postedAt": "2026-08-18T03:55:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:pre-sales-senior-engineer-london-347617",
+    "source": "arbeitnow",
+    "title": "Pre-Sales Senior Engineer",
+    "company": "Kaluza",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "go",
+      "graphql",
+      "node",
+      "node.js",
+      "postgresql",
+      "react",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/pre-sales-senior-engineer-london-347617",
+    "postedAt": "2026-08-18T03:55:08.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:business-automation-specialist-customer-care-birmingham-375218",
+    "source": "arbeitnow",
+    "title": "Business Automation Specialist - Customer Care",
+    "company": "Perk",
+    "location": "Birmingham",
+    "remote": false,
+    "techTags": [
+      "go",
+      "spring"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/perk/business-automation-specialist-customer-care-birmingham-375218",
+    "postedAt": "2026-08-18T03:40:17.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:site-reliability-engineer-london-314252",
+    "source": "arbeitnow",
+    "title": "Site Reliability Engineer",
+    "company": "Transficc",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp",
+      "postgres"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/transficc/site-reliability-engineer-london-314252",
+    "postedAt": "2026-08-18T03:40:10.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:head-of-devops-uk-392769",
+    "source": "arbeitnow",
+    "title": "Head of DevOps",
+    "company": "1inch",
+    "location": "UK",
+    "remote": false,
+    "techTags": [
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/1inch/head-of-devops-uk-392769",
+    "postedAt": "2026-08-18T03:25:14.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:remote-senior-freelance-web-developer-350082",
+    "source": "arbeitnow",
+    "title": "(Senior) Freelance Web Developer",
+    "company": "Berlin Bytes",
+    "location": "Remote",
+    "remote": false,
+    "techTags": [
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/berlin-bytes/remote-senior-freelance-web-developer-350082",
+    "postedAt": "2026-08-18T03:10:09.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:principal-backend-engineer-java-493628",
+    "source": "arbeitnow",
+    "title": "Principal Backend Engineer - Java",
+    "company": "capco",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "aws",
+      "java",
+      "spring",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-backend-engineer-java-493628",
+    "postedAt": "2026-08-18T00:55:30.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-engineer-java-edinburgh-192814",
+    "source": "arbeitnow",
+    "title": "Software Engineer - Java",
+    "company": "Fanduel",
+    "location": "Edinburgh",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "java"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/software-engineer-java-edinburgh-192814",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-engineer-core-marketing-platforms-edinburgh-179760",
+    "source": "arbeitnow",
+    "title": "Software Engineer - Core Marketing Platforms",
+    "company": "Fanduel",
+    "location": "Edinburgh",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "java",
+      "kubernetes",
+      "swift"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/software-engineer-core-marketing-platforms-edinburgh-179760",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-engineer-edinburgh-477888",
+    "source": "arbeitnow",
+    "title": "Software Engineer",
+    "company": "Fanduel",
+    "location": "Edinburgh",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "docker",
+      "java",
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/software-engineer-edinburgh-477888",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-engineer-edinburgh-147757",
+    "source": "arbeitnow",
+    "title": "Software Engineer",
+    "company": "Fanduel",
+    "location": "Edinburgh",
+    "remote": false,
+    "techTags": [
+      "java",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/software-engineer-edinburgh-147757",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-staff-software-engineer-market-making-484140",
+    "source": "arbeitnow",
+    "title": "Senior Staff Software Engineer - Market Making",
+    "company": "Fanduel",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "angular",
+      "javascript",
+      "kotlin",
+      "react",
+      "react native",
+      "swift",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/senior-staff-software-engineer-market-making-484140",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-core-marketing-platforms-edinburgh-284822",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer - Core Marketing Platforms",
+    "company": "Fanduel",
+    "location": "Edinburgh",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "docker",
+      "java",
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/senior-software-engineer-core-marketing-platforms-edinburgh-284822",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-edinburgh-58395",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer",
+    "company": "Fanduel",
+    "location": "Edinburgh",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "docker",
+      "java",
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/senior-software-engineer-edinburgh-58395",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-edinburgh-318318",
+    "source": "arbeitnow",
+    "title": "Data Engineer",
+    "company": "Fanduel",
+    "location": "Edinburgh",
+    "remote": false,
+    "techTags": [
+      "flask",
+      "kubernetes",
+      "python",
+      "redis",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-engineer-edinburgh-318318",
+    "postedAt": "2026-08-18T00:55:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-manager-global-payroll-strategy-and-compliance-152265",
+    "source": "arbeitnow",
+    "title": "Senior Manager, Global Payroll Strategy and Compliance",
+    "company": "Remotereferralboardinternaluseonly",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/remotereferralboardinternaluseonly/senior-manager-global-payroll-strategy-and-compliance-152265",
+    "postedAt": "2026-08-18T00:55:12.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-backend-engineer-marketplace-london-297644",
+    "source": "arbeitnow",
+    "title": "(Senior) Backend Engineer, Marketplace",
+    "company": "Wheely",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "c++",
+      "go",
+      "java",
+      "kubernetes",
+      "mongodb",
+      "postgresql",
+      "python",
+      "redis",
+      "ruby"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/senior-backend-engineer-marketplace-london-297644",
+    "postedAt": "2026-08-17T21:55:32.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-backend-engineer-maps-london-495117",
+    "source": "arbeitnow",
+    "title": "(Senior) Backend Engineer, Maps",
+    "company": "Wheely",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "c++",
+      "go",
+      "java",
+      "kubernetes",
+      "mongodb",
+      "postgresql",
+      "python",
+      "redis",
+      "ruby"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/senior-backend-engineer-maps-london-495117",
+    "postedAt": "2026-08-17T21:55:32.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-platform-architect-uk-450783",
+    "source": "arbeitnow",
+    "title": "Senior Platform Architect - UK",
+    "company": "temporaltechnologies",
+    "location": null,
+    "remote": false,
+    "techTags": [
+      "go",
+      "java",
+      "kubernetes",
+      "python",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/temporaltechnologies/senior-platform-architect-uk-450783",
+    "postedAt": "2026-08-17T21:55:30.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-robotics-london-429195",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer - Robotics",
+    "company": "Applied",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "docker"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/applied/senior-software-engineer-robotics-london-429195",
+    "postedAt": "2026-08-17T21:40:11.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:gnc-engineer-london-66665",
+    "source": "arbeitnow",
+    "title": "GNC Engineer",
+    "company": "Applied",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "docker",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/applied/gnc-engineer-london-66665",
+    "postedAt": "2026-08-17T21:40:11.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-engineer-london-490820",
+    "source": "arbeitnow",
+    "title": "Software Engineer",
+    "company": "Applied",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "docker"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/applied/software-engineer-london-490820",
+    "postedAt": "2026-08-17T21:40:11.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:software-engineer-robotics-london-422651",
+    "source": "arbeitnow",
+    "title": "Software Engineer - Robotics",
+    "company": "Applied",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "docker"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/applied/software-engineer-robotics-london-422651",
+    "postedAt": "2026-08-17T21:40:11.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-london-226925",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer",
+    "company": "Applied",
+    "location": "London",
+    "remote": false,
+    "techTags": [
+      "c++",
+      "docker",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/applied/senior-software-engineer-london-226925",
+    "postedAt": "2026-08-17T21:40:11.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:softwareentwickler-full-stack-kiel-117973",
+    "source": "arbeitnow",
+    "title": "Softwareentwickler Full-Stack (m/w/d)",
+    "company": "askDANTE systems GmbH",
+    "location": "Kiel",
+    "remote": false,
+    "techTags": [
+      "css",
+      "java",
+      "javascript",
+      "react",
+      "spring",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/askdante-systems-gmbh/softwareentwickler-full-stack-kiel-117973",
+    "postedAt": "2026-08-18T09:20:39.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:head-of-research-lab-munich-164894",
+    "source": "arbeitnow",
+    "title": "Head of Research Lab",
+    "company": "Stealth Robotics Startup",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/stealth-robotics-startup/head-of-research-lab-munich-164894",
+    "postedAt": "2026-08-18T09:00:26.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-marketing-manager-b2b-all-genders-berlin-256460",
+    "source": "arbeitnow",
+    "title": "Senior Marketing Manager B2B (all genders)",
+    "company": "Aroundhome",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-marketing-manager-b2b-all-genders-berlin-256460",
+    "postedAt": "2026-08-18T09:00:24.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:sales-manager-munich-139088",
+    "source": "arbeitnow",
+    "title": "Sales Manager",
+    "company": "Tacto",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/tacto/sales-manager-munich-139088",
+    "postedAt": "2026-08-18T08:40:13.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-controller-ellerau-162487",
+    "source": "arbeitnow",
+    "title": "Senior Controller (m/w/d)",
+    "company": "A-LEVEL",
+    "location": "Ellerau",
+    "remote": false,
+    "techTags": [
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/a-level/senior-controller-ellerau-162487",
+    "postedAt": "2026-08-18T08:30:30.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:bi-specialist-financial-reporting-data-analytics-radolfzell-10657",
+    "source": "arbeitnow",
+    "title": "BI Specialist - Financial Reporting & Data Analytics",
+    "company": "Bell Food Group",
+    "location": "Radolfzell",
+    "remote": false,
+    "techTags": [
+      "azure",
+      "sql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/bell-food-group/bi-specialist-financial-reporting-data-analytics-radolfzell-10657",
+    "postedAt": "2026-08-18T08:30:29.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-microsoft-cloud-transformation-architect-nuremberg-413451",
+    "source": "arbeitnow",
+    "title": "Senior Microsoft Cloud Transformation Architect (m/w/d)",
+    "company": "think about IT GmbH",
+    "location": "Nuremberg",
+    "remote": false,
+    "techTags": [
+      "azure",
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-microsoft-cloud-transformation-architect-nuremberg-413451",
+    "postedAt": "2026-08-18T08:30:27.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-microsoft-ai-copilot-engineer-nuremberg-484583",
+    "source": "arbeitnow",
+    "title": "Senior Microsoft AI & Copilot Engineer (m/w/d)",
+    "company": "think about IT GmbH",
+    "location": "Nuremberg",
+    "remote": false,
+    "techTags": [
+      "azure",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-microsoft-ai-copilot-engineer-nuremberg-484583",
+    "postedAt": "2026-08-18T08:30:26.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-azure-cloud-platform-architect-nuremberg-203308",
+    "source": "arbeitnow",
+    "title": "Senior Azure Cloud Platform Architect (m/w/d)",
+    "company": "think about IT GmbH",
+    "location": "Nuremberg",
+    "remote": false,
+    "techTags": [
+      "azure",
+      "kubernetes"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-azure-cloud-platform-architect-nuremberg-203308",
+    "postedAt": "2026-08-18T08:30:25.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-produktmanager-entlass-manager-mainz-7767",
+    "source": "arbeitnow",
+    "title": "Senior Produktmanager - Entlass-Manager (m/w/d)",
+    "company": "Vp Verbund Pflegehilfe Gmbh",
+    "location": "Mainz",
+    "remote": false,
+    "techTags": [
+      "c#"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/vp-verbund-pflegehilfe-gmbh/senior-produktmanager-entlass-manager-mainz-7767",
+    "postedAt": "2026-08-18T08:30:18.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:forward-deployed-engineer-berlin-60072",
+    "source": "arbeitnow",
+    "title": "Forward Deployed Engineer (m/f/d)",
+    "company": "Blueocean Technologies Gmbh",
+    "location": "Berlin",
+    "remote": false,
+    "techTags": [
+      "postgresql",
+      "python",
+      "vue"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/blueocean-technologies-gmbh/forward-deployed-engineer-berlin-60072",
+    "postedAt": "2026-08-18T08:29:45.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-software-engineer-net-ai-berlin-hybrid-479229",
+    "source": "arbeitnow",
+    "title": "Senior Software Engineer - .Net & AI (m/f/d)",
+    "company": "Rapid Data",
+    "location": "Berlin Hybrid",
+    "remote": false,
+    "techTags": [
+      ".net"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/rapid-data/senior-software-engineer-net-ai-berlin-hybrid-479229",
+    "postedAt": "2026-08-18T08:29:42.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:firmware-validation-engineer-embedded-systems-testing-quality-assurance-de-berlin-290250",
+    "source": "arbeitnow",
+    "title": "Firmware Validation Engineer (m/f/d) | Embedded Systems Testing & Quality Assurance",
+    "company": "Swissbit",
+    "location": "DE-Berlin",
+    "remote": false,
+    "techTags": [
+      "c++"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/swissbit/firmware-validation-engineer-embedded-systems-testing-quality-assurance-de-berlin-290250",
+    "postedAt": "2026-08-18T08:09:37.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-customer-success-manager-alle-geschlechter-hamburg-104781",
+    "source": "arbeitnow",
+    "title": "(Senior) Customer Success Manager (alle Geschlechter)",
+    "company": "Baqend",
+    "location": "Hamburg",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/baqend/senior-customer-success-manager-alle-geschlechter-hamburg-104781",
+    "postedAt": "2026-08-18T08:09:28.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:product-release-manager-kiel-128271",
+    "source": "arbeitnow",
+    "title": "Product Release Manager (m/w/x)",
+    "company": "K-tronik GmbH",
+    "location": "Kiel",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/product-release-manager-kiel-128271",
+    "postedAt": "2026-08-18T07:30:27.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-tech-operations-specialist-all-genders-81021",
+    "source": "arbeitnow",
+    "title": "Senior Tech Operations Specialist (all genders)",
+    "company": "Distribusion Technologies",
+    "location": "All",
+    "remote": false,
+    "techTags": [
+      "postgresql",
+      "sql",
+      "swift"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-tech-operations-specialist-all-genders-81021",
+    "postedAt": "2026-08-18T07:20:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:freelancer-frontend-entwickler-winui-xaml-net-burghausen-456561",
+    "source": "arbeitnow",
+    "title": "Freelancer Frontend-Entwickler (m/w/d) WinUI / XAML / .NET",
+    "company": "senswork GmbH",
+    "location": "Burghausen",
+    "remote": true,
+    "techTags": [
+      ".net",
+      "c#",
+      "graphql"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/senswork-gmbh/freelancer-frontend-entwickler-winui-xaml-net-burghausen-456561",
+    "postedAt": "2026-08-18T07:01:07.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-sap-functional-in-house-consultant-berlin-253624",
+    "source": "arbeitnow",
+    "title": "Senior SAP functional in-house Consultant (m/f/d)",
+    "company": "Flix",
+    "location": "Berlin, Berlin, Germany",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-sap-functional-in-house-consultant-berlin-253624",
+    "postedAt": "2026-08-18T06:45:25.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-sap-functional-in-house-consultant-munchen-13819",
+    "source": "arbeitnow",
+    "title": "Senior SAP functional in-house Consultant (m/f/d)",
+    "company": "Flix",
+    "location": "München, Bayern, Germany",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-sap-functional-in-house-consultant-munchen-13819",
+    "postedAt": "2026-08-18T06:45:25.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-forbach-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-268353",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Forbach, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Forbach",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-forbach-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-268353",
+    "postedAt": "2026-08-18T06:30:36.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-offenbach-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-66425",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Offenbach, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Offenbach",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-offenbach-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-66425",
+    "postedAt": "2026-08-18T06:30:34.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-offenburg-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-13382",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Offenburg, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Offenburg",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-offenburg-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-13382",
+    "postedAt": "2026-08-18T06:30:32.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-oelixdorf-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-334027",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Oelixdorf, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Oelixdorf",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-oelixdorf-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-334027",
+    "postedAt": "2026-08-18T06:30:31.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-waltersdorf-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-27203",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Waltersdorf, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Waltersdorf",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-waltersdorf-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-27203",
+    "postedAt": "2026-08-18T06:30:30.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-adelzhausen-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-324341",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Adelzhausen, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Adelzhausen",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-adelzhausen-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-324341",
+    "postedAt": "2026-08-18T06:30:29.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-nauort-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-325502",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Nauort, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Nauort",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-nauort-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-325502",
+    "postedAt": "2026-08-18T06:30:28.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:steuerberater-in-egelsbach-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-89348",
+    "source": "arbeitnow",
+    "title": "Steuerberater (m/w/d) in Egelsbach, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+    "company": "Taxtalente.de",
+    "location": "Egelsbach",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/taxtalentede/steuerberater-in-egelsbach-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90000eur-89348",
+    "postedAt": "2026-08-18T06:30:26.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:senior-quantum-sales-executive-germany-munchen-bavaria-18091",
+    "source": "arbeitnow",
+    "title": "Senior Quantum Sales Executive - Germany",
+    "company": "ionq",
+    "location": "München, Bavaria",
+    "remote": false,
+    "techTags": [
+      "aws",
+      "azure",
+      "gcp"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/ionq/senior-quantum-sales-executive-germany-munchen-bavaria-18091",
+    "postedAt": "2026-08-18T05:55:23.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:forward-deployed-engineer-munich-370247",
+    "source": "arbeitnow",
+    "title": "Forward Deployed Engineer",
+    "company": "anthropic",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "java",
+      "python",
+      "typescript"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/anthropic/forward-deployed-engineer-munich-370247",
+    "postedAt": "2026-08-18T05:55:04.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:applied-ai-architect-industries-munich-132783",
+    "source": "arbeitnow",
+    "title": "Applied AI Architect, Industries",
+    "company": "anthropic",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "python"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/anthropic/applied-ai-architect-industries-munich-132783",
+    "postedAt": "2026-08-18T05:55:04.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "arbeitnow:commercial-account-executive-dach-munich-448111",
+    "source": "arbeitnow",
+    "title": "Commercial Account Executive | DACH (m/w/d)",
+    "company": "Deepl",
+    "location": "Munich",
+    "remote": false,
+    "techTags": [
+      "go"
+    ],
+    "salary": null,
+    "url": "https://www.arbeitnow.com/jobs/companies/deepl/commercial-account-executive-dach-munich-448111",
+    "postedAt": "2026-08-18T05:40:21.000Z",
+    "fetchedAt": "2026-08-19T01:23:00.896Z"
+  },
+  {
+    "id": "jobicy:151044",
+    "source": "jobicy",
+    "title": "Customer Solution Architect (AMER)",
+    "company": "Supabase",
+    "location": "LATAM,  Canada,  USA",
+    "remote": true,
+    "techTags": [
+      "postgres"
+    ],
+    "salary": null,
+    "url": "https://jobicy.com/jobs/151044-customer-solution-architect-amer",
+    "postedAt": "2026-08-18T17:59:41+00:00",
+    "fetchedAt": "2026-08-19T01:23:01.412Z"
+  },
+  {
+    "id": "jobicy:151041",
+    "source": "jobicy",
+    "title": "Product Manager - Marketplace",
+    "company": "Supabase",
+    "location": "Anywhere",
+    "remote": true,
+    "techTags": [
+      "postgres"
+    ],
+    "salary": null,
+    "url": "https://jobicy.com/jobs/151041-product-manager-marketplace",
+    "postedAt": "2026-08-18T17:59:35+00:00",
+    "fetchedAt": "2026-08-19T01:23:01.412Z"
+  },
+  {
+    "id": "jobicy:151013",
+    "source": "jobicy",
+    "title": "Distributed Systems Testing Software Engineer, Python / Go",
+    "company": "Canonical Ltd.",
+    "location": "Anywhere",
+    "remote": true,
+    "techTags": [
+      "go",
+      "python"
+    ],
+    "salary": null,
+    "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
+    "postedAt": "2026-08-18T11:11:26+00:00",
+    "fetchedAt": "2026-08-19T01:23:01.412Z"
+  }
+]

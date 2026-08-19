@@ -1,0 +1,7886 @@
+[
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Albania",
+    "respondents": 5,
+    "medianCompUsd": 34804,
+    "p25CompUsd": 17734,
+    "p75CompUsd": 118286
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Argentina",
+    "respondents": 36,
+    "medianCompUsd": 46000,
+    "p25CompUsd": 34122,
+    "p75CompUsd": 68245
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Australia",
+    "respondents": 199,
+    "medianCompUsd": 97514,
+    "p25CompUsd": 71510,
+    "p75CompUsd": 117017
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Austria",
+    "respondents": 78,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Bangladesh",
+    "respondents": 21,
+    "medianCompUsd": 9720,
+    "p25CompUsd": 8100,
+    "p75CompUsd": 13189
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Belarus",
+    "respondents": 5,
+    "medianCompUsd": 70000,
+    "p25CompUsd": 58093,
+    "p75CompUsd": 132000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Belgium",
+    "respondents": 69,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 50582,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Bosnia and Herzegovina",
+    "respondents": 7,
+    "medianCompUsd": 50000,
+    "p25CompUsd": 20071,
+    "p75CompUsd": 64080
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Brazil",
+    "respondents": 150,
+    "medianCompUsd": 29126,
+    "p25CompUsd": 12743,
+    "p75CompUsd": 45509
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Bulgaria",
+    "respondents": 39,
+    "medianCompUsd": 66423,
+    "p25CompUsd": 45464,
+    "p75CompUsd": 84808
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Canada",
+    "respondents": 270,
+    "medianCompUsd": 83902,
+    "p25CompUsd": 64933,
+    "p75CompUsd": 109438
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Chile",
+    "respondents": 20,
+    "medianCompUsd": 16541,
+    "p25CompUsd": 14844,
+    "p75CompUsd": 29901
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "China",
+    "respondents": 24,
+    "medianCompUsd": 33428,
+    "p25CompUsd": 21729,
+    "p75CompUsd": 55714
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Colombia",
+    "respondents": 23,
+    "medianCompUsd": 40000,
+    "p25CompUsd": 9787,
+    "p75CompUsd": 55000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Costa Rica",
+    "respondents": 6,
+    "medianCompUsd": 49421,
+    "p25CompUsd": 29652,
+    "p75CompUsd": 72154
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Croatia",
+    "respondents": 24,
+    "medianCompUsd": 56267,
+    "p25CompUsd": 33644,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Czech Republic",
+    "respondents": 82,
+    "medianCompUsd": 56167,
+    "p25CompUsd": 32764,
+    "p75CompUsd": 74000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Denmark",
+    "respondents": 102,
+    "medianCompUsd": 99533,
+    "p25CompUsd": 77760,
+    "p75CompUsd": 116640
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Dominican Republic",
+    "respondents": 6,
+    "medianCompUsd": 22489,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 24376
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Ecuador",
+    "respondents": 7,
+    "medianCompUsd": 50000,
+    "p25CompUsd": 24878,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Egypt",
+    "respondents": 8,
+    "medianCompUsd": 8788,
+    "p25CompUsd": 5992,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Estonia",
+    "respondents": 11,
+    "medianCompUsd": 90491,
+    "p25CompUsd": 29236,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Finland",
+    "respondents": 46,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 51046,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "France",
+    "respondents": 182,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Georgia",
+    "respondents": 10,
+    "medianCompUsd": 47792,
+    "p25CompUsd": 34925,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Germany",
+    "respondents": 480,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 57079,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Greece",
+    "respondents": 44,
+    "medianCompUsd": 41025,
+    "p25CompUsd": 29004,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Guatemala",
+    "respondents": 14,
+    "medianCompUsd": 32531,
+    "p25CompUsd": 26545,
+    "p75CompUsd": 42290
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 10,
+    "medianCompUsd": 47389,
+    "p25CompUsd": 25223,
+    "p75CompUsd": 77707
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Hungary",
+    "respondents": 46,
+    "medianCompUsd": 43375,
+    "p25CompUsd": 27760,
+    "p75CompUsd": 63616
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "India",
+    "respondents": 159,
+    "medianCompUsd": 23248,
+    "p25CompUsd": 11624,
+    "p75CompUsd": 46496
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Indonesia",
+    "respondents": 10,
+    "medianCompUsd": 4192,
+    "p25CompUsd": 3064,
+    "p75CompUsd": 7354
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 25,
+    "medianCompUsd": 16617,
+    "p25CompUsd": 8000,
+    "p75CompUsd": 71217
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Ireland",
+    "respondents": 48,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 87011,
+    "p75CompUsd": 139218
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Isle of Man",
+    "respondents": 6,
+    "medianCompUsd": 66845,
+    "p25CompUsd": 61264,
+    "p75CompUsd": 89853
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Israel",
+    "respondents": 46,
+    "medianCompUsd": 120000,
+    "p25CompUsd": 80000,
+    "p75CompUsd": 147071
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Italy",
+    "respondents": 161,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Japan",
+    "respondents": 27,
+    "medianCompUsd": 44907,
+    "p25CompUsd": 34544,
+    "p75CompUsd": 58725
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Jordan",
+    "respondents": 8,
+    "medianCompUsd": 25811,
+    "p25CompUsd": 12694,
+    "p75CompUsd": 33851
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Kenya",
+    "respondents": 13,
+    "medianCompUsd": 15480,
+    "p25CompUsd": 6192,
+    "p75CompUsd": 61919
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Latvia",
+    "respondents": 16,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 21115,
+    "p75CompUsd": 51046
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Lithuania",
+    "respondents": 26,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 20883,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Malaysia",
+    "respondents": 7,
+    "medianCompUsd": 21206,
+    "p25CompUsd": 14562,
+    "p75CompUsd": 35344
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Malta",
+    "respondents": 5,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Mexico",
+    "respondents": 33,
+    "medianCompUsd": 26320,
+    "p25CompUsd": 15160,
+    "p75CompUsd": 50000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Nepal",
+    "respondents": 6,
+    "medianCompUsd": 5817,
+    "p25CompUsd": 3490,
+    "p75CompUsd": 10908
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Netherlands",
+    "respondents": 186,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "New Zealand",
+    "respondents": 58,
+    "medianCompUsd": 84329,
+    "p25CompUsd": 60235,
+    "p75CompUsd": 96377
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Nigeria",
+    "respondents": 6,
+    "medianCompUsd": 8393,
+    "p25CompUsd": 6456,
+    "p75CompUsd": 9685
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Norway",
+    "respondents": 75,
+    "medianCompUsd": 93886,
+    "p25CompUsd": 79062,
+    "p75CompUsd": 111181
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Pakistan",
+    "respondents": 22,
+    "medianCompUsd": 10746,
+    "p25CompUsd": 5267,
+    "p75CompUsd": 24000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Peru",
+    "respondents": 9,
+    "medianCompUsd": 23404,
+    "p25CompUsd": 14042,
+    "p75CompUsd": 55723
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Philippines",
+    "respondents": 23,
+    "medianCompUsd": 17120,
+    "p25CompUsd": 7989,
+    "p75CompUsd": 43897
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Poland",
+    "respondents": 136,
+    "medianCompUsd": 54580,
+    "p25CompUsd": 28000,
+    "p75CompUsd": 81870
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Portugal",
+    "respondents": 52,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 31324,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Republic of Korea",
+    "respondents": 7,
+    "medianCompUsd": 62836,
+    "p25CompUsd": 44096,
+    "p75CompUsd": 150000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Romania",
+    "respondents": 55,
+    "medianCompUsd": 56518,
+    "p25CompUsd": 25523,
+    "p75CompUsd": 82709
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Russian Federation",
+    "respondents": 22,
+    "medianCompUsd": 38278,
+    "p25CompUsd": 13780,
+    "p75CompUsd": 55687
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Serbia",
+    "respondents": 25,
+    "medianCompUsd": 39599,
+    "p25CompUsd": 15200,
+    "p75CompUsd": 66128
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Singapore",
+    "respondents": 10,
+    "medianCompUsd": 64208,
+    "p25CompUsd": 56241,
+    "p75CompUsd": 79674
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Slovakia",
+    "respondents": 21,
+    "medianCompUsd": 56847,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 76570
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Slovenia",
+    "respondents": 22,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 44086,
+    "p75CompUsd": 71575
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "South Africa",
+    "respondents": 69,
+    "medianCompUsd": 41692,
+    "p25CompUsd": 21142,
+    "p75CompUsd": 61566
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Spain",
+    "respondents": 119,
+    "medianCompUsd": 60328,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Sri Lanka",
+    "respondents": 7,
+    "medianCompUsd": 19983,
+    "p25CompUsd": 7793,
+    "p75CompUsd": 22271
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Sweden",
+    "respondents": 163,
+    "medianCompUsd": 67924,
+    "p25CompUsd": 55346,
+    "p75CompUsd": 78616
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Switzerland",
+    "respondents": 112,
+    "medianCompUsd": 136392,
+    "p25CompUsd": 107874,
+    "p75CompUsd": 161191
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Taiwan",
+    "respondents": 16,
+    "medianCompUsd": 33886,
+    "p25CompUsd": 23720,
+    "p75CompUsd": 44052
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Thailand",
+    "respondents": 12,
+    "medianCompUsd": 64247,
+    "p25CompUsd": 21416,
+    "p75CompUsd": 82603
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Turkey",
+    "respondents": 58,
+    "medianCompUsd": 28000,
+    "p25CompUsd": 16664,
+    "p75CompUsd": 55545
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Ukraine",
+    "respondents": 106,
+    "medianCompUsd": 23966,
+    "p25CompUsd": 4757,
+    "p75CompUsd": 48000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "United Arab Emirates",
+    "respondents": 14,
+    "medianCompUsd": 54460,
+    "p25CompUsd": 40300,
+    "p75CompUsd": 81689
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 492,
+    "medianCompUsd": 88492,
+    "p25CompUsd": 63986,
+    "p75CompUsd": 118443
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "United States of America",
+    "respondents": 1620,
+    "medianCompUsd": 140000,
+    "p25CompUsd": 102000,
+    "p75CompUsd": 180000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Uruguay",
+    "respondents": 9,
+    "medianCompUsd": 55000,
+    "p25CompUsd": 44404,
+    "p75CompUsd": 91177
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 6,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 9600,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "C#",
+    "country": "Viet Nam",
+    "respondents": 7,
+    "medianCompUsd": 11464,
+    "p25CompUsd": 6496,
+    "p75CompUsd": 13374
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Argentina",
+    "respondents": 17,
+    "medianCompUsd": 38388,
+    "p25CompUsd": 27000,
+    "p75CompUsd": 71657
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Australia",
+    "respondents": 114,
+    "medianCompUsd": 91013,
+    "p25CompUsd": 62409,
+    "p75CompUsd": 117017
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Austria",
+    "respondents": 60,
+    "medianCompUsd": 77730,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Bangladesh",
+    "respondents": 24,
+    "medianCompUsd": 6545,
+    "p25CompUsd": 2945,
+    "p75CompUsd": 8182
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Belgium",
+    "respondents": 39,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 45246,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Brazil",
+    "respondents": 84,
+    "medianCompUsd": 21844,
+    "p25CompUsd": 9102,
+    "p75CompUsd": 45873
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Bulgaria",
+    "respondents": 29,
+    "medianCompUsd": 38549,
+    "p25CompUsd": 19927,
+    "p75CompUsd": 59307
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Canada",
+    "respondents": 185,
+    "medianCompUsd": 87550,
+    "p25CompUsd": 64933,
+    "p75CompUsd": 116733
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Chile",
+    "respondents": 12,
+    "medianCompUsd": 31809,
+    "p25CompUsd": 6362,
+    "p75CompUsd": 46653
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "China",
+    "respondents": 38,
+    "medianCompUsd": 41786,
+    "p25CompUsd": 21729,
+    "p75CompUsd": 58500
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Colombia",
+    "respondents": 9,
+    "medianCompUsd": 19575,
+    "p25CompUsd": 5500,
+    "p75CompUsd": 61171
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Croatia",
+    "respondents": 11,
+    "medianCompUsd": 55687,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 64968
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Czech Republic",
+    "respondents": 87,
+    "medianCompUsd": 47742,
+    "p25CompUsd": 32764,
+    "p75CompUsd": 70208
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Denmark",
+    "respondents": 39,
+    "medianCompUsd": 101088,
+    "p25CompUsd": 71539,
+    "p75CompUsd": 116640
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Ecuador",
+    "respondents": 5,
+    "medianCompUsd": 50000,
+    "p25CompUsd": 9892,
+    "p75CompUsd": 100000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Egypt",
+    "respondents": 6,
+    "medianCompUsd": 4793,
+    "p25CompUsd": 3595,
+    "p75CompUsd": 7989
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Estonia",
+    "respondents": 11,
+    "medianCompUsd": 71929,
+    "p25CompUsd": 12776,
+    "p75CompUsd": 104313
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Finland",
+    "respondents": 54,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 53367,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "France",
+    "respondents": 211,
+    "medianCompUsd": 55687,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 84691
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Georgia",
+    "respondents": 8,
+    "medianCompUsd": 53307,
+    "p25CompUsd": 19668,
+    "p75CompUsd": 72600
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Germany",
+    "respondents": 494,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Greece",
+    "respondents": 13,
+    "medianCompUsd": 34804,
+    "p25CompUsd": 21811,
+    "p75CompUsd": 54527
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 5,
+    "medianCompUsd": 76433,
+    "p25CompUsd": 39745,
+    "p75CompUsd": 86624
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Hungary",
+    "respondents": 27,
+    "medianCompUsd": 46266,
+    "p25CompUsd": 24290,
+    "p75CompUsd": 62460
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "India",
+    "respondents": 191,
+    "medianCompUsd": 16274,
+    "p25CompUsd": 6277,
+    "p75CompUsd": 43537
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Indonesia",
+    "respondents": 8,
+    "medianCompUsd": 5883,
+    "p25CompUsd": 4412,
+    "p75CompUsd": 6618
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 14,
+    "medianCompUsd": 23739,
+    "p25CompUsd": 14243,
+    "p75CompUsd": 113947
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Ireland",
+    "respondents": 25,
+    "medianCompUsd": 120655,
+    "p25CompUsd": 90491,
+    "p75CompUsd": 141538
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Israel",
+    "respondents": 34,
+    "medianCompUsd": 120000,
+    "p25CompUsd": 58828,
+    "p75CompUsd": 176485
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Italy",
+    "respondents": 132,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 32484,
+    "p75CompUsd": 59980
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Japan",
+    "respondents": 26,
+    "medianCompUsd": 51816,
+    "p25CompUsd": 34544,
+    "p75CompUsd": 82906
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Kazakhstan",
+    "respondents": 5,
+    "medianCompUsd": 20852,
+    "p25CompUsd": 16218,
+    "p75CompUsd": 28961
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Kenya",
+    "respondents": 7,
+    "medianCompUsd": 23220,
+    "p25CompUsd": 2322,
+    "p75CompUsd": 30000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Latvia",
+    "respondents": 8,
+    "medianCompUsd": 51484,
+    "p25CompUsd": 22275,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Lithuania",
+    "respondents": 13,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Malaysia",
+    "respondents": 5,
+    "medianCompUsd": 19793,
+    "p25CompUsd": 14138,
+    "p75CompUsd": 40056
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Mexico",
+    "respondents": 19,
+    "medianCompUsd": 26320,
+    "p25CompUsd": 12108,
+    "p75CompUsd": 49270
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Netherlands",
+    "respondents": 109,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 110214
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "New Zealand",
+    "respondents": 31,
+    "medianCompUsd": 81318,
+    "p25CompUsd": 54212,
+    "p75CompUsd": 120471
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Norway",
+    "respondents": 39,
+    "medianCompUsd": 96851,
+    "p25CompUsd": 81038,
+    "p75CompUsd": 118593
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Pakistan",
+    "respondents": 21,
+    "medianCompUsd": 7023,
+    "p25CompUsd": 4000,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Peru",
+    "respondents": 5,
+    "medianCompUsd": 34827,
+    "p25CompUsd": 17000,
+    "p75CompUsd": 75000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Philippines",
+    "respondents": 16,
+    "medianCompUsd": 7989,
+    "p25CompUsd": 4390,
+    "p75CompUsd": 17120
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Poland",
+    "respondents": 125,
+    "medianCompUsd": 54580,
+    "p25CompUsd": 28927,
+    "p75CompUsd": 81870
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Portugal",
+    "respondents": 31,
+    "medianCompUsd": 52787,
+    "p25CompUsd": 28424,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Republic of Korea",
+    "respondents": 5,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 29397,
+    "p75CompUsd": 62836
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Romania",
+    "respondents": 33,
+    "medianCompUsd": 38598,
+    "p25CompUsd": 25272,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Russian Federation",
+    "respondents": 34,
+    "medianCompUsd": 26795,
+    "p25CompUsd": 12759,
+    "p75CompUsd": 51140
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Serbia",
+    "respondents": 22,
+    "medianCompUsd": 41765,
+    "p25CompUsd": 19799,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Singapore",
+    "respondents": 13,
+    "medianCompUsd": 117168,
+    "p25CompUsd": 54679,
+    "p75CompUsd": 195280
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Slovakia",
+    "respondents": 14,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 12182,
+    "p75CompUsd": 52207
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Slovenia",
+    "respondents": 14,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 26544,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "South Africa",
+    "respondents": 25,
+    "medianCompUsd": 41692,
+    "p25CompUsd": 20296,
+    "p75CompUsd": 56379
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Spain",
+    "respondents": 78,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Sri Lanka",
+    "respondents": 5,
+    "medianCompUsd": 9992,
+    "p25CompUsd": 7793,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Sweden",
+    "respondents": 90,
+    "medianCompUsd": 73375,
+    "p25CompUsd": 56604,
+    "p75CompUsd": 83857
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Switzerland",
+    "respondents": 95,
+    "medianCompUsd": 142592,
+    "p25CompUsd": 109114,
+    "p75CompUsd": 174022
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Taiwan",
+    "respondents": 19,
+    "medianCompUsd": 33886,
+    "p25CompUsd": 30498,
+    "p75CompUsd": 64384
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Thailand",
+    "respondents": 8,
+    "medianCompUsd": 39772,
+    "p25CompUsd": 21416,
+    "p75CompUsd": 61187
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Turkey",
+    "respondents": 31,
+    "medianCompUsd": 31812,
+    "p25CompUsd": 12119,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Ukraine",
+    "respondents": 67,
+    "medianCompUsd": 31100,
+    "p25CompUsd": 9586,
+    "p75CompUsd": 51600
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "United Arab Emirates",
+    "respondents": 7,
+    "medianCompUsd": 42478,
+    "p25CompUsd": 16338,
+    "p75CompUsd": 54460
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 247,
+    "medianCompUsd": 81685,
+    "p25CompUsd": 57179,
+    "p75CompUsd": 120145
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "United States of America",
+    "respondents": 1102,
+    "medianCompUsd": 142000,
+    "p25CompUsd": 99000,
+    "p75CompUsd": 207000
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Uruguay",
+    "respondents": 7,
+    "medianCompUsd": 44404,
+    "p25CompUsd": 3700,
+    "p75CompUsd": 49338
+  },
+  {
+    "year": 2025,
+    "language": "C++",
+    "country": "Viet Nam",
+    "respondents": 8,
+    "medianCompUsd": 15285,
+    "p25CompUsd": 11464,
+    "p75CompUsd": 21016
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Argentina",
+    "respondents": 20,
+    "medianCompUsd": 34122,
+    "p25CompUsd": 20000,
+    "p75CompUsd": 78000
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Australia",
+    "respondents": 93,
+    "medianCompUsd": 107265,
+    "p25CompUsd": 74761,
+    "p75CompUsd": 143021
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Austria",
+    "respondents": 36,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 63344,
+    "p75CompUsd": 110214
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Bangladesh",
+    "respondents": 19,
+    "medianCompUsd": 13827,
+    "p25CompUsd": 7936,
+    "p75CompUsd": 28637
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Belgium",
+    "respondents": 22,
+    "medianCompUsd": 66841,
+    "p25CompUsd": 46429,
+    "p75CompUsd": 87272
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Brazil",
+    "respondents": 89,
+    "medianCompUsd": 39138,
+    "p25CompUsd": 17082,
+    "p75CompUsd": 63713
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Bulgaria",
+    "respondents": 24,
+    "medianCompUsd": 55687,
+    "p25CompUsd": 41515,
+    "p75CompUsd": 77098
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Canada",
+    "respondents": 154,
+    "medianCompUsd": 109438,
+    "p25CompUsd": 73932,
+    "p75CompUsd": 149565
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Chile",
+    "respondents": 10,
+    "medianCompUsd": 27992,
+    "p25CompUsd": 20358,
+    "p75CompUsd": 46653
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "China",
+    "respondents": 29,
+    "medianCompUsd": 41786,
+    "p25CompUsd": 19500,
+    "p75CompUsd": 69643
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Colombia",
+    "respondents": 11,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 14681,
+    "p75CompUsd": 70000
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Croatia",
+    "respondents": 8,
+    "medianCompUsd": 41765,
+    "p25CompUsd": 36835,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Cyprus",
+    "respondents": 5,
+    "medianCompUsd": 139218,
+    "p25CompUsd": 98612,
+    "p75CompUsd": 139218
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Czech Republic",
+    "respondents": 44,
+    "medianCompUsd": 73625,
+    "p25CompUsd": 46806,
+    "p75CompUsd": 106717
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Denmark",
+    "respondents": 30,
+    "medianCompUsd": 100777,
+    "p25CompUsd": 80871,
+    "p75CompUsd": 128304
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Estonia",
+    "respondents": 9,
+    "medianCompUsd": 104313,
+    "p25CompUsd": 55687,
+    "p75CompUsd": 105573
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Finland",
+    "respondents": 40,
+    "medianCompUsd": 88171,
+    "p25CompUsd": 69087,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "France",
+    "respondents": 158,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Germany",
+    "respondents": 379,
+    "medianCompUsd": 87011,
+    "p25CompUsd": 66128,
+    "p75CompUsd": 110214
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Greece",
+    "respondents": 17,
+    "medianCompUsd": 34804,
+    "p25CompUsd": 23783,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Hungary",
+    "respondents": 33,
+    "medianCompUsd": 58990,
+    "p25CompUsd": 39037,
+    "p75CompUsd": 83858
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "India",
+    "respondents": 148,
+    "medianCompUsd": 23248,
+    "p25CompUsd": 10462,
+    "p75CompUsd": 46496
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Indonesia",
+    "respondents": 25,
+    "medianCompUsd": 7354,
+    "p25CompUsd": 5883,
+    "p75CompUsd": 15933
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 11,
+    "medianCompUsd": 19941,
+    "p25CompUsd": 9496,
+    "p75CompUsd": 94955
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Ireland",
+    "respondents": 18,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 80050,
+    "p75CompUsd": 141538
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Israel",
+    "respondents": 31,
+    "medianCompUsd": 150013,
+    "p25CompUsd": 120000,
+    "p75CompUsd": 191192
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Italy",
+    "respondents": 72,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Japan",
+    "respondents": 26,
+    "medianCompUsd": 65634,
+    "p25CompUsd": 51816,
+    "p75CompUsd": 89815
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Kazakhstan",
+    "respondents": 6,
+    "medianCompUsd": 27802,
+    "p25CompUsd": 21238,
+    "p75CompUsd": 32436
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Kenya",
+    "respondents": 7,
+    "medianCompUsd": 77399,
+    "p25CompUsd": 17415,
+    "p75CompUsd": 128400
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Latvia",
+    "respondents": 7,
+    "medianCompUsd": 83531,
+    "p25CompUsd": 22275,
+    "p75CompUsd": 93856
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Lithuania",
+    "respondents": 7,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 44086,
+    "p75CompUsd": 139218
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Malaysia",
+    "respondents": 5,
+    "medianCompUsd": 28275,
+    "p25CompUsd": 23563,
+    "p75CompUsd": 28275
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Mexico",
+    "respondents": 27,
+    "medianCompUsd": 26320,
+    "p25CompUsd": 12108,
+    "p75CompUsd": 38216
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Nepal",
+    "respondents": 5,
+    "medianCompUsd": 10908,
+    "p25CompUsd": 10908,
+    "p75CompUsd": 17452
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Netherlands",
+    "respondents": 90,
+    "medianCompUsd": 92812,
+    "p25CompUsd": 63808,
+    "p75CompUsd": 125296
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "New Zealand",
+    "respondents": 19,
+    "medianCompUsd": 84329,
+    "p25CompUsd": 46381,
+    "p75CompUsd": 117459
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Nigeria",
+    "respondents": 8,
+    "medianCompUsd": 2402,
+    "p25CompUsd": 1614,
+    "p75CompUsd": 5423
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Norway",
+    "respondents": 36,
+    "medianCompUsd": 82027,
+    "p25CompUsd": 73626,
+    "p75CompUsd": 103769
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Pakistan",
+    "respondents": 10,
+    "medianCompUsd": 8428,
+    "p25CompUsd": 3336,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Peru",
+    "respondents": 5,
+    "medianCompUsd": 21732,
+    "p25CompUsd": 16160,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Philippines",
+    "respondents": 9,
+    "medianCompUsd": 17120,
+    "p25CompUsd": 7989,
+    "p75CompUsd": 35118
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Poland",
+    "respondents": 76,
+    "medianCompUsd": 65586,
+    "p25CompUsd": 36000,
+    "p75CompUsd": 100973
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Portugal",
+    "respondents": 44,
+    "medianCompUsd": 58471,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Republic of Korea",
+    "respondents": 7,
+    "medianCompUsd": 36746,
+    "p25CompUsd": 29397,
+    "p75CompUsd": 62836
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Romania",
+    "respondents": 25,
+    "medianCompUsd": 61756,
+    "p25CompUsd": 27570,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Russian Federation",
+    "respondents": 25,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 17863,
+    "p75CompUsd": 58183
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Serbia",
+    "respondents": 13,
+    "medianCompUsd": 71919,
+    "p25CompUsd": 41707,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Singapore",
+    "respondents": 14,
+    "medianCompUsd": 138259,
+    "p25CompUsd": 79674,
+    "p75CompUsd": 195280
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Slovakia",
+    "respondents": 11,
+    "medianCompUsd": 54527,
+    "p25CompUsd": 30628,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Slovenia",
+    "respondents": 12,
+    "medianCompUsd": 65258,
+    "p25CompUsd": 38285,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "South Africa",
+    "respondents": 17,
+    "medianCompUsd": 59198,
+    "p25CompUsd": 30783,
+    "p75CompUsd": 84568
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Spain",
+    "respondents": 84,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Sri Lanka",
+    "respondents": 6,
+    "medianCompUsd": 9992,
+    "p25CompUsd": 4796,
+    "p75CompUsd": 14987
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Sweden",
+    "respondents": 80,
+    "medianCompUsd": 78616,
+    "p25CompUsd": 62893,
+    "p75CompUsd": 104822
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Switzerland",
+    "respondents": 59,
+    "medianCompUsd": 148791,
+    "p25CompUsd": 123993,
+    "p75CompUsd": 198389
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Taiwan",
+    "respondents": 11,
+    "medianCompUsd": 30498,
+    "p25CompUsd": 23720,
+    "p75CompUsd": 50829
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Thailand",
+    "respondents": 10,
+    "medianCompUsd": 21416,
+    "p25CompUsd": 21416,
+    "p75CompUsd": 27534
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Tunisia",
+    "respondents": 5,
+    "medianCompUsd": 4073,
+    "p25CompUsd": 4073,
+    "p75CompUsd": 6517
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Turkey",
+    "respondents": 24,
+    "medianCompUsd": 25500,
+    "p25CompUsd": 7069,
+    "p75CompUsd": 54535
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "Ukraine",
+    "respondents": 106,
+    "medianCompUsd": 35949,
+    "p25CompUsd": 6902,
+    "p75CompUsd": 66121
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "United Arab Emirates",
+    "respondents": 9,
+    "medianCompUsd": 122534,
+    "p25CompUsd": 54460,
+    "p75CompUsd": 196054
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 208,
+    "medianCompUsd": 111091,
+    "p25CompUsd": 81685,
+    "p75CompUsd": 163370
+  },
+  {
+    "year": 2025,
+    "language": "Go",
+    "country": "United States of America",
+    "respondents": 937,
+    "medianCompUsd": 176131,
+    "p25CompUsd": 126000,
+    "p75CompUsd": 240000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Albania",
+    "respondents": 6,
+    "medianCompUsd": 17734,
+    "p25CompUsd": 17402,
+    "p75CompUsd": 67779
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Algeria",
+    "respondents": 10,
+    "medianCompUsd": 7705,
+    "p25CompUsd": 6472,
+    "p75CompUsd": 20883
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Argentina",
+    "respondents": 94,
+    "medianCompUsd": 39923,
+    "p25CompUsd": 23340,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Australia",
+    "respondents": 355,
+    "medianCompUsd": 97514,
+    "p25CompUsd": 71510,
+    "p75CompUsd": 123518
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Austria",
+    "respondents": 176,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 55223,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Azerbaijan",
+    "respondents": 5,
+    "medianCompUsd": 47036,
+    "p25CompUsd": 29397,
+    "p75CompUsd": 52915
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Bangladesh",
+    "respondents": 61,
+    "medianCompUsd": 8796,
+    "p25CompUsd": 5727,
+    "p75CompUsd": 18818
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Belgium",
+    "respondents": 142,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 48726,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Bolivia",
+    "respondents": 6,
+    "medianCompUsd": 10403,
+    "p25CompUsd": 6069,
+    "p75CompUsd": 19723
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Bosnia and Herzegovina",
+    "respondents": 11,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 21360,
+    "p75CompUsd": 64080
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Brazil",
+    "respondents": 367,
+    "medianCompUsd": 27306,
+    "p25CompUsd": 13289,
+    "p75CompUsd": 54611
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Bulgaria",
+    "respondents": 85,
+    "medianCompUsd": 55687,
+    "p25CompUsd": 29179,
+    "p75CompUsd": 84808
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Canada",
+    "respondents": 552,
+    "medianCompUsd": 86820,
+    "p25CompUsd": 62015,
+    "p75CompUsd": 114545
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Chile",
+    "respondents": 52,
+    "medianCompUsd": 27992,
+    "p25CompUsd": 15000,
+    "p75CompUsd": 42412
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "China",
+    "respondents": 43,
+    "medianCompUsd": 41786,
+    "p25CompUsd": 19500,
+    "p75CompUsd": 69643
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Colombia",
+    "respondents": 63,
+    "medianCompUsd": 24468,
+    "p25CompUsd": 9543,
+    "p75CompUsd": 54320
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Costa Rica",
+    "respondents": 12,
+    "medianCompUsd": 54000,
+    "p25CompUsd": 27000,
+    "p75CompUsd": 85000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Croatia",
+    "respondents": 47,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 26660,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Cuba",
+    "respondents": 5,
+    "medianCompUsd": 7200,
+    "p25CompUsd": 3600,
+    "p75CompUsd": 20883
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Cyprus",
+    "respondents": 11,
+    "medianCompUsd": 83531,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 100933
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Czech Republic",
+    "respondents": 182,
+    "medianCompUsd": 51486,
+    "p25CompUsd": 35900,
+    "p75CompUsd": 70208
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Denmark",
+    "respondents": 127,
+    "medianCompUsd": 94712,
+    "p25CompUsd": 69984,
+    "p75CompUsd": 115085
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Dominican Republic",
+    "respondents": 10,
+    "medianCompUsd": 24376,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 32000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Ecuador",
+    "respondents": 19,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 14000,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Egypt",
+    "respondents": 27,
+    "medianCompUsd": 9586,
+    "p25CompUsd": 4074,
+    "p75CompUsd": 29958
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "El Salvador",
+    "respondents": 5,
+    "medianCompUsd": 52000,
+    "p25CompUsd": 17000,
+    "p75CompUsd": 69600
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Estonia",
+    "respondents": 28,
+    "medianCompUsd": 64968,
+    "p25CompUsd": 31324,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Ethiopia",
+    "respondents": 6,
+    "medianCompUsd": 7279,
+    "p25CompUsd": 1747,
+    "p75CompUsd": 36000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Finland",
+    "respondents": 110,
+    "medianCompUsd": 71929,
+    "p25CompUsd": 53367,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "France",
+    "respondents": 602,
+    "medianCompUsd": 61488,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 82021
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Georgia",
+    "respondents": 18,
+    "medianCompUsd": 57351,
+    "p25CompUsd": 18382,
+    "p75CompUsd": 70000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Germany",
+    "respondents": 1248,
+    "medianCompUsd": 78890,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 100933
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Ghana",
+    "respondents": 11,
+    "medianCompUsd": 7251,
+    "p25CompUsd": 2320,
+    "p75CompUsd": 15082
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Greece",
+    "respondents": 104,
+    "medianCompUsd": 41765,
+    "p25CompUsd": 26683,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Guatemala",
+    "respondents": 18,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 24000,
+    "p75CompUsd": 41600
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 31,
+    "medianCompUsd": 70064,
+    "p25CompUsd": 38217,
+    "p75CompUsd": 87134
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Hungary",
+    "respondents": 109,
+    "medianCompUsd": 45110,
+    "p25CompUsd": 28917,
+    "p75CompUsd": 69400
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "India",
+    "respondents": 538,
+    "medianCompUsd": 15111,
+    "p25CompUsd": 6974,
+    "p75CompUsd": 34872
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Indonesia",
+    "respondents": 40,
+    "medianCompUsd": 5638,
+    "p25CompUsd": 3677,
+    "p75CompUsd": 10295
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 35,
+    "medianCompUsd": 42730,
+    "p25CompUsd": 10682,
+    "p75CompUsd": 94955
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Ireland",
+    "respondents": 84,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 80050,
+    "p75CompUsd": 145018
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Isle of Man",
+    "respondents": 8,
+    "medianCompUsd": 83632,
+    "p25CompUsd": 66845,
+    "p75CompUsd": 95299
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Israel",
+    "respondents": 69,
+    "medianCompUsd": 132364,
+    "p25CompUsd": 88243,
+    "p75CompUsd": 148248
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Italy",
+    "respondents": 293,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 66128
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Japan",
+    "respondents": 72,
+    "medianCompUsd": 51816,
+    "p25CompUsd": 34544,
+    "p75CompUsd": 75997
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Jordan",
+    "respondents": 13,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 25670,
+    "p75CompUsd": 45840
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Kazakhstan",
+    "respondents": 7,
+    "medianCompUsd": 28961,
+    "p25CompUsd": 20852,
+    "p75CompUsd": 54060
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Kenya",
+    "respondents": 35,
+    "medianCompUsd": 17415,
+    "p25CompUsd": 5418,
+    "p75CompUsd": 53405
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Latvia",
+    "respondents": 28,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 26683,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Lebanon",
+    "respondents": 7,
+    "medianCompUsd": 50000,
+    "p25CompUsd": 30000,
+    "p75CompUsd": 65000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Lithuania",
+    "respondents": 35,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Luxembourg",
+    "respondents": 10,
+    "medianCompUsd": 98612,
+    "p25CompUsd": 92812,
+    "p75CompUsd": 109054
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Madagascar",
+    "respondents": 5,
+    "medianCompUsd": 3376,
+    "p25CompUsd": 2251,
+    "p75CompUsd": 21605
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Malaysia",
+    "respondents": 26,
+    "medianCompUsd": 18850,
+    "p25CompUsd": 12123,
+    "p75CompUsd": 32988
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Malta",
+    "respondents": 11,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Mexico",
+    "respondents": 121,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 15792,
+    "p75CompUsd": 52639
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Montenegro",
+    "respondents": 7,
+    "medianCompUsd": 29004,
+    "p25CompUsd": 26683,
+    "p75CompUsd": 45246
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Morocco",
+    "respondents": 17,
+    "medianCompUsd": 25368,
+    "p25CompUsd": 13000,
+    "p75CompUsd": 34804
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Nepal",
+    "respondents": 18,
+    "medianCompUsd": 4363,
+    "p25CompUsd": 3490,
+    "p75CompUsd": 10181
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Netherlands",
+    "respondents": 348,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 54527,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "New Zealand",
+    "respondents": 106,
+    "medianCompUsd": 81318,
+    "p25CompUsd": 54212,
+    "p75CompUsd": 102400
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Nigeria",
+    "respondents": 36,
+    "medianCompUsd": 3228,
+    "p25CompUsd": 1550,
+    "p75CompUsd": 10000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Nomadic",
+    "respondents": 5,
+    "medianCompUsd": 131097,
+    "p25CompUsd": 108913,
+    "p75CompUsd": 180000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Norway",
+    "respondents": 107,
+    "medianCompUsd": 88945,
+    "p25CompUsd": 74120,
+    "p75CompUsd": 109367
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Pakistan",
+    "respondents": 62,
+    "medianCompUsd": 8428,
+    "p25CompUsd": 3336,
+    "p75CompUsd": 17558
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Panama",
+    "respondents": 7,
+    "medianCompUsd": 26400,
+    "p25CompUsd": 12000,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Paraguay",
+    "respondents": 8,
+    "medianCompUsd": 26322,
+    "p25CompUsd": 15041,
+    "p75CompUsd": 48132
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Peru",
+    "respondents": 24,
+    "medianCompUsd": 22289,
+    "p25CompUsd": 11702,
+    "p75CompUsd": 55723
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Philippines",
+    "respondents": 48,
+    "medianCompUsd": 12291,
+    "p25CompUsd": 7024,
+    "p75CompUsd": 35118
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Poland",
+    "respondents": 290,
+    "medianCompUsd": 60038,
+    "p25CompUsd": 32748,
+    "p75CompUsd": 87328
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Portugal",
+    "respondents": 115,
+    "medianCompUsd": 61488,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 93972
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Republic of Korea",
+    "respondents": 8,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 36011,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Republic of North Macedonia",
+    "respondents": 7,
+    "medianCompUsd": 29940,
+    "p25CompUsd": 9415,
+    "p75CompUsd": 55687
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Romania",
+    "respondents": 116,
+    "medianCompUsd": 57437,
+    "p25CompUsd": 25272,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Russian Federation",
+    "respondents": 59,
+    "medianCompUsd": 35726,
+    "p25CompUsd": 12759,
+    "p75CompUsd": 53589
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Saudi Arabia",
+    "respondents": 10,
+    "medianCompUsd": 53315,
+    "p25CompUsd": 27191,
+    "p75CompUsd": 89103
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Serbia",
+    "respondents": 58,
+    "medianCompUsd": 42054,
+    "p25CompUsd": 18154,
+    "p75CompUsd": 70090
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Singapore",
+    "respondents": 37,
+    "medianCompUsd": 107795,
+    "p25CompUsd": 70301,
+    "p75CompUsd": 179658
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Slovakia",
+    "respondents": 61,
+    "medianCompUsd": 56847,
+    "p25CompUsd": 35500,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Slovenia",
+    "respondents": 36,
+    "medianCompUsd": 55687,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 71575
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "South Africa",
+    "respondents": 125,
+    "medianCompUsd": 37616,
+    "p25CompUsd": 19056,
+    "p75CompUsd": 63753
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "South Korea",
+    "respondents": 10,
+    "medianCompUsd": 45565,
+    "p25CompUsd": 33072,
+    "p75CompUsd": 53348
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Spain",
+    "respondents": 295,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 37125,
+    "p75CompUsd": 84691
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Sri Lanka",
+    "respondents": 34,
+    "medianCompUsd": 10391,
+    "p25CompUsd": 4796,
+    "p75CompUsd": 27310
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Sweden",
+    "respondents": 250,
+    "medianCompUsd": 70440,
+    "p25CompUsd": 55660,
+    "p75CompUsd": 84591
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Switzerland",
+    "respondents": 245,
+    "medianCompUsd": 136392,
+    "p25CompUsd": 108126,
+    "p75CompUsd": 161191
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Taiwan",
+    "respondents": 33,
+    "medianCompUsd": 40000,
+    "p25CompUsd": 29847,
+    "p75CompUsd": 59301
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Thailand",
+    "respondents": 27,
+    "medianCompUsd": 38548,
+    "p25CompUsd": 15297,
+    "p75CompUsd": 73425
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Tunisia",
+    "respondents": 12,
+    "medianCompUsd": 9368,
+    "p25CompUsd": 4073,
+    "p75CompUsd": 24028
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Turkey",
+    "respondents": 83,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 15149,
+    "p75CompUsd": 63120
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Ukraine",
+    "respondents": 308,
+    "medianCompUsd": 26979,
+    "p25CompUsd": 7909,
+    "p75CompUsd": 51527
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "United Arab Emirates",
+    "respondents": 18,
+    "medianCompUsd": 42478,
+    "p25CompUsd": 26141,
+    "p75CompUsd": 81689
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 864,
+    "medianCompUsd": 89853,
+    "p25CompUsd": 62625,
+    "p75CompUsd": 123109
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "United States of America",
+    "respondents": 3148,
+    "medianCompUsd": 145000,
+    "p25CompUsd": 100000,
+    "p75CompUsd": 190000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Uruguay",
+    "respondents": 18,
+    "medianCompUsd": 44404,
+    "p25CompUsd": 12433,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 19,
+    "medianCompUsd": 9600,
+    "p25CompUsd": 3000,
+    "p75CompUsd": 14400
+  },
+  {
+    "year": 2025,
+    "language": "HTML/CSS",
+    "country": "Viet Nam",
+    "respondents": 20,
+    "medianCompUsd": 11464,
+    "p25CompUsd": 8254,
+    "p75CompUsd": 16507
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Argentina",
+    "respondents": 26,
+    "medianCompUsd": 36852,
+    "p25CompUsd": 14502,
+    "p75CompUsd": 71657
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Australia",
+    "respondents": 115,
+    "medianCompUsd": 102715,
+    "p25CompUsd": 71510,
+    "p75CompUsd": 136520
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Austria",
+    "respondents": 101,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Bangladesh",
+    "respondents": 25,
+    "medianCompUsd": 8100,
+    "p25CompUsd": 6177,
+    "p75CompUsd": 10800
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Belarus",
+    "respondents": 5,
+    "medianCompUsd": 35000,
+    "p25CompUsd": 14676,
+    "p75CompUsd": 39000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Belgium",
+    "respondents": 59,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 48128,
+    "p75CompUsd": 93044
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Bolivia",
+    "respondents": 5,
+    "medianCompUsd": 18784,
+    "p25CompUsd": 10403,
+    "p75CompUsd": 19723
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Brazil",
+    "respondents": 162,
+    "medianCompUsd": 27306,
+    "p25CompUsd": 10922,
+    "p75CompUsd": 50000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Bulgaria",
+    "respondents": 34,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 41515,
+    "p75CompUsd": 88960
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Canada",
+    "respondents": 206,
+    "medianCompUsd": 87550,
+    "p25CompUsd": 62015,
+    "p75CompUsd": 116733
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Chile",
+    "respondents": 22,
+    "medianCompUsd": 37111,
+    "p25CompUsd": 20358,
+    "p75CompUsd": 57256
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "China",
+    "respondents": 42,
+    "medianCompUsd": 27857,
+    "p25CompUsd": 20893,
+    "p75CompUsd": 55714
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Colombia",
+    "respondents": 27,
+    "medianCompUsd": 48000,
+    "p25CompUsd": 17813,
+    "p75CompUsd": 61171
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Costa Rica",
+    "respondents": 5,
+    "medianCompUsd": 49421,
+    "p25CompUsd": 7300,
+    "p75CompUsd": 72154
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Croatia",
+    "respondents": 19,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 17402,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Cyprus",
+    "respondents": 5,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 49886,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Czech Republic",
+    "respondents": 99,
+    "medianCompUsd": 65528,
+    "p25CompUsd": 37445,
+    "p75CompUsd": 89867
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Denmark",
+    "respondents": 47,
+    "medianCompUsd": 91446,
+    "p25CompUsd": 62208,
+    "p75CompUsd": 108864
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Ecuador",
+    "respondents": 8,
+    "medianCompUsd": 16000,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 32000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Egypt",
+    "respondents": 13,
+    "medianCompUsd": 8388,
+    "p25CompUsd": 3595,
+    "p75CompUsd": 23966
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Estonia",
+    "respondents": 20,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 23203,
+    "p75CompUsd": 83857
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Finland",
+    "respondents": 46,
+    "medianCompUsd": 76570,
+    "p25CompUsd": 62648,
+    "p75CompUsd": 94552
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "France",
+    "respondents": 305,
+    "medianCompUsd": 59167,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 81860
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Georgia",
+    "respondents": 7,
+    "medianCompUsd": 18000,
+    "p25CompUsd": 5147,
+    "p75CompUsd": 72600
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Germany",
+    "respondents": 676,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 58471,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Greece",
+    "respondents": 41,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 29004,
+    "p75CompUsd": 73089
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Guatemala",
+    "respondents": 10,
+    "medianCompUsd": 28107,
+    "p25CompUsd": 14574,
+    "p75CompUsd": 32531
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 15,
+    "medianCompUsd": 44586,
+    "p25CompUsd": 25223,
+    "p75CompUsd": 78726
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Hungary",
+    "respondents": 44,
+    "medianCompUsd": 46266,
+    "p25CompUsd": 33352,
+    "p75CompUsd": 83858
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "India",
+    "respondents": 336,
+    "medianCompUsd": 20109,
+    "p25CompUsd": 8137,
+    "p75CompUsd": 43009
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Indonesia",
+    "respondents": 14,
+    "medianCompUsd": 7354,
+    "p25CompUsd": 5515,
+    "p75CompUsd": 13237
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 12,
+    "medianCompUsd": 19941,
+    "p25CompUsd": 3561,
+    "p75CompUsd": 50000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Ireland",
+    "respondents": 39,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 92812,
+    "p75CompUsd": 150819
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Israel",
+    "respondents": 49,
+    "medianCompUsd": 141188,
+    "p25CompUsd": 88243,
+    "p75CompUsd": 185310
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Italy",
+    "respondents": 170,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Japan",
+    "respondents": 33,
+    "medianCompUsd": 46635,
+    "p25CompUsd": 34544,
+    "p75CompUsd": 69088
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Jordan",
+    "respondents": 10,
+    "medianCompUsd": 36390,
+    "p25CompUsd": 30000,
+    "p75CompUsd": 45840
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Kenya",
+    "respondents": 19,
+    "medianCompUsd": 17415,
+    "p25CompUsd": 6192,
+    "p75CompUsd": 30000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Latvia",
+    "respondents": 8,
+    "medianCompUsd": 22275,
+    "p25CompUsd": 8353,
+    "p75CompUsd": 64968
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Lebanon",
+    "respondents": 5,
+    "medianCompUsd": 50000,
+    "p25CompUsd": 47000,
+    "p75CompUsd": 65000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Lithuania",
+    "respondents": 14,
+    "medianCompUsd": 41765,
+    "p25CompUsd": 4641,
+    "p75CompUsd": 76570
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Luxembourg",
+    "respondents": 6,
+    "medianCompUsd": 92812,
+    "p25CompUsd": 92812,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Malaysia",
+    "respondents": 20,
+    "medianCompUsd": 15080,
+    "p25CompUsd": 11781,
+    "p75CompUsd": 39585
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Malta",
+    "respondents": 7,
+    "medianCompUsd": 70769,
+    "p25CompUsd": 31556,
+    "p75CompUsd": 72221
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Mexico",
+    "respondents": 52,
+    "medianCompUsd": 36847,
+    "p25CompUsd": 15792,
+    "p75CompUsd": 55000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Morocco",
+    "respondents": 8,
+    "medianCompUsd": 15000,
+    "p25CompUsd": 13000,
+    "p75CompUsd": 21877
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Nepal",
+    "respondents": 6,
+    "medianCompUsd": 6836,
+    "p25CompUsd": 4363,
+    "p75CompUsd": 8726
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Netherlands",
+    "respondents": 160,
+    "medianCompUsd": 87011,
+    "p25CompUsd": 63808,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "New Zealand",
+    "respondents": 29,
+    "medianCompUsd": 81318,
+    "p25CompUsd": 60235,
+    "p75CompUsd": 90353
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Nigeria",
+    "respondents": 12,
+    "medianCompUsd": 2402,
+    "p25CompUsd": 1614,
+    "p75CompUsd": 27763
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Norway",
+    "respondents": 49,
+    "medianCompUsd": 88945,
+    "p25CompUsd": 73626,
+    "p75CompUsd": 118593
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Pakistan",
+    "respondents": 20,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 6321,
+    "p75CompUsd": 42140
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Peru",
+    "respondents": 6,
+    "medianCompUsd": 13931,
+    "p25CompUsd": 8358,
+    "p75CompUsd": 16996
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Philippines",
+    "respondents": 21,
+    "medianCompUsd": 9692,
+    "p25CompUsd": 7901,
+    "p75CompUsd": 33362
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Poland",
+    "respondents": 164,
+    "medianCompUsd": 60038,
+    "p25CompUsd": 33840,
+    "p75CompUsd": 88692
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Portugal",
+    "respondents": 54,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Republic of Korea",
+    "respondents": 7,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 36011,
+    "p75CompUsd": 44096
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Romania",
+    "respondents": 61,
+    "medianCompUsd": 59734,
+    "p25CompUsd": 24813,
+    "p75CompUsd": 88171
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Russian Federation",
+    "respondents": 34,
+    "medianCompUsd": 45934,
+    "p25CompUsd": 19139,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Saudi Arabia",
+    "respondents": 5,
+    "medianCompUsd": 43985,
+    "p25CompUsd": 27191,
+    "p75CompUsd": 53315
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Serbia",
+    "respondents": 27,
+    "medianCompUsd": 24452,
+    "p25CompUsd": 4950,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Singapore",
+    "respondents": 24,
+    "medianCompUsd": 79674,
+    "p25CompUsd": 64208,
+    "p75CompUsd": 163098
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Slovakia",
+    "respondents": 31,
+    "medianCompUsd": 54527,
+    "p25CompUsd": 30164,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Slovenia",
+    "respondents": 16,
+    "medianCompUsd": 41765,
+    "p25CompUsd": 26544,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "South Africa",
+    "respondents": 40,
+    "medianCompUsd": 50741,
+    "p25CompUsd": 13531,
+    "p75CompUsd": 73292
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "South Korea",
+    "respondents": 6,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 44096,
+    "p75CompUsd": 45565
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Spain",
+    "respondents": 151,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 39445,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Sri Lanka",
+    "respondents": 21,
+    "medianCompUsd": 15320,
+    "p25CompUsd": 3997,
+    "p75CompUsd": 29975
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Sweden",
+    "respondents": 106,
+    "medianCompUsd": 73375,
+    "p25CompUsd": 55031,
+    "p75CompUsd": 89098
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Switzerland",
+    "respondents": 135,
+    "medianCompUsd": 148791,
+    "p25CompUsd": 122753,
+    "p75CompUsd": 182270
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Taiwan",
+    "respondents": 10,
+    "medianCompUsd": 33886,
+    "p25CompUsd": 27109,
+    "p75CompUsd": 40663
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Thailand",
+    "respondents": 9,
+    "medianCompUsd": 91781,
+    "p25CompUsd": 61187,
+    "p75CompUsd": 121815
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Tunisia",
+    "respondents": 6,
+    "medianCompUsd": 4073,
+    "p25CompUsd": 2037,
+    "p75CompUsd": 5092
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Turkey",
+    "respondents": 41,
+    "medianCompUsd": 44689,
+    "p25CompUsd": 18178,
+    "p75CompUsd": 69432
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Ukraine",
+    "respondents": 117,
+    "medianCompUsd": 38346,
+    "p25CompUsd": 12367,
+    "p75CompUsd": 68004
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "United Arab Emirates",
+    "respondents": 8,
+    "medianCompUsd": 42478,
+    "p25CompUsd": 26141,
+    "p75CompUsd": 65351
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 295,
+    "medianCompUsd": 98022,
+    "p25CompUsd": 68071,
+    "p75CompUsd": 142949
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "United States of America",
+    "respondents": 1322,
+    "medianCompUsd": 153600,
+    "p25CompUsd": 115000,
+    "p75CompUsd": 212750
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Uruguay",
+    "respondents": 14,
+    "medianCompUsd": 55000,
+    "p25CompUsd": 32440,
+    "p75CompUsd": 80000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 5,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 6000,
+    "p75CompUsd": 40000
+  },
+  {
+    "year": 2025,
+    "language": "Java",
+    "country": "Viet Nam",
+    "respondents": 11,
+    "medianCompUsd": 9935,
+    "p25CompUsd": 4585,
+    "p75CompUsd": 15285
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Albania",
+    "respondents": 5,
+    "medianCompUsd": 67779,
+    "p25CompUsd": 17734,
+    "p75CompUsd": 118286
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Algeria",
+    "respondents": 10,
+    "medianCompUsd": 7705,
+    "p25CompUsd": 4438,
+    "p75CompUsd": 20883
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Argentina",
+    "respondents": 102,
+    "medianCompUsd": 42000,
+    "p25CompUsd": 28000,
+    "p75CompUsd": 73000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Australia",
+    "respondents": 380,
+    "medianCompUsd": 97514,
+    "p25CompUsd": 71510,
+    "p75CompUsd": 130019
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Austria",
+    "respondents": 186,
+    "medianCompUsd": 78890,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Azerbaijan",
+    "respondents": 5,
+    "medianCompUsd": 47036,
+    "p25CompUsd": 29397,
+    "p75CompUsd": 52915
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Bangladesh",
+    "respondents": 69,
+    "medianCompUsd": 8836,
+    "p25CompUsd": 5727,
+    "p75CompUsd": 19636
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Belarus",
+    "respondents": 10,
+    "medianCompUsd": 55000,
+    "p25CompUsd": 39000,
+    "p75CompUsd": 70000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Belgium",
+    "respondents": 134,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 48128,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Bolivia",
+    "respondents": 6,
+    "medianCompUsd": 10403,
+    "p25CompUsd": 6069,
+    "p75CompUsd": 18784
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Bosnia and Herzegovina",
+    "respondents": 12,
+    "medianCompUsd": 47000,
+    "p25CompUsd": 13053,
+    "p75CompUsd": 64080
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Brazil",
+    "respondents": 394,
+    "medianCompUsd": 28398,
+    "p25CompUsd": 14199,
+    "p75CompUsd": 54611
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Bulgaria",
+    "respondents": 98,
+    "medianCompUsd": 55687,
+    "p25CompUsd": 29179,
+    "p75CompUsd": 85401
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Canada",
+    "respondents": 589,
+    "medianCompUsd": 87550,
+    "p25CompUsd": 64203,
+    "p75CompUsd": 116733
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Chile",
+    "respondents": 64,
+    "medianCompUsd": 31809,
+    "p25CompUsd": 15268,
+    "p75CompUsd": 42412
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "China",
+    "respondents": 53,
+    "medianCompUsd": 34961,
+    "p25CompUsd": 18107,
+    "p75CompUsd": 55714
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Colombia",
+    "respondents": 75,
+    "medianCompUsd": 24958,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 55000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Costa Rica",
+    "respondents": 12,
+    "medianCompUsd": 54000,
+    "p25CompUsd": 27000,
+    "p75CompUsd": 120000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Côte d'Ivoire",
+    "respondents": 5,
+    "medianCompUsd": 33966,
+    "p25CompUsd": 20167,
+    "p75CompUsd": 36089
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Croatia",
+    "respondents": 50,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Cyprus",
+    "respondents": 12,
+    "medianCompUsd": 92812,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 100933
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Czech Republic",
+    "respondents": 206,
+    "medianCompUsd": 56167,
+    "p25CompUsd": 37445,
+    "p75CompUsd": 78633
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Denmark",
+    "respondents": 127,
+    "medianCompUsd": 95179,
+    "p25CompUsd": 76000,
+    "p75CompUsd": 116640
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Dominican Republic",
+    "respondents": 13,
+    "medianCompUsd": 25363,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Ecuador",
+    "respondents": 18,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 16000,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Egypt",
+    "respondents": 30,
+    "medianCompUsd": 11983,
+    "p25CompUsd": 7190,
+    "p75CompUsd": 25800
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "El Salvador",
+    "respondents": 7,
+    "medianCompUsd": 25000,
+    "p25CompUsd": 9600,
+    "p75CompUsd": 27000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Estonia",
+    "respondents": 34,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Ethiopia",
+    "respondents": 6,
+    "medianCompUsd": 7279,
+    "p25CompUsd": 1747,
+    "p75CompUsd": 36000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Finland",
+    "respondents": 112,
+    "medianCompUsd": 76570,
+    "p25CompUsd": 54527,
+    "p75CompUsd": 96292
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "France",
+    "respondents": 601,
+    "medianCompUsd": 61488,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 85387
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Georgia",
+    "respondents": 20,
+    "medianCompUsd": 47792,
+    "p25CompUsd": 8456,
+    "p75CompUsd": 63000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Germany",
+    "respondents": 1261,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Ghana",
+    "respondents": 12,
+    "medianCompUsd": 7251,
+    "p25CompUsd": 2320,
+    "p75CompUsd": 17402
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Greece",
+    "respondents": 104,
+    "medianCompUsd": 41025,
+    "p25CompUsd": 23783,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Guatemala",
+    "respondents": 19,
+    "medianCompUsd": 32531,
+    "p25CompUsd": 24000,
+    "p75CompUsd": 42290
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Honduras",
+    "respondents": 5,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 11964,
+    "p75CompUsd": 26663
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 27,
+    "medianCompUsd": 70064,
+    "p25CompUsd": 38217,
+    "p75CompUsd": 86624
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Hungary",
+    "respondents": 110,
+    "medianCompUsd": 46845,
+    "p25CompUsd": 30796,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "India",
+    "respondents": 636,
+    "medianCompUsd": 17436,
+    "p25CompUsd": 8137,
+    "p75CompUsd": 39521
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Indonesia",
+    "respondents": 46,
+    "medianCompUsd": 5883,
+    "p25CompUsd": 3677,
+    "p75CompUsd": 12134
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 40,
+    "medianCompUsd": 23739,
+    "p25CompUsd": 9496,
+    "p75CompUsd": 130564
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Ireland",
+    "respondents": 87,
+    "medianCompUsd": 113694,
+    "p25CompUsd": 75410,
+    "p75CompUsd": 141538
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Isle of Man",
+    "respondents": 7,
+    "medianCompUsd": 83632,
+    "p25CompUsd": 66845,
+    "p75CompUsd": 89853
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Israel",
+    "respondents": 92,
+    "medianCompUsd": 141188,
+    "p25CompUsd": 105891,
+    "p75CompUsd": 155895
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Italy",
+    "respondents": 328,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 66128
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Japan",
+    "respondents": 75,
+    "medianCompUsd": 55271,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 79452
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Jordan",
+    "respondents": 14,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 25670,
+    "p75CompUsd": 45840
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Kazakhstan",
+    "respondents": 7,
+    "medianCompUsd": 28961,
+    "p25CompUsd": 20852,
+    "p75CompUsd": 54060
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Kenya",
+    "respondents": 39,
+    "medianCompUsd": 17415,
+    "p25CompUsd": 6192,
+    "p75CompUsd": 45363
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Latvia",
+    "respondents": 31,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 29236,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Lebanon",
+    "respondents": 5,
+    "medianCompUsd": 65000,
+    "p25CompUsd": 50000,
+    "p75CompUsd": 96000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Lithuania",
+    "respondents": 31,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Luxembourg",
+    "respondents": 11,
+    "medianCompUsd": 98612,
+    "p25CompUsd": 87011,
+    "p75CompUsd": 109054
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Madagascar",
+    "respondents": 6,
+    "medianCompUsd": 3241,
+    "p25CompUsd": 2251,
+    "p75CompUsd": 3376
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Malaysia",
+    "respondents": 30,
+    "medianCompUsd": 16965,
+    "p25CompUsd": 12724,
+    "p75CompUsd": 32988
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Malta",
+    "respondents": 10,
+    "medianCompUsd": 63808,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Mexico",
+    "respondents": 124,
+    "medianCompUsd": 28951,
+    "p25CompUsd": 15000,
+    "p75CompUsd": 50533
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Montenegro",
+    "respondents": 9,
+    "medianCompUsd": 29004,
+    "p25CompUsd": 26683,
+    "p75CompUsd": 45246
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Morocco",
+    "respondents": 19,
+    "medianCompUsd": 21987,
+    "p25CompUsd": 13000,
+    "p75CompUsd": 34300
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Nepal",
+    "respondents": 27,
+    "medianCompUsd": 6836,
+    "p25CompUsd": 4000,
+    "p75CompUsd": 10908
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Netherlands",
+    "respondents": 369,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 57886,
+    "p75CompUsd": 99773
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "New Zealand",
+    "respondents": 113,
+    "medianCompUsd": 81318,
+    "p25CompUsd": 60235,
+    "p75CompUsd": 102400
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Nigeria",
+    "respondents": 40,
+    "medianCompUsd": 3874,
+    "p25CompUsd": 1614,
+    "p75CompUsd": 10000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Nomadic",
+    "respondents": 6,
+    "medianCompUsd": 131097,
+    "p25CompUsd": 108913,
+    "p75CompUsd": 180000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Norway",
+    "respondents": 112,
+    "medianCompUsd": 88846,
+    "p25CompUsd": 74120,
+    "p75CompUsd": 111181
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Pakistan",
+    "respondents": 75,
+    "medianCompUsd": 8428,
+    "p25CompUsd": 3336,
+    "p75CompUsd": 18963
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Panama",
+    "respondents": 5,
+    "medianCompUsd": 26400,
+    "p25CompUsd": 12000,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Paraguay",
+    "respondents": 10,
+    "medianCompUsd": 22000,
+    "p25CompUsd": 18050,
+    "p75CompUsd": 28200
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Peru",
+    "respondents": 26,
+    "medianCompUsd": 23404,
+    "p25CompUsd": 11702,
+    "p75CompUsd": 55723
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Philippines",
+    "respondents": 53,
+    "medianCompUsd": 13169,
+    "p25CompUsd": 7901,
+    "p75CompUsd": 35381
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Poland",
+    "respondents": 315,
+    "medianCompUsd": 62221,
+    "p25CompUsd": 32748,
+    "p75CompUsd": 92786
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Portugal",
+    "respondents": 141,
+    "medianCompUsd": 62648,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 90000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Republic of Korea",
+    "respondents": 8,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 36011,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Republic of Moldova",
+    "respondents": 5,
+    "medianCompUsd": 46924,
+    "p25CompUsd": 41058,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Republic of North Macedonia",
+    "respondents": 7,
+    "medianCompUsd": 29940,
+    "p25CompUsd": 9415,
+    "p75CompUsd": 55687
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Romania",
+    "respondents": 140,
+    "medianCompUsd": 57437,
+    "p25CompUsd": 27570,
+    "p75CompUsd": 87304
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Russian Federation",
+    "respondents": 64,
+    "medianCompUsd": 29919,
+    "p25CompUsd": 11790,
+    "p75CompUsd": 51038
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Rwanda",
+    "respondents": 5,
+    "medianCompUsd": 17324,
+    "p25CompUsd": 13859,
+    "p75CompUsd": 27718
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Saudi Arabia",
+    "respondents": 9,
+    "medianCompUsd": 43985,
+    "p25CompUsd": 17594,
+    "p75CompUsd": 89103
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Serbia",
+    "respondents": 60,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 19490,
+    "p75CompUsd": 76570
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Singapore",
+    "respondents": 47,
+    "medianCompUsd": 105451,
+    "p25CompUsd": 65614,
+    "p75CompUsd": 171847
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Slovakia",
+    "respondents": 66,
+    "medianCompUsd": 56847,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 76570
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Slovenia",
+    "respondents": 41,
+    "medianCompUsd": 61488,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "South Africa",
+    "respondents": 127,
+    "medianCompUsd": 39240,
+    "p25CompUsd": 20296,
+    "p75CompUsd": 67485
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "South Korea",
+    "respondents": 11,
+    "medianCompUsd": 45565,
+    "p25CompUsd": 33072,
+    "p75CompUsd": 53348
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Spain",
+    "respondents": 324,
+    "medianCompUsd": 62648,
+    "p25CompUsd": 38285,
+    "p75CompUsd": 87011
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Sri Lanka",
+    "respondents": 33,
+    "medianCompUsd": 14987,
+    "p25CompUsd": 5196,
+    "p75CompUsd": 27310
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Sweden",
+    "respondents": 260,
+    "medianCompUsd": 71698,
+    "p25CompUsd": 56604,
+    "p75CompUsd": 85534
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Switzerland",
+    "respondents": 253,
+    "medianCompUsd": 136392,
+    "p25CompUsd": 109114,
+    "p75CompUsd": 161191
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Taiwan",
+    "respondents": 40,
+    "medianCompUsd": 33886,
+    "p25CompUsd": 29847,
+    "p75CompUsd": 50829
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Thailand",
+    "respondents": 35,
+    "medianCompUsd": 64000,
+    "p25CompUsd": 21416,
+    "p75CompUsd": 82603
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Tunisia",
+    "respondents": 13,
+    "medianCompUsd": 11812,
+    "p25CompUsd": 4481,
+    "p75CompUsd": 27155
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Turkey",
+    "respondents": 92,
+    "medianCompUsd": 30297,
+    "p25CompUsd": 16664,
+    "p75CompUsd": 63120
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Ukraine",
+    "respondents": 357,
+    "medianCompUsd": 29478,
+    "p25CompUsd": 8628,
+    "p75CompUsd": 57519
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "United Arab Emirates",
+    "respondents": 21,
+    "medianCompUsd": 54460,
+    "p25CompUsd": 32676,
+    "p75CompUsd": 108919
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 935,
+    "medianCompUsd": 91215,
+    "p25CompUsd": 63986,
+    "p75CompUsd": 125250
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "United States of America",
+    "respondents": 3422,
+    "medianCompUsd": 150000,
+    "p25CompUsd": 104000,
+    "p75CompUsd": 200000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Uruguay",
+    "respondents": 23,
+    "medianCompUsd": 49338,
+    "p25CompUsd": 12433,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 23,
+    "medianCompUsd": 9600,
+    "p25CompUsd": 3000,
+    "p75CompUsd": 13000
+  },
+  {
+    "year": 2025,
+    "language": "JavaScript",
+    "country": "Viet Nam",
+    "respondents": 21,
+    "medianCompUsd": 11464,
+    "p25CompUsd": 8254,
+    "p75CompUsd": 24838
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Argentina",
+    "respondents": 30,
+    "medianCompUsd": 40000,
+    "p25CompUsd": 10237,
+    "p75CompUsd": 61420
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Australia",
+    "respondents": 88,
+    "medianCompUsd": 84512,
+    "p25CompUsd": 68260,
+    "p75CompUsd": 110516
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Austria",
+    "respondents": 49,
+    "medianCompUsd": 66128,
+    "p25CompUsd": 48146,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Bangladesh",
+    "respondents": 32,
+    "medianCompUsd": 7855,
+    "p25CompUsd": 4909,
+    "p75CompUsd": 13827
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Belgium",
+    "respondents": 39,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 45879,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Brazil",
+    "respondents": 109,
+    "medianCompUsd": 25485,
+    "p25CompUsd": 12014,
+    "p75CompUsd": 45509
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Bulgaria",
+    "respondents": 34,
+    "medianCompUsd": 32619,
+    "p25CompUsd": 17402,
+    "p75CompUsd": 59900
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Canada",
+    "respondents": 156,
+    "medianCompUsd": 72958,
+    "p25CompUsd": 58367,
+    "p75CompUsd": 105790
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Chile",
+    "respondents": 18,
+    "medianCompUsd": 15905,
+    "p25CompUsd": 13996,
+    "p75CompUsd": 26508
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "China",
+    "respondents": 7,
+    "medianCompUsd": 41786,
+    "p25CompUsd": 15000,
+    "p75CompUsd": 45268
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Colombia",
+    "respondents": 18,
+    "medianCompUsd": 14800,
+    "p25CompUsd": 8221,
+    "p75CompUsd": 52348
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Croatia",
+    "respondents": 7,
+    "medianCompUsd": 40373,
+    "p25CompUsd": 27844,
+    "p75CompUsd": 46406
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Cyprus",
+    "respondents": 6,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 49886,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Czech Republic",
+    "respondents": 78,
+    "medianCompUsd": 47508,
+    "p25CompUsd": 33700,
+    "p75CompUsd": 70208
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Denmark",
+    "respondents": 27,
+    "medianCompUsd": 93312,
+    "p25CompUsd": 62208,
+    "p75CompUsd": 110420
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Ecuador",
+    "respondents": 6,
+    "medianCompUsd": 14000,
+    "p25CompUsd": 9892,
+    "p75CompUsd": 30000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Egypt",
+    "respondents": 9,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 9986,
+    "p75CompUsd": 25800
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "El Salvador",
+    "respondents": 6,
+    "medianCompUsd": 17000,
+    "p25CompUsd": 9600,
+    "p75CompUsd": 25000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Estonia",
+    "respondents": 9,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 73785
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Finland",
+    "respondents": 36,
+    "medianCompUsd": 64388,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 82950
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "France",
+    "respondents": 217,
+    "medianCompUsd": 54527,
+    "p25CompUsd": 37125,
+    "p75CompUsd": 71929
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Georgia",
+    "respondents": 8,
+    "medianCompUsd": 63000,
+    "p25CompUsd": 34925,
+    "p75CompUsd": 72600
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Germany",
+    "respondents": 413,
+    "medianCompUsd": 73159,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 95596
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Ghana",
+    "respondents": 6,
+    "medianCompUsd": 2320,
+    "p25CompUsd": 1934,
+    "p75CompUsd": 2900
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Greece",
+    "respondents": 40,
+    "medianCompUsd": 37705,
+    "p25CompUsd": 22043,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Guatemala",
+    "respondents": 6,
+    "medianCompUsd": 29668,
+    "p25CompUsd": 14574,
+    "p75CompUsd": 32531
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 9,
+    "medianCompUsd": 76433,
+    "p25CompUsd": 53503,
+    "p75CompUsd": 96816
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Hungary",
+    "respondents": 43,
+    "medianCompUsd": 43375,
+    "p25CompUsd": 30536,
+    "p75CompUsd": 57833
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "India",
+    "respondents": 148,
+    "medianCompUsd": 10462,
+    "p25CompUsd": 5812,
+    "p75CompUsd": 25573
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Indonesia",
+    "respondents": 28,
+    "medianCompUsd": 5638,
+    "p25CompUsd": 4192,
+    "p75CompUsd": 14708
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 13,
+    "medianCompUsd": 23739,
+    "p25CompUsd": 10682,
+    "p75CompUsd": 166172
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Ireland",
+    "respondents": 25,
+    "medianCompUsd": 107894,
+    "p25CompUsd": 85851,
+    "p75CompUsd": 150819
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Israel",
+    "respondents": 12,
+    "medianCompUsd": 139054,
+    "p25CompUsd": 88243,
+    "p75CompUsd": 147071
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Italy",
+    "respondents": 120,
+    "medianCompUsd": 42925,
+    "p25CompUsd": 31904,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Japan",
+    "respondents": 17,
+    "medianCompUsd": 37999,
+    "p25CompUsd": 24872,
+    "p75CompUsd": 49744
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Jordan",
+    "respondents": 5,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 11002,
+    "p75CompUsd": 31312
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Kenya",
+    "respondents": 14,
+    "medianCompUsd": 17415,
+    "p25CompUsd": 7895,
+    "p75CompUsd": 30000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Latvia",
+    "respondents": 13,
+    "medianCompUsd": 41765,
+    "p25CompUsd": 26683,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Lithuania",
+    "respondents": 15,
+    "medianCompUsd": 62648,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Luxembourg",
+    "respondents": 5,
+    "medianCompUsd": 92812,
+    "p25CompUsd": 87011,
+    "p75CompUsd": 109054
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Malaysia",
+    "respondents": 7,
+    "medianCompUsd": 13195,
+    "p25CompUsd": 11781,
+    "p75CompUsd": 16965
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Mexico",
+    "respondents": 45,
+    "medianCompUsd": 21056,
+    "p25CompUsd": 12254,
+    "p75CompUsd": 44217
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Morocco",
+    "respondents": 9,
+    "medianCompUsd": 25368,
+    "p25CompUsd": 21987,
+    "p75CompUsd": 34804
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Nepal",
+    "respondents": 7,
+    "medianCompUsd": 4363,
+    "p25CompUsd": 3490,
+    "p75CompUsd": 8726
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Netherlands",
+    "respondents": 110,
+    "medianCompUsd": 67637,
+    "p25CompUsd": 48726,
+    "p75CompUsd": 87011
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "New Zealand",
+    "respondents": 20,
+    "medianCompUsd": 84329,
+    "p25CompUsd": 72282,
+    "p75CompUsd": 102400
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Nigeria",
+    "respondents": 16,
+    "medianCompUsd": 1550,
+    "p25CompUsd": 1291,
+    "p75CompUsd": 5165
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Norway",
+    "respondents": 21,
+    "medianCompUsd": 88945,
+    "p25CompUsd": 79062,
+    "p75CompUsd": 98827
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Pakistan",
+    "respondents": 32,
+    "medianCompUsd": 7023,
+    "p25CompUsd": 2950,
+    "p75CompUsd": 15592
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Peru",
+    "respondents": 5,
+    "medianCompUsd": 60000,
+    "p25CompUsd": 13931,
+    "p75CompUsd": 90000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Philippines",
+    "respondents": 20,
+    "medianCompUsd": 8428,
+    "p25CompUsd": 4390,
+    "p75CompUsd": 25495
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Poland",
+    "respondents": 72,
+    "medianCompUsd": 51851,
+    "p25CompUsd": 26198,
+    "p75CompUsd": 81870
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Portugal",
+    "respondents": 38,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 25523,
+    "p75CompUsd": 109054
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Romania",
+    "respondents": 40,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 41355,
+    "p75CompUsd": 91899
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Russian Federation",
+    "respondents": 19,
+    "medianCompUsd": 17863,
+    "p25CompUsd": 9187,
+    "p75CompUsd": 38278
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Serbia",
+    "respondents": 25,
+    "medianCompUsd": 28511,
+    "p25CompUsd": 16632,
+    "p75CompUsd": 59398
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Singapore",
+    "respondents": 8,
+    "medianCompUsd": 79674,
+    "p25CompUsd": 65614,
+    "p75CompUsd": 101546
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Slovakia",
+    "respondents": 22,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 30164,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Slovenia",
+    "respondents": 15,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 26544,
+    "p75CompUsd": 76570
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "South Africa",
+    "respondents": 35,
+    "medianCompUsd": 35857,
+    "p25CompUsd": 8119,
+    "p75CompUsd": 62017
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Spain",
+    "respondents": 114,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 27844,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Sri Lanka",
+    "respondents": 17,
+    "medianCompUsd": 7793,
+    "p25CompUsd": 2798,
+    "p75CompUsd": 23980
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Sweden",
+    "respondents": 44,
+    "medianCompUsd": 68134,
+    "p25CompUsd": 55031,
+    "p75CompUsd": 78616
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Switzerland",
+    "respondents": 74,
+    "medianCompUsd": 123993,
+    "p25CompUsd": 99194,
+    "p75CompUsd": 148791
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Taiwan",
+    "respondents": 11,
+    "medianCompUsd": 40000,
+    "p25CompUsd": 23720,
+    "p75CompUsd": 50000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Thailand",
+    "respondents": 12,
+    "medianCompUsd": 61187,
+    "p25CompUsd": 21416,
+    "p75CompUsd": 82603
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Tunisia",
+    "respondents": 8,
+    "medianCompUsd": 5092,
+    "p25CompUsd": 4073,
+    "p75CompUsd": 11812
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Turkey",
+    "respondents": 23,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 16967,
+    "p75CompUsd": 50000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Ukraine",
+    "respondents": 92,
+    "medianCompUsd": 26979,
+    "p25CompUsd": 9586,
+    "p75CompUsd": 47932
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "United Arab Emirates",
+    "respondents": 6,
+    "medianCompUsd": 32676,
+    "p25CompUsd": 16338,
+    "p75CompUsd": 54460
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 255,
+    "medianCompUsd": 74878,
+    "p25CompUsd": 56499,
+    "p75CompUsd": 108913
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "United States of America",
+    "respondents": 679,
+    "medianCompUsd": 125000,
+    "p25CompUsd": 90000,
+    "p75CompUsd": 170000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Uruguay",
+    "respondents": 11,
+    "medianCompUsd": 55000,
+    "p25CompUsd": 12433,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 14,
+    "medianCompUsd": 5000,
+    "p25CompUsd": 3000,
+    "p75CompUsd": 9600
+  },
+  {
+    "year": 2025,
+    "language": "PHP",
+    "country": "Viet Nam",
+    "respondents": 5,
+    "medianCompUsd": 9935,
+    "p25CompUsd": 9553,
+    "p75CompUsd": 13962
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Algeria",
+    "respondents": 6,
+    "medianCompUsd": 7088,
+    "p25CompUsd": 4438,
+    "p75CompUsd": 7705
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Argentina",
+    "respondents": 71,
+    "medianCompUsd": 42000,
+    "p25CompUsd": 20000,
+    "p75CompUsd": 78000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Australia",
+    "respondents": 304,
+    "medianCompUsd": 97514,
+    "p25CompUsd": 70860,
+    "p75CompUsd": 130019
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Austria",
+    "respondents": 138,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 53599,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Bangladesh",
+    "respondents": 47,
+    "medianCompUsd": 8100,
+    "p25CompUsd": 4909,
+    "p75CompUsd": 12273
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Belgium",
+    "respondents": 116,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 48726,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Bosnia and Herzegovina",
+    "respondents": 6,
+    "medianCompUsd": 42720,
+    "p25CompUsd": 23733,
+    "p75CompUsd": 64080
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Brazil",
+    "respondents": 306,
+    "medianCompUsd": 27488,
+    "p25CompUsd": 12743,
+    "p75CompUsd": 49150
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Bulgaria",
+    "respondents": 66,
+    "medianCompUsd": 49224,
+    "p25CompUsd": 30140,
+    "p75CompUsd": 71168
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Canada",
+    "respondents": 486,
+    "medianCompUsd": 89000,
+    "p25CompUsd": 65663,
+    "p75CompUsd": 124029
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Chile",
+    "respondents": 59,
+    "medianCompUsd": 31809,
+    "p25CompUsd": 16541,
+    "p75CompUsd": 53015
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "China",
+    "respondents": 69,
+    "medianCompUsd": 41786,
+    "p25CompUsd": 25071,
+    "p75CompUsd": 69643
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Colombia",
+    "respondents": 59,
+    "medianCompUsd": 24468,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 52348
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Costa Rica",
+    "respondents": 12,
+    "medianCompUsd": 54000,
+    "p25CompUsd": 27000,
+    "p75CompUsd": 120000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Croatia",
+    "respondents": 26,
+    "medianCompUsd": 40605,
+    "p25CompUsd": 22043,
+    "p75CompUsd": 64968
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Cuba",
+    "respondents": 5,
+    "medianCompUsd": 21000,
+    "p25CompUsd": 3600,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Cyprus",
+    "respondents": 9,
+    "medianCompUsd": 90491,
+    "p25CompUsd": 69609,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Czech Republic",
+    "respondents": 172,
+    "medianCompUsd": 56167,
+    "p25CompUsd": 38381,
+    "p75CompUsd": 78633
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Denmark",
+    "respondents": 120,
+    "medianCompUsd": 97978,
+    "p25CompUsd": 77760,
+    "p75CompUsd": 124416
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Dominican Republic",
+    "respondents": 8,
+    "medianCompUsd": 10000,
+    "p25CompUsd": 6087,
+    "p75CompUsd": 32000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Ecuador",
+    "respondents": 13,
+    "medianCompUsd": 20000,
+    "p25CompUsd": 10900,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Egypt",
+    "respondents": 20,
+    "medianCompUsd": 7789,
+    "p25CompUsd": 3595,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Estonia",
+    "respondents": 22,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 72393
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Finland",
+    "respondents": 116,
+    "medianCompUsd": 74249,
+    "p25CompUsd": 53367,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "France",
+    "respondents": 583,
+    "medianCompUsd": 60328,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 87011
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Georgia",
+    "respondents": 18,
+    "medianCompUsd": 59722,
+    "p25CompUsd": 32100,
+    "p75CompUsd": 81183
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Germany",
+    "respondents": 1179,
+    "medianCompUsd": 81906,
+    "p25CompUsd": 60977,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Ghana",
+    "respondents": 10,
+    "medianCompUsd": 8121,
+    "p25CompUsd": 2320,
+    "p75CompUsd": 14502
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Greece",
+    "respondents": 78,
+    "medianCompUsd": 43854,
+    "p25CompUsd": 23783,
+    "p75CompUsd": 78890
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Guatemala",
+    "respondents": 16,
+    "medianCompUsd": 25504,
+    "p25CompUsd": 14574,
+    "p75CompUsd": 32791
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 22,
+    "medianCompUsd": 53503,
+    "p25CompUsd": 38217,
+    "p75CompUsd": 77707
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Hungary",
+    "respondents": 85,
+    "medianCompUsd": 45168,
+    "p25CompUsd": 28309,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "India",
+    "respondents": 518,
+    "medianCompUsd": 18598,
+    "p25CompUsd": 9299,
+    "p75CompUsd": 41846
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Indonesia",
+    "respondents": 27,
+    "medianCompUsd": 6618,
+    "p25CompUsd": 4045,
+    "p75CompUsd": 10295
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 27,
+    "medianCompUsd": 13000,
+    "p25CompUsd": 5000,
+    "p75CompUsd": 85460
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Ireland",
+    "respondents": 72,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 80050,
+    "p75CompUsd": 156620
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Isle of Man",
+    "respondents": 5,
+    "medianCompUsd": 66845,
+    "p25CompUsd": 61264,
+    "p75CompUsd": 68071
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Israel",
+    "respondents": 101,
+    "medianCompUsd": 147071,
+    "p25CompUsd": 88243,
+    "p75CompUsd": 176485
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Italy",
+    "respondents": 284,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 66128
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Japan",
+    "respondents": 70,
+    "medianCompUsd": 55271,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 82906
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Jordan",
+    "respondents": 8,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 25670,
+    "p75CompUsd": 33851
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Kazakhstan",
+    "respondents": 11,
+    "medianCompUsd": 32436,
+    "p25CompUsd": 19307,
+    "p75CompUsd": 56000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Kenya",
+    "respondents": 28,
+    "medianCompUsd": 15480,
+    "p25CompUsd": 4644,
+    "p75CompUsd": 53405
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Latvia",
+    "respondents": 21,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 25523,
+    "p75CompUsd": 62648
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Lebanon",
+    "respondents": 5,
+    "medianCompUsd": 65000,
+    "p25CompUsd": 50000,
+    "p75CompUsd": 96000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Lithuania",
+    "respondents": 37,
+    "medianCompUsd": 66128,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 99773
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Luxembourg",
+    "respondents": 7,
+    "medianCompUsd": 109054,
+    "p25CompUsd": 92812,
+    "p75CompUsd": 134577
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Madagascar",
+    "respondents": 5,
+    "medianCompUsd": 3376,
+    "p25CompUsd": 3241,
+    "p75CompUsd": 21605
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Malaysia",
+    "respondents": 22,
+    "medianCompUsd": 14138,
+    "p25CompUsd": 11027,
+    "p75CompUsd": 28275
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Malta",
+    "respondents": 9,
+    "medianCompUsd": 63808,
+    "p25CompUsd": 52207,
+    "p75CompUsd": 72221
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Mexico",
+    "respondents": 98,
+    "medianCompUsd": 31583,
+    "p25CompUsd": 15792,
+    "p75CompUsd": 52639
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Montenegro",
+    "respondents": 5,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 26683,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Morocco",
+    "respondents": 15,
+    "medianCompUsd": 32980,
+    "p25CompUsd": 15000,
+    "p75CompUsd": 36278
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Nepal",
+    "respondents": 16,
+    "medianCompUsd": 4363,
+    "p25CompUsd": 2182,
+    "p75CompUsd": 10908
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Netherlands",
+    "respondents": 329,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "New Zealand",
+    "respondents": 84,
+    "medianCompUsd": 80113,
+    "p25CompUsd": 54212,
+    "p75CompUsd": 108424
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Nigeria",
+    "respondents": 30,
+    "medianCompUsd": 3564,
+    "p25CompUsd": 1808,
+    "p75CompUsd": 7748
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Nomadic",
+    "respondents": 6,
+    "medianCompUsd": 139218,
+    "p25CompUsd": 96292,
+    "p75CompUsd": 150000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Norway",
+    "respondents": 88,
+    "medianCompUsd": 88945,
+    "p25CompUsd": 73626,
+    "p75CompUsd": 116122
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Pakistan",
+    "respondents": 46,
+    "medianCompUsd": 8428,
+    "p25CompUsd": 4916,
+    "p75CompUsd": 18963
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Panama",
+    "respondents": 5,
+    "medianCompUsd": 22100,
+    "p25CompUsd": 12000,
+    "p75CompUsd": 105000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Peru",
+    "respondents": 19,
+    "medianCompUsd": 23404,
+    "p25CompUsd": 8358,
+    "p75CompUsd": 55723
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Philippines",
+    "respondents": 43,
+    "medianCompUsd": 11589,
+    "p25CompUsd": 7024,
+    "p75CompUsd": 35118
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Poland",
+    "respondents": 310,
+    "medianCompUsd": 60038,
+    "p25CompUsd": 33840,
+    "p75CompUsd": 94150
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Portugal",
+    "respondents": 109,
+    "medianCompUsd": 63808,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 90491
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Republic of Korea",
+    "respondents": 13,
+    "medianCompUsd": 60000,
+    "p25CompUsd": 36011,
+    "p75CompUsd": 99215
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Romania",
+    "respondents": 86,
+    "medianCompUsd": 50544,
+    "p25CompUsd": 22056,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Russian Federation",
+    "respondents": 69,
+    "medianCompUsd": 41340,
+    "p25CompUsd": 15311,
+    "p75CompUsd": 55503
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Rwanda",
+    "respondents": 5,
+    "medianCompUsd": 20789,
+    "p25CompUsd": 17324,
+    "p75CompUsd": 25000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Saudi Arabia",
+    "respondents": 8,
+    "medianCompUsd": 53315,
+    "p25CompUsd": 17594,
+    "p75CompUsd": 120000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Serbia",
+    "respondents": 54,
+    "medianCompUsd": 46331,
+    "p25CompUsd": 23759,
+    "p75CompUsd": 71278
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Singapore",
+    "respondents": 40,
+    "medianCompUsd": 91391,
+    "p25CompUsd": 66395,
+    "p75CompUsd": 179658
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Slovakia",
+    "respondents": 57,
+    "medianCompUsd": 49886,
+    "p25CompUsd": 30164,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Slovenia",
+    "respondents": 30,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 33644,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "South Africa",
+    "respondents": 95,
+    "medianCompUsd": 41692,
+    "p25CompUsd": 18267,
+    "p75CompUsd": 68128
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "South Korea",
+    "respondents": 10,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 18520,
+    "p75CompUsd": 45565
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Spain",
+    "respondents": 313,
+    "medianCompUsd": 64968,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 87011
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Sri Lanka",
+    "respondents": 27,
+    "medianCompUsd": 16653,
+    "p25CompUsd": 7793,
+    "p75CompUsd": 27310
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Sweden",
+    "respondents": 225,
+    "medianCompUsd": 70440,
+    "p25CompUsd": 56478,
+    "p75CompUsd": 83920
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Switzerland",
+    "respondents": 239,
+    "medianCompUsd": 142592,
+    "p25CompUsd": 109114,
+    "p75CompUsd": 173590
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Taiwan",
+    "respondents": 35,
+    "medianCompUsd": 33886,
+    "p25CompUsd": 27109,
+    "p75CompUsd": 57607
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Thailand",
+    "respondents": 25,
+    "medianCompUsd": 61187,
+    "p25CompUsd": 29370,
+    "p75CompUsd": 91781
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Tunisia",
+    "respondents": 9,
+    "medianCompUsd": 5092,
+    "p25CompUsd": 4073,
+    "p75CompUsd": 27155
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Turkey",
+    "respondents": 83,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 12624,
+    "p75CompUsd": 50496
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Uganda",
+    "respondents": 5,
+    "medianCompUsd": 13348,
+    "p25CompUsd": 5005,
+    "p75CompUsd": 63360
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Ukraine",
+    "respondents": 262,
+    "medianCompUsd": 32400,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "United Arab Emirates",
+    "respondents": 20,
+    "medianCompUsd": 54460,
+    "p25CompUsd": 26141,
+    "p75CompUsd": 149764
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 742,
+    "medianCompUsd": 95299,
+    "p25CompUsd": 63986,
+    "p75CompUsd": 136141
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "United States of America",
+    "respondents": 3080,
+    "medianCompUsd": 150000,
+    "p25CompUsd": 102000,
+    "p75CompUsd": 205000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Uruguay",
+    "respondents": 22,
+    "medianCompUsd": 49338,
+    "p25CompUsd": 17663,
+    "p75CompUsd": 87000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Uzbekistan",
+    "respondents": 5,
+    "medianCompUsd": 12577,
+    "p25CompUsd": 9675,
+    "p75CompUsd": 16125
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 14,
+    "medianCompUsd": 6000,
+    "p25CompUsd": 2300,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "Python",
+    "country": "Viet Nam",
+    "respondents": 20,
+    "medianCompUsd": 11464,
+    "p25CompUsd": 7642,
+    "p75CompUsd": 21016
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Argentina",
+    "respondents": 12,
+    "medianCompUsd": 44000,
+    "p25CompUsd": 20000,
+    "p75CompUsd": 73000
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Australia",
+    "respondents": 49,
+    "medianCompUsd": 110516,
+    "p25CompUsd": 83212,
+    "p75CompUsd": 126768
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Austria",
+    "respondents": 5,
+    "medianCompUsd": 90000,
+    "p25CompUsd": 63344,
+    "p75CompUsd": 110214
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Belgium",
+    "respondents": 11,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 55478,
+    "p75CompUsd": 99773
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Brazil",
+    "respondents": 52,
+    "medianCompUsd": 46419,
+    "p25CompUsd": 15473,
+    "p75CompUsd": 94659
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Canada",
+    "respondents": 78,
+    "medianCompUsd": 109438,
+    "p25CompUsd": 86820,
+    "p75CompUsd": 153213
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Chile",
+    "respondents": 10,
+    "medianCompUsd": 31809,
+    "p25CompUsd": 15000,
+    "p75CompUsd": 38171
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "China",
+    "respondents": 6,
+    "medianCompUsd": 55714,
+    "p25CompUsd": 41786,
+    "p75CompUsd": 83571
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Croatia",
+    "respondents": 6,
+    "medianCompUsd": 40605,
+    "p25CompUsd": 36835,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Czech Republic",
+    "respondents": 17,
+    "medianCompUsd": 71300,
+    "p25CompUsd": 56167,
+    "p75CompUsd": 101428
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Denmark",
+    "respondents": 11,
+    "medianCompUsd": 115707,
+    "p25CompUsd": 83981,
+    "p75CompUsd": 155521
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Egypt",
+    "respondents": 6,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 4993,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Finland",
+    "respondents": 11,
+    "medianCompUsd": 76570,
+    "p25CompUsd": 44550,
+    "p75CompUsd": 87011
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "France",
+    "respondents": 58,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 55687,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Germany",
+    "respondents": 121,
+    "medianCompUsd": 93095,
+    "p25CompUsd": 69609,
+    "p75CompUsd": 116015
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Greece",
+    "respondents": 8,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 32484,
+    "p75CompUsd": 80000
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Hungary",
+    "respondents": 9,
+    "medianCompUsd": 102093,
+    "p25CompUsd": 80966,
+    "p75CompUsd": 191424
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "India",
+    "respondents": 36,
+    "medianCompUsd": 34872,
+    "p25CompUsd": 13949,
+    "p75CompUsd": 52308
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Ireland",
+    "respondents": 11,
+    "medianCompUsd": 124136,
+    "p25CompUsd": 80050,
+    "p75CompUsd": 145018
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Israel",
+    "respondents": 9,
+    "medianCompUsd": 149130,
+    "p25CompUsd": 117657,
+    "p75CompUsd": 176485
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Italy",
+    "respondents": 22,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Japan",
+    "respondents": 9,
+    "medianCompUsd": 34544,
+    "p25CompUsd": 29846,
+    "p75CompUsd": 65634
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Kenya",
+    "respondents": 5,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 21362,
+    "p75CompUsd": 30000
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Mexico",
+    "respondents": 10,
+    "medianCompUsd": 50400,
+    "p25CompUsd": 41058,
+    "p75CompUsd": 64927
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Netherlands",
+    "respondents": 29,
+    "medianCompUsd": 88983,
+    "p25CompUsd": 50118,
+    "p75CompUsd": 127616
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "New Zealand",
+    "respondents": 22,
+    "medianCompUsd": 86137,
+    "p25CompUsd": 66259,
+    "p75CompUsd": 108424
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Philippines",
+    "respondents": 5,
+    "medianCompUsd": 35118,
+    "p25CompUsd": 8428,
+    "p75CompUsd": 35381
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Poland",
+    "respondents": 31,
+    "medianCompUsd": 74000,
+    "p25CompUsd": 34112,
+    "p75CompUsd": 95515
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Portugal",
+    "respondents": 16,
+    "medianCompUsd": 66824,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 126456
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Romania",
+    "respondents": 9,
+    "medianCompUsd": 91899,
+    "p25CompUsd": 45490,
+    "p75CompUsd": 98447
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Russian Federation",
+    "respondents": 7,
+    "medianCompUsd": 35726,
+    "p25CompUsd": 15311,
+    "p75CompUsd": 38278
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Slovakia",
+    "respondents": 6,
+    "medianCompUsd": 35500,
+    "p25CompUsd": 3480,
+    "p75CompUsd": 51046
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Slovenia",
+    "respondents": 5,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 33644,
+    "p75CompUsd": 75410
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "South Africa",
+    "respondents": 16,
+    "medianCompUsd": 43299,
+    "p25CompUsd": 18605,
+    "p75CompUsd": 68218
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Spain",
+    "respondents": 40,
+    "medianCompUsd": 78890,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Sweden",
+    "respondents": 27,
+    "medianCompUsd": 86163,
+    "p25CompUsd": 73375,
+    "p75CompUsd": 115304
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Switzerland",
+    "respondents": 28,
+    "medianCompUsd": 126473,
+    "p25CompUsd": 109114,
+    "p75CompUsd": 148791
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "Ukraine",
+    "respondents": 22,
+    "medianCompUsd": 45942,
+    "p25CompUsd": 18000,
+    "p75CompUsd": 65352
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 81,
+    "medianCompUsd": 110275,
+    "p25CompUsd": 80596,
+    "p75CompUsd": 149756
+  },
+  {
+    "year": 2025,
+    "language": "Ruby",
+    "country": "United States of America",
+    "respondents": 486,
+    "medianCompUsd": 170000,
+    "p25CompUsd": 130000,
+    "p75CompUsd": 225000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Albania",
+    "respondents": 6,
+    "medianCompUsd": 50000,
+    "p25CompUsd": 17734,
+    "p75CompUsd": 67779
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Algeria",
+    "respondents": 8,
+    "medianCompUsd": 7705,
+    "p25CompUsd": 6472,
+    "p75CompUsd": 20883
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Argentina",
+    "respondents": 86,
+    "medianCompUsd": 42653,
+    "p25CompUsd": 23340,
+    "p75CompUsd": 75000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Armenia",
+    "respondents": 5,
+    "medianCompUsd": 20746,
+    "p25CompUsd": 9076,
+    "p75CompUsd": 36000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Australia",
+    "respondents": 350,
+    "medianCompUsd": 98164,
+    "p25CompUsd": 78011,
+    "p75CompUsd": 130019
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Austria",
+    "respondents": 159,
+    "medianCompUsd": 77730,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Bangladesh",
+    "respondents": 55,
+    "medianCompUsd": 8182,
+    "p25CompUsd": 5727,
+    "p75CompUsd": 18000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Belarus",
+    "respondents": 7,
+    "medianCompUsd": 49200,
+    "p25CompUsd": 35000,
+    "p75CompUsd": 100000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Belgium",
+    "respondents": 134,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 48726,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Bolivia",
+    "respondents": 8,
+    "medianCompUsd": 18784,
+    "p25CompUsd": 6069,
+    "p75CompUsd": 22830
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Bosnia and Herzegovina",
+    "respondents": 10,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 42720,
+    "p75CompUsd": 64080
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Brazil",
+    "respondents": 369,
+    "medianCompUsd": 30582,
+    "p25CompUsd": 14563,
+    "p75CompUsd": 54611
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Bulgaria",
+    "respondents": 92,
+    "medianCompUsd": 55748,
+    "p25CompUsd": 29179,
+    "p75CompUsd": 74133
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Canada",
+    "respondents": 523,
+    "medianCompUsd": 87550,
+    "p25CompUsd": 65663,
+    "p75CompUsd": 116733
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Chile",
+    "respondents": 63,
+    "medianCompUsd": 28687,
+    "p25CompUsd": 15268,
+    "p75CompUsd": 42412
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "China",
+    "respondents": 41,
+    "medianCompUsd": 33428,
+    "p25CompUsd": 20057,
+    "p75CompUsd": 54321
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Colombia",
+    "respondents": 64,
+    "medianCompUsd": 25447,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 55000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Costa Rica",
+    "respondents": 11,
+    "medianCompUsd": 49421,
+    "p25CompUsd": 7300,
+    "p75CompUsd": 83200
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Croatia",
+    "respondents": 48,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 33644,
+    "p75CompUsd": 75734
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Cuba",
+    "respondents": 6,
+    "medianCompUsd": 20883,
+    "p25CompUsd": 7200,
+    "p75CompUsd": 21000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Cyprus",
+    "respondents": 8,
+    "medianCompUsd": 76570,
+    "p25CompUsd": 49886,
+    "p75CompUsd": 90491
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Czech Republic",
+    "respondents": 203,
+    "medianCompUsd": 56167,
+    "p25CompUsd": 37445,
+    "p75CompUsd": 78633
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Denmark",
+    "respondents": 132,
+    "medianCompUsd": 101088,
+    "p25CompUsd": 80871,
+    "p75CompUsd": 122239
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Dominican Republic",
+    "respondents": 11,
+    "medianCompUsd": 24376,
+    "p25CompUsd": 6763,
+    "p75CompUsd": 30436
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Ecuador",
+    "respondents": 18,
+    "medianCompUsd": 20000,
+    "p25CompUsd": 10900,
+    "p75CompUsd": 30000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Egypt",
+    "respondents": 21,
+    "medianCompUsd": 7190,
+    "p25CompUsd": 3595,
+    "p75CompUsd": 12223
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "El Salvador",
+    "respondents": 6,
+    "medianCompUsd": 17000,
+    "p25CompUsd": 9600,
+    "p75CompUsd": 52000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Estonia",
+    "respondents": 29,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Finland",
+    "respondents": 107,
+    "medianCompUsd": 74249,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "France",
+    "respondents": 570,
+    "medianCompUsd": 63808,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 87011
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Georgia",
+    "respondents": 17,
+    "medianCompUsd": 54000,
+    "p25CompUsd": 34925,
+    "p75CompUsd": 72600
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Germany",
+    "respondents": 1159,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 61488,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Ghana",
+    "respondents": 10,
+    "medianCompUsd": 4254,
+    "p25CompUsd": 2320,
+    "p75CompUsd": 8121
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Greece",
+    "respondents": 96,
+    "medianCompUsd": 41765,
+    "p25CompUsd": 26799,
+    "p75CompUsd": 66708
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Guatemala",
+    "respondents": 24,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 24000,
+    "p75CompUsd": 42290
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 22,
+    "medianCompUsd": 74251,
+    "p25CompUsd": 25223,
+    "p75CompUsd": 87134
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Hungary",
+    "respondents": 101,
+    "medianCompUsd": 46266,
+    "p25CompUsd": 30369,
+    "p75CompUsd": 72870
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "India",
+    "respondents": 534,
+    "medianCompUsd": 18598,
+    "p25CompUsd": 8137,
+    "p75CompUsd": 38359
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Indonesia",
+    "respondents": 43,
+    "medianCompUsd": 6128,
+    "p25CompUsd": 4045,
+    "p75CompUsd": 14708
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 40,
+    "medianCompUsd": 22599,
+    "p25CompUsd": 7976,
+    "p75CompUsd": 94955
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Ireland",
+    "respondents": 89,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 87011,
+    "p75CompUsd": 142698
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Isle of Man",
+    "respondents": 7,
+    "medianCompUsd": 83632,
+    "p25CompUsd": 66845,
+    "p75CompUsd": 89853
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Israel",
+    "respondents": 84,
+    "medianCompUsd": 141188,
+    "p25CompUsd": 88243,
+    "p75CompUsd": 163690
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Italy",
+    "respondents": 318,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Japan",
+    "respondents": 62,
+    "medianCompUsd": 49744,
+    "p25CompUsd": 35926,
+    "p75CompUsd": 82906
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Jordan",
+    "respondents": 14,
+    "medianCompUsd": 31312,
+    "p25CompUsd": 25670,
+    "p75CompUsd": 36672
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Kazakhstan",
+    "respondents": 13,
+    "medianCompUsd": 28961,
+    "p25CompUsd": 21238,
+    "p75CompUsd": 56000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Kenya",
+    "respondents": 28,
+    "medianCompUsd": 15480,
+    "p25CompUsd": 5418,
+    "p75CompUsd": 30000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Latvia",
+    "respondents": 25,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 29236,
+    "p75CompUsd": 74249
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Lebanon",
+    "respondents": 5,
+    "medianCompUsd": 65000,
+    "p25CompUsd": 50000,
+    "p75CompUsd": 96000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Lithuania",
+    "respondents": 39,
+    "medianCompUsd": 75410,
+    "p25CompUsd": 44086,
+    "p75CompUsd": 92812
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Luxembourg",
+    "respondents": 7,
+    "medianCompUsd": 104413,
+    "p25CompUsd": 92812,
+    "p75CompUsd": 109054
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Malaysia",
+    "respondents": 25,
+    "medianCompUsd": 18850,
+    "p25CompUsd": 12123,
+    "p75CompUsd": 35344
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Malta",
+    "respondents": 10,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 70769
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Mexico",
+    "respondents": 117,
+    "medianCompUsd": 31583,
+    "p25CompUsd": 15000,
+    "p75CompUsd": 52639
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Montenegro",
+    "respondents": 7,
+    "medianCompUsd": 40500,
+    "p25CompUsd": 25781,
+    "p75CompUsd": 45246
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Morocco",
+    "respondents": 14,
+    "medianCompUsd": 21987,
+    "p25CompUsd": 15000,
+    "p75CompUsd": 32980
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Nepal",
+    "respondents": 16,
+    "medianCompUsd": 4363,
+    "p25CompUsd": 2182,
+    "p75CompUsd": 10181
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Netherlands",
+    "respondents": 311,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 60328,
+    "p75CompUsd": 106733
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "New Zealand",
+    "respondents": 97,
+    "medianCompUsd": 80113,
+    "p25CompUsd": 60235,
+    "p75CompUsd": 99388
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Nigeria",
+    "respondents": 33,
+    "medianCompUsd": 2712,
+    "p25CompUsd": 1550,
+    "p75CompUsd": 8393
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Norway",
+    "respondents": 108,
+    "medianCompUsd": 88945,
+    "p25CompUsd": 76097,
+    "p75CompUsd": 108710
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Pakistan",
+    "respondents": 57,
+    "medianCompUsd": 8428,
+    "p25CompUsd": 4214,
+    "p75CompUsd": 21070
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Panama",
+    "respondents": 6,
+    "medianCompUsd": 26400,
+    "p25CompUsd": 12000,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Paraguay",
+    "respondents": 10,
+    "medianCompUsd": 22000,
+    "p25CompUsd": 18050,
+    "p75CompUsd": 28200
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Peru",
+    "respondents": 21,
+    "medianCompUsd": 30926,
+    "p25CompUsd": 16996,
+    "p75CompUsd": 55723
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Philippines",
+    "respondents": 48,
+    "medianCompUsd": 17120,
+    "p25CompUsd": 7024,
+    "p75CompUsd": 35118
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Poland",
+    "respondents": 301,
+    "medianCompUsd": 62221,
+    "p25CompUsd": 35477,
+    "p75CompUsd": 98244
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Portugal",
+    "respondents": 127,
+    "medianCompUsd": 61488,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 83531
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Republic of Korea",
+    "respondents": 13,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 29397,
+    "p75CompUsd": 62836
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Republic of North Macedonia",
+    "respondents": 7,
+    "medianCompUsd": 29940,
+    "p25CompUsd": 9415,
+    "p75CompUsd": 35965
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Romania",
+    "respondents": 112,
+    "medianCompUsd": 61756,
+    "p25CompUsd": 27570,
+    "p75CompUsd": 90000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Russian Federation",
+    "respondents": 75,
+    "medianCompUsd": 38278,
+    "p25CompUsd": 13780,
+    "p75CompUsd": 58055
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Saudi Arabia",
+    "respondents": 9,
+    "medianCompUsd": 53315,
+    "p25CompUsd": 27191,
+    "p75CompUsd": 115161
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Serbia",
+    "respondents": 60,
+    "medianCompUsd": 41707,
+    "p25CompUsd": 16822,
+    "p75CompUsd": 70090
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Singapore",
+    "respondents": 31,
+    "medianCompUsd": 109357,
+    "p25CompUsd": 65614,
+    "p75CompUsd": 171847
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Slovakia",
+    "respondents": 61,
+    "medianCompUsd": 55687,
+    "p25CompUsd": 39665,
+    "p75CompUsd": 76570
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Slovenia",
+    "respondents": 41,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 38285,
+    "p75CompUsd": 71575
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "South Africa",
+    "respondents": 124,
+    "medianCompUsd": 43975,
+    "p25CompUsd": 20296,
+    "p75CompUsd": 73292
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "South Korea",
+    "respondents": 9,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 26457,
+    "p75CompUsd": 48505
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Spain",
+    "respondents": 312,
+    "medianCompUsd": 60328,
+    "p25CompUsd": 40605,
+    "p75CompUsd": 87011
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Sri Lanka",
+    "respondents": 30,
+    "medianCompUsd": 9992,
+    "p25CompUsd": 3997,
+    "p75CompUsd": 22271
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Sweden",
+    "respondents": 241,
+    "medianCompUsd": 69811,
+    "p25CompUsd": 56604,
+    "p75CompUsd": 84277
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Switzerland",
+    "respondents": 231,
+    "medianCompUsd": 142592,
+    "p25CompUsd": 105394,
+    "p75CompUsd": 173590
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Taiwan",
+    "respondents": 31,
+    "medianCompUsd": 44052,
+    "p25CompUsd": 33886,
+    "p75CompUsd": 64384
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Thailand",
+    "respondents": 28,
+    "medianCompUsd": 55069,
+    "p25CompUsd": 18356,
+    "p75CompUsd": 82603
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Tunisia",
+    "respondents": 10,
+    "medianCompUsd": 9368,
+    "p25CompUsd": 4073,
+    "p75CompUsd": 27155
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Turkey",
+    "respondents": 81,
+    "medianCompUsd": 32822,
+    "p25CompUsd": 16967,
+    "p75CompUsd": 68169
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Ukraine",
+    "respondents": 324,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 8915,
+    "p75CompUsd": 57519
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "United Arab Emirates",
+    "respondents": 21,
+    "medianCompUsd": 58816,
+    "p25CompUsd": 29408,
+    "p75CompUsd": 108919
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 876,
+    "medianCompUsd": 91215,
+    "p25CompUsd": 65348,
+    "p75CompUsd": 129334
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "United States of America",
+    "respondents": 3134,
+    "medianCompUsd": 150000,
+    "p25CompUsd": 105000,
+    "p75CompUsd": 200000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Uruguay",
+    "respondents": 23,
+    "medianCompUsd": 55000,
+    "p25CompUsd": 32440,
+    "p75CompUsd": 91177
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 17,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 4800,
+    "p75CompUsd": 33000
+  },
+  {
+    "year": 2025,
+    "language": "SQL",
+    "country": "Viet Nam",
+    "respondents": 19,
+    "medianCompUsd": 9935,
+    "p25CompUsd": 7642,
+    "p75CompUsd": 13962
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Albania",
+    "respondents": 6,
+    "medianCompUsd": 50000,
+    "p25CompUsd": 17734,
+    "p75CompUsd": 67779
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Algeria",
+    "respondents": 5,
+    "medianCompUsd": 6472,
+    "p25CompUsd": 4438,
+    "p75CompUsd": 12000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Argentina",
+    "respondents": 73,
+    "medianCompUsd": 44000,
+    "p25CompUsd": 32000,
+    "p75CompUsd": 78000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Australia",
+    "respondents": 287,
+    "medianCompUsd": 104015,
+    "p25CompUsd": 78011,
+    "p75CompUsd": 130019
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Austria",
+    "respondents": 139,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 58007,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Bangladesh",
+    "respondents": 38,
+    "medianCompUsd": 9818,
+    "p25CompUsd": 6177,
+    "p75CompUsd": 31377
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Belarus",
+    "respondents": 6,
+    "medianCompUsd": 55000,
+    "p25CompUsd": 49200,
+    "p75CompUsd": 58093
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Belgium",
+    "respondents": 90,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 48128,
+    "p75CompUsd": 97452
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Bosnia and Herzegovina",
+    "respondents": 8,
+    "medianCompUsd": 48726,
+    "p25CompUsd": 13053,
+    "p75CompUsd": 71200
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Brazil",
+    "respondents": 259,
+    "medianCompUsd": 28398,
+    "p25CompUsd": 13107,
+    "p75CompUsd": 54611
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Bulgaria",
+    "respondents": 72,
+    "medianCompUsd": 59307,
+    "p25CompUsd": 37125,
+    "p75CompUsd": 88960
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Canada",
+    "respondents": 411,
+    "medianCompUsd": 91198,
+    "p25CompUsd": 67122,
+    "p75CompUsd": 120746
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Chile",
+    "respondents": 33,
+    "medianCompUsd": 37111,
+    "p25CompUsd": 20358,
+    "p75CompUsd": 55136
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "China",
+    "respondents": 43,
+    "medianCompUsd": 33428,
+    "p25CompUsd": 20057,
+    "p75CompUsd": 55714
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Colombia",
+    "respondents": 60,
+    "medianCompUsd": 25202,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 55000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Costa Rica",
+    "respondents": 6,
+    "medianCompUsd": 29652,
+    "p25CompUsd": 27000,
+    "p75CompUsd": 54000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Croatia",
+    "respondents": 33,
+    "medianCompUsd": 46406,
+    "p25CompUsd": 34804,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Cyprus",
+    "respondents": 6,
+    "medianCompUsd": 76570,
+    "p25CompUsd": 69609,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Czech Republic",
+    "respondents": 150,
+    "medianCompUsd": 61783,
+    "p25CompUsd": 39785,
+    "p75CompUsd": 82378
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Denmark",
+    "respondents": 94,
+    "medianCompUsd": 94712,
+    "p25CompUsd": 76000,
+    "p75CompUsd": 116640
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Dominican Republic",
+    "respondents": 8,
+    "medianCompUsd": 30436,
+    "p25CompUsd": 10000,
+    "p75CompUsd": 72000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Ecuador",
+    "respondents": 16,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 14000,
+    "p75CompUsd": 50400
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Egypt",
+    "respondents": 23,
+    "medianCompUsd": 12000,
+    "p25CompUsd": 4793,
+    "p75CompUsd": 29958
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Estonia",
+    "respondents": 30,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 90491
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Ethiopia",
+    "respondents": 5,
+    "medianCompUsd": 36000,
+    "p25CompUsd": 7279,
+    "p75CompUsd": 36000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Finland",
+    "respondents": 95,
+    "medianCompUsd": 83531,
+    "p25CompUsd": 64388,
+    "p75CompUsd": 98612
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "France",
+    "respondents": 453,
+    "medianCompUsd": 63808,
+    "p25CompUsd": 48726,
+    "p75CompUsd": 89331
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Georgia",
+    "respondents": 12,
+    "medianCompUsd": 38602,
+    "p25CompUsd": 18000,
+    "p75CompUsd": 63000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Germany",
+    "respondents": 951,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 62648,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Ghana",
+    "respondents": 10,
+    "medianCompUsd": 7251,
+    "p25CompUsd": 2900,
+    "p75CompUsd": 15082
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Greece",
+    "respondents": 60,
+    "medianCompUsd": 44666,
+    "p25CompUsd": 29004,
+    "p75CompUsd": 63808
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Guatemala",
+    "respondents": 11,
+    "medianCompUsd": 30000,
+    "p25CompUsd": 24000,
+    "p75CompUsd": 46844
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Hong Kong (S.A.R.)",
+    "respondents": 22,
+    "medianCompUsd": 67898,
+    "p25CompUsd": 38217,
+    "p75CompUsd": 96816
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Hungary",
+    "respondents": 73,
+    "medianCompUsd": 52050,
+    "p25CompUsd": 32242,
+    "p75CompUsd": 75183
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "India",
+    "respondents": 417,
+    "medianCompUsd": 18598,
+    "p25CompUsd": 8137,
+    "p75CompUsd": 40684
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Indonesia",
+    "respondents": 29,
+    "medianCompUsd": 7354,
+    "p25CompUsd": 4290,
+    "p75CompUsd": 14708
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Iran, Islamic Republic of...",
+    "respondents": 28,
+    "medianCompUsd": 22789,
+    "p25CompUsd": 7976,
+    "p75CompUsd": 85460
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Ireland",
+    "respondents": 63,
+    "medianCompUsd": 116015,
+    "p25CompUsd": 85851,
+    "p75CompUsd": 150819
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Isle of Man",
+    "respondents": 6,
+    "medianCompUsd": 68071,
+    "p25CompUsd": 66845,
+    "p75CompUsd": 89853
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Israel",
+    "respondents": 73,
+    "medianCompUsd": 141188,
+    "p25CompUsd": 105891,
+    "p75CompUsd": 155895
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Italy",
+    "respondents": 216,
+    "medianCompUsd": 51046,
+    "p25CompUsd": 39445,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Japan",
+    "respondents": 60,
+    "medianCompUsd": 58725,
+    "p25CompUsd": 39380,
+    "p75CompUsd": 85670
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Jordan",
+    "respondents": 11,
+    "medianCompUsd": 33851,
+    "p25CompUsd": 25811,
+    "p75CompUsd": 45840
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Kenya",
+    "respondents": 22,
+    "medianCompUsd": 17415,
+    "p25CompUsd": 6192,
+    "p75CompUsd": 35604
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Latvia",
+    "respondents": 18,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 37125,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Lithuania",
+    "respondents": 29,
+    "medianCompUsd": 69609,
+    "p25CompUsd": 46406,
+    "p75CompUsd": 104413
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Luxembourg",
+    "respondents": 9,
+    "medianCompUsd": 98612,
+    "p25CompUsd": 87011,
+    "p75CompUsd": 134577
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Malaysia",
+    "respondents": 22,
+    "medianCompUsd": 19793,
+    "p25CompUsd": 13195,
+    "p75CompUsd": 35344
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Malta",
+    "respondents": 6,
+    "medianCompUsd": 52207,
+    "p25CompUsd": 31556,
+    "p75CompUsd": 58007
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Mexico",
+    "respondents": 80,
+    "medianCompUsd": 31583,
+    "p25CompUsd": 15160,
+    "p75CompUsd": 52639
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Montenegro",
+    "respondents": 8,
+    "medianCompUsd": 29004,
+    "p25CompUsd": 26683,
+    "p75CompUsd": 45246
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Morocco",
+    "respondents": 13,
+    "medianCompUsd": 21877,
+    "p25CompUsd": 13000,
+    "p75CompUsd": 32980
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Nepal",
+    "respondents": 22,
+    "medianCompUsd": 5817,
+    "p25CompUsd": 3490,
+    "p75CompUsd": 10908
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Netherlands",
+    "respondents": 278,
+    "medianCompUsd": 81210,
+    "p25CompUsd": 60328,
+    "p75CompUsd": 102093
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "New Zealand",
+    "respondents": 83,
+    "medianCompUsd": 84329,
+    "p25CompUsd": 60235,
+    "p75CompUsd": 99388
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Nigeria",
+    "respondents": 29,
+    "medianCompUsd": 5165,
+    "p25CompUsd": 1937,
+    "p75CompUsd": 9685
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Norway",
+    "respondents": 91,
+    "medianCompUsd": 87462,
+    "p25CompUsd": 74120,
+    "p75CompUsd": 108710
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Pakistan",
+    "respondents": 52,
+    "medianCompUsd": 10746,
+    "p25CompUsd": 2950,
+    "p75CompUsd": 18963
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Peru",
+    "respondents": 18,
+    "medianCompUsd": 21732,
+    "p25CompUsd": 13931,
+    "p75CompUsd": 55723
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Philippines",
+    "respondents": 34,
+    "medianCompUsd": 21071,
+    "p25CompUsd": 7989,
+    "p75CompUsd": 39718
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Poland",
+    "respondents": 245,
+    "medianCompUsd": 62767,
+    "p25CompUsd": 36000,
+    "p75CompUsd": 95515
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Portugal",
+    "respondents": 99,
+    "medianCompUsd": 62300,
+    "p25CompUsd": 44956,
+    "p75CompUsd": 95132
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Republic of Korea",
+    "respondents": 6,
+    "medianCompUsd": 60000,
+    "p25CompUsd": 44096,
+    "p75CompUsd": 88191
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Romania",
+    "respondents": 105,
+    "medianCompUsd": 57437,
+    "p25CompUsd": 27570,
+    "p75CompUsd": 82709
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Russian Federation",
+    "respondents": 42,
+    "medianCompUsd": 29919,
+    "p25CompUsd": 10209,
+    "p75CompUsd": 51038
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Saudi Arabia",
+    "respondents": 5,
+    "medianCompUsd": 43985,
+    "p25CompUsd": 17594,
+    "p75CompUsd": 140753
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Serbia",
+    "respondents": 42,
+    "medianCompUsd": 54449,
+    "p25CompUsd": 15200,
+    "p75CompUsd": 70090
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Singapore",
+    "respondents": 31,
+    "medianCompUsd": 117168,
+    "p25CompUsd": 76550,
+    "p75CompUsd": 179658
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Slovakia",
+    "respondents": 46,
+    "medianCompUsd": 56847,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 81210
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Slovenia",
+    "respondents": 21,
+    "medianCompUsd": 58007,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 69609
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "South Africa",
+    "respondents": 84,
+    "medianCompUsd": 39465,
+    "p25CompUsd": 16914,
+    "p75CompUsd": 67485
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "South Korea",
+    "respondents": 10,
+    "medianCompUsd": 44096,
+    "p25CompUsd": 33072,
+    "p75CompUsd": 48505
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Spain",
+    "respondents": 219,
+    "medianCompUsd": 63808,
+    "p25CompUsd": 41765,
+    "p75CompUsd": 90491
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Sri Lanka",
+    "respondents": 30,
+    "medianCompUsd": 14987,
+    "p25CompUsd": 4796,
+    "p75CompUsd": 36636
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Sweden",
+    "respondents": 226,
+    "medianCompUsd": 72746,
+    "p25CompUsd": 56604,
+    "p75CompUsd": 86163
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Switzerland",
+    "respondents": 174,
+    "medianCompUsd": 142592,
+    "p25CompUsd": 114981,
+    "p75CompUsd": 167390
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Taiwan",
+    "respondents": 23,
+    "medianCompUsd": 33886,
+    "p25CompUsd": 23720,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Thailand",
+    "respondents": 27,
+    "medianCompUsd": 38548,
+    "p25CompUsd": 21416,
+    "p75CompUsd": 76484
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Tunisia",
+    "respondents": 11,
+    "medianCompUsd": 11812,
+    "p25CompUsd": 4073,
+    "p75CompUsd": 27155
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Turkey",
+    "respondents": 60,
+    "medianCompUsd": 30297,
+    "p25CompUsd": 7069,
+    "p75CompUsd": 63120
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Ukraine",
+    "respondents": 252,
+    "medianCompUsd": 33933,
+    "p25CompUsd": 8388,
+    "p75CompUsd": 60000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "United Arab Emirates",
+    "respondents": 16,
+    "medianCompUsd": 65351,
+    "p25CompUsd": 42478,
+    "p75CompUsd": 108919
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "respondents": 608,
+    "medianCompUsd": 95299,
+    "p25CompUsd": 68071,
+    "p75CompUsd": 136141
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "United States of America",
+    "respondents": 2259,
+    "medianCompUsd": 156000,
+    "p25CompUsd": 117000,
+    "p75CompUsd": 205000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Uruguay",
+    "respondents": 13,
+    "medianCompUsd": 72000,
+    "p25CompUsd": 49338,
+    "p75CompUsd": 100000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Venezuela, Bolivarian Republic of...",
+    "respondents": 14,
+    "medianCompUsd": 13000,
+    "p25CompUsd": 6000,
+    "p75CompUsd": 23000
+  },
+  {
+    "year": 2025,
+    "language": "TypeScript",
+    "country": "Viet Nam",
+    "respondents": 15,
+    "medianCompUsd": 11464,
+    "p25CompUsd": 8254,
+    "p75CompUsd": 13962
+  }
+]

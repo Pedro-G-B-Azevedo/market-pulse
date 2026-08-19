@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-08-19T01:23:14.669Z",
+  "sources": {
+    "remoteok": {
+      "status": "ok",
+      "count": 28
+    },
+    "arbeitnow": {
+      "status": "ok",
+      "count": 194
+    },
+    "jobicy": {
+      "status": "ok",
+      "count": 3
+    },
+    "adzuna": {
+      "status": "skipped",
+      "count": 0
+    },
+    "stackoverflow-survey": {
+      "status": "ok",
+      "count": 876
+    }
+  }
+}
