@@ -18,7 +18,9 @@ export function ChartCard({
   return (
     <section className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-4 sm:p-6">
       <h2 className="font-semibold text-[var(--color-text-primary)]">{title}</h2>
-      {description && <p className="mt-1 text-sm text-[var(--color-text-secondary)]">{description}</p>}
+      {description && (
+        <p className="mt-1 text-sm text-[var(--color-text-secondary)]">{description}</p>
+      )}
       <div className="mt-4">{children}</div>
     </section>
   );

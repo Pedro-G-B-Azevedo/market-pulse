@@ -5,7 +5,11 @@ const CURRENCY_FORMATTERS = new Map<string, Intl.NumberFormat>();
 function formatMoney(value: number, currency: string): string {
   let formatter = CURRENCY_FORMATTERS.get(currency);
   if (!formatter) {
-    formatter = new Intl.NumberFormat("pt-BR", { style: "currency", currency, maximumFractionDigits: 0 });
+    formatter = new Intl.NumberFormat("pt-BR", {
+      style: "currency",
+      currency,
+      maximumFractionDigits: 0,
+    });
     CURRENCY_FORMATTERS.set(currency, formatter);
   }
   try {

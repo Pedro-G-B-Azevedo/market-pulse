@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          # Bate com o campo "engines" do package.json — CI prova que a
+          # versão mínima suportada funciona de verdade, em vez desse campo
+          # ser só uma afirmação não verificada.
+          node-version: "22"
+          cache: "npm"
+
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm test
+      # Não roda "npm run pipeline:fetch" aqui de propósito: baixaria 140MB
+      # e bateria em 4 APIs externas a cada push, só pra validar código. O
+      # build usa os JSONs já commitados em data/processed/ (ver
+      # data-refresh.yml para quem atualiza esses arquivos, e quando).
+      - run: npm run build

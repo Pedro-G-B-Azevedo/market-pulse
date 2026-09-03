@@ -36,10 +36,7 @@ export type RemoteOkRawItem = {
  * Função pura e exportada separadamente do fetch para poder testar as regras
  * de normalização com um JSON de exemplo, sem precisar bater na rede.
  */
-export function normalizeRemoteOkItem(
-  raw: RemoteOkRawItem,
-  fetchedAt: string,
-): JobListing | null {
+export function normalizeRemoteOkItem(raw: RemoteOkRawItem, fetchedAt: string): JobListing | null {
   if (!raw.id || !raw.position) {
     // É o aviso legal do índice 0, ou um item malformado.
     return null;

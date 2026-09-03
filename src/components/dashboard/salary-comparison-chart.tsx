@@ -1,6 +1,15 @@
 "use client";
 
-import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Legend,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
 import type { SalaryComparisonRow } from "../../lib/aggregate";
 
 const usdFormatter = new Intl.NumberFormat("en-US", {
@@ -45,7 +54,13 @@ export function SalaryComparisonChart({ data }: { data: SalaryComparisonRow[] })
           formatter={(value) => (typeof value === "number" ? usdFormatter.format(value) : value)}
         />
         <Legend wrapperStyle={{ fontSize: 13, color: "var(--color-text-secondary)" }} />
-        <Bar dataKey="brazilMedianUsd" name="Brasil" fill="var(--series-1)" radius={[0, 4, 4, 0]} maxBarSize={16} />
+        <Bar
+          dataKey="brazilMedianUsd"
+          name="Brasil"
+          fill="var(--series-1)"
+          radius={[0, 4, 4, 0]}
+          maxBarSize={16}
+        />
         <Bar
           dataKey="usMedianUsd"
           name="Estados Unidos"

@@ -1,0 +1,63 @@
+name: Atualizar dados
+
+on:
+  # Uma vez por dia, de madrugada em UTC (~04h em Brasília) — cadência
+  # arbitrária, escolhida por ser um "pulso" razoável sem exagerar no número
+  # de chamadas às APIs externas (a Adzuna, a mais restrita, tem ~1000
+  # chamadas/mês grátis; 3 termos de busca x 1x/dia fica bem abaixo disso).
+  schedule:
+    - cron: "0 7 * * *"
+  # Permite disparar manualmente pela aba Actions do GitHub, sem esperar o
+  # horário — útil pra testar o workflow ou forçar uma atualização.
+  workflow_dispatch: {}
+
+permissions:
+  # O GITHUB_TOKEN automático do workflow só tem permissão de escrita no
+  # repositório porque pedimos aqui — sem isso, o "git push" no fim falharia.
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - run: npm ci
+
+      # A pesquisa do Stack Overflow é um arquivo estático de ~140MB que só
+      # muda uma vez por ano (quando sai a edição nova) — sem esse cache, o
+      # workflow rebaixaria os mesmos 140MB TODO santo dia só pra recalcular
+      # o mesmo resultado. A chave inclui o ano: se `SURVEY_YEAR` mudar no
+      # código (pipeline/sources/stackoverflow-survey.ts), a chave muda
+      # junto e o cache antigo simplesmente não bate mais — sem precisar
+      # invalidar nada manualmente.
+      - uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: stackoverflow-survey-2025
+
+      - name: Rodar o pipeline de dados
+        run: npm run pipeline:fetch
+        env:
+          # Segredos configurados em Settings -> Secrets and variables ->
+          # Actions do repositório no GitHub (nunca no código). Se ainda não
+          # existirem, a fonte Adzuna só é pulada — ver adzuna.ts.
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+
+      - name: Commitar dados atualizados (só se algo mudou)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/processed
+          if git diff --cached --quiet; then
+            echo "Nada mudou nesta coleta — nenhum commit necessário."
+          else
+            git commit -m "chore(data): atualização automática do pipeline [skip ci]"
+            git push
+          fi

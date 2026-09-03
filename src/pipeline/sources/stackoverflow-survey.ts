@@ -72,10 +72,7 @@ export function percentile(sortedAscValues: number[], p: number): number {
   if (sortedAscValues.length === 0) {
     throw new Error("percentile: lista vazia");
   }
-  const index = Math.min(
-    sortedAscValues.length - 1,
-    Math.floor(p * (sortedAscValues.length - 1)),
-  );
+  const index = Math.min(sortedAscValues.length - 1, Math.floor(p * (sortedAscValues.length - 1)));
   // noUncheckedIndexedAccess: o índice é sempre válido pelo clamp acima, mas o
   // TypeScript não sabe disso — o `??` documenta essa garantia em vez de usar `!`.
   return sortedAscValues[index] ?? sortedAscValues[0]!;
@@ -174,7 +171,12 @@ export function aggregateSalarySurvey(
   return result;
 }
 
-const RAW_CACHE_PATH = path.join(process.cwd(), "data", "raw", `stackoverflow-survey-${SURVEY_YEAR}.csv`);
+const RAW_CACHE_PATH = path.join(
+  process.cwd(),
+  "data",
+  "raw",
+  `stackoverflow-survey-${SURVEY_YEAR}.csv`,
+);
 
 /**
  * Baixa o CSV (com cache local em disco — 140MB não é algo pra baixar de

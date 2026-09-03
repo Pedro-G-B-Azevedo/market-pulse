@@ -37,15 +37,23 @@ export default function DashboardPage() {
   const salaryListings = jobsWithSalary(jobs, 15);
 
   const jobsWithSalaryCount = jobs.filter((job) => job.salary !== null).length;
-  const activeSources = Object.values(meta.sources).filter((source) => source.status === "ok").length;
+  const activeSources = Object.values(meta.sources).filter(
+    (source) => source.status === "ok",
+  ).length;
 
   return (
     <div className="mx-auto max-w-5xl space-y-8 px-4 py-8 sm:px-6">
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
         <StatTile label="Vagas rastreadas" value={jobs.length.toLocaleString("pt-BR")} />
-        <StatTile label="Fontes ativas" value={`${activeSources} de ${Object.keys(meta.sources).length}`} />
+        <StatTile
+          label="Fontes ativas"
+          value={`${activeSources} de ${Object.keys(meta.sources).length}`}
+        />
         <StatTile label="Vagas com salário" value={jobsWithSalaryCount.toLocaleString("pt-BR")} />
-        <StatTile label="Última atualização" value={lastUpdatedFormatter.format(new Date(meta.generatedAt))} />
+        <StatTile
+          label="Última atualização"
+          value={lastUpdatedFormatter.format(new Date(meta.generatedAt))}
+        />
       </div>
 
       <ChartCard
@@ -62,11 +70,16 @@ export default function DashboardPage() {
         {salaryComparison.length > 0 ? (
           <SalaryComparisonChart data={salaryComparison} />
         ) : (
-          <p className="text-sm text-[var(--color-text-secondary)]">Dado insuficiente para comparação ainda.</p>
+          <p className="text-sm text-[var(--color-text-secondary)]">
+            Dado insuficiente para comparação ainda.
+          </p>
         )}
       </ChartCard>
 
-      <ChartCard title="Vagas por fonte" description="De onde vêm as vagas rastreadas nesta coleta.">
+      <ChartCard
+        title="Vagas por fonte"
+        description="De onde vêm as vagas rastreadas nesta coleta."
+      >
         <SourceBreakdownChart data={sourceBreakdown} />
       </ChartCard>
 

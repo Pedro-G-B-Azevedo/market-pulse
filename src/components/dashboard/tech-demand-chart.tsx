@@ -1,6 +1,15 @@
 "use client";
 
-import { Bar, BarChart, CartesianGrid, LabelList, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  LabelList,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
 import type { TagDemand } from "../../lib/aggregate";
 
 /**
@@ -44,8 +53,19 @@ export function TechDemandChart({ data }: { data: TagDemand[] }) {
         />
         {/* radius: [0, 4, 4, 0] — cantos arredondados só na ponta da barra
             (a "data-end"), reto na base, como pede a spec de marcas */}
-        <Bar dataKey="count" name="Vagas" fill="var(--sequential)" radius={[0, 4, 4, 0]} maxBarSize={22}>
-          <LabelList dataKey="count" position="right" fill="var(--color-text-secondary)" fontSize={12} />
+        <Bar
+          dataKey="count"
+          name="Vagas"
+          fill="var(--sequential)"
+          radius={[0, 4, 4, 0]}
+          maxBarSize={22}
+        >
+          <LabelList
+            dataKey="count"
+            position="right"
+            fill="var(--color-text-secondary)"
+            fontSize={12}
+          />
         </Bar>
       </BarChart>
     </ResponsiveContainer>

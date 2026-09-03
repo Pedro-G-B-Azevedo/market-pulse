@@ -39,7 +39,11 @@ describe("demandByTechTag", () => {
   });
 
   it("respeita o limite pedido", () => {
-    const jobs = [makeJob({ techTags: ["a"] }), makeJob({ techTags: ["b"] }), makeJob({ techTags: ["c"] })];
+    const jobs = [
+      makeJob({ techTags: ["a"] }),
+      makeJob({ techTags: ["b"] }),
+      makeJob({ techTags: ["c"] }),
+    ];
     expect(demandByTechTag(jobs, 2)).toHaveLength(2);
   });
 });
@@ -58,12 +62,52 @@ describe("jobsBySource", () => {
 
 describe("salaryComparisonBrazilVsUs", () => {
   const survey: SalarySurveyAggregate[] = [
-    { year: 2025, language: "TypeScript", country: "Brazil", respondents: 100, medianCompUsd: 28000, p25CompUsd: 15000, p75CompUsd: 50000 },
-    { year: 2025, language: "TypeScript", country: "United States of America", respondents: 500, medianCompUsd: 130000, p25CompUsd: 90000, p75CompUsd: 170000 },
-    { year: 2025, language: "Python", country: "Brazil", respondents: 90, medianCompUsd: 27000, p25CompUsd: 14000, p75CompUsd: 48000 },
-    { year: 2025, language: "Python", country: "United States of America", respondents: 400, medianCompUsd: 125000, p25CompUsd: 88000, p75CompUsd: 165000 },
+    {
+      year: 2025,
+      language: "TypeScript",
+      country: "Brazil",
+      respondents: 100,
+      medianCompUsd: 28000,
+      p25CompUsd: 15000,
+      p75CompUsd: 50000,
+    },
+    {
+      year: 2025,
+      language: "TypeScript",
+      country: "United States of America",
+      respondents: 500,
+      medianCompUsd: 130000,
+      p25CompUsd: 90000,
+      p75CompUsd: 170000,
+    },
+    {
+      year: 2025,
+      language: "Python",
+      country: "Brazil",
+      respondents: 90,
+      medianCompUsd: 27000,
+      p25CompUsd: 14000,
+      p75CompUsd: 48000,
+    },
+    {
+      year: 2025,
+      language: "Python",
+      country: "United States of America",
+      respondents: 400,
+      medianCompUsd: 125000,
+      p25CompUsd: 88000,
+      p75CompUsd: 165000,
+    },
     // Go só tem dado dos EUA nesta amostra — não deve entrar na comparação
-    { year: 2025, language: "Go", country: "United States of America", respondents: 80, medianCompUsd: 140000, p25CompUsd: 100000, p75CompUsd: 180000 },
+    {
+      year: 2025,
+      language: "Go",
+      country: "United States of America",
+      respondents: 80,
+      medianCompUsd: 140000,
+      p25CompUsd: 100000,
+      p75CompUsd: 180000,
+    },
   ];
 
   it("só inclui línguas com dado nos dois países", () => {
@@ -73,7 +117,11 @@ describe("salaryComparisonBrazilVsUs", () => {
 
   it("ordena por mediana do Brasil, da maior pra menor", () => {
     const result = salaryComparisonBrazilVsUs(survey);
-    expect(result[0]).toEqual({ language: "TypeScript", brazilMedianUsd: 28000, usMedianUsd: 130000 });
+    expect(result[0]).toEqual({
+      language: "TypeScript",
+      brazilMedianUsd: 28000,
+      usMedianUsd: 130000,
+    });
   });
 });
 

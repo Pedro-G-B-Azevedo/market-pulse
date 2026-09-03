@@ -1,6 +1,16 @@
 "use client";
 
-import { Bar, BarChart, CartesianGrid, Cell, LabelList, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Cell,
+  LabelList,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
 import type { SourceBreakdown } from "../../lib/aggregate";
 import type { JobSource } from "../../pipeline/types";
 
@@ -33,7 +43,11 @@ export function SourceBreakdownChart({ data }: { data: SourceBreakdown[] }) {
 
   return (
     <ResponsiveContainer width="100%" height={160}>
-      <BarChart data={chartData} layout="vertical" margin={{ top: 4, right: 32, bottom: 4, left: 4 }}>
+      <BarChart
+        data={chartData}
+        layout="vertical"
+        margin={{ top: 4, right: 32, bottom: 4, left: 4 }}
+      >
         <CartesianGrid horizontal={false} stroke="var(--color-gridline)" />
         <XAxis
           type="number"
@@ -62,7 +76,12 @@ export function SourceBreakdownChart({ data }: { data: SourceBreakdown[] }) {
           {chartData.map((row) => (
             <Cell key={row.source} fill={SOURCE_COLOR[row.source]} />
           ))}
-          <LabelList dataKey="count" position="right" fill="var(--color-text-secondary)" fontSize={12} />
+          <LabelList
+            dataKey="count"
+            position="right"
+            fill="var(--color-text-secondary)"
+            fontSize={12}
+          />
         </Bar>
       </BarChart>
     </ResponsiveContainer>
