@@ -9,7 +9,7 @@ mostrar um pipeline de dados real (coleta de 4 fontes públicas + 1 pesquisa
 estática, normalização, agregação) alimentando um front-end Next.js, do
 jeito mais simples que ainda é honesto sobre os dados.
 
-**[Ver o site no ar →](#)** _(link entra aqui assim que o deploy sair)_
+**[Ver o site no ar →](https://market-pulse-puce-two.vercel.app)**
 
 ![CI](https://github.com/Pedro-G-B-Azevedo/market-pulse/actions/workflows/ci.yml/badge.svg)
 
