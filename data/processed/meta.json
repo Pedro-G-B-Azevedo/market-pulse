@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:44:54.823Z",
+  "generatedAt": "2026-12-15T03:26:24.968Z",
   "sources": {
     "remoteok": {
       "status": "ok",
@@ -7,7 +7,7 @@
     },
     "arbeitnow": {
       "status": "ok",
-      "count": 424
+      "count": 406
     },
     "jobicy": {
       "status": "ok",
