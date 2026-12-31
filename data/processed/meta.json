@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-30T14:58:21.762Z",
+  "generatedAt": "2026-12-31T15:11:47.938Z",
   "sources": {
     "remoteok": {
       "status": "ok",
-      "count": 52
+      "count": 51
     },
     "arbeitnow": {
       "status": "ok",
-      "count": 354
+      "count": 382
     },
     "jobicy": {
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     "adzuna": {
       "status": "skipped",
